@@ -1,0 +1,167 @@
+Course_ID,Course_Name,Credit_Hours,Program title,Learning_Outcomes,Course Description,Combined,Topic ,Required/ Elective
+1914351,NoSQL Databases,3,,,,Course,"Topic 1 – Variety of NoSQL Databases: Motivations for NoSQL (scalability, flexibility, cost control, availability), Data management with distributed databases, Storing data persistently, Maintaining data consistency, Ensuring data availability, Availability and consistency in distributed databases, Balancing response times, consistency and durability (quorums), The CAP theorem, ACID vs. BASE, Four types of NoSQL databases.
+
+Topic 2 – Key-Value Databases: Introduction to key-value databases, Arrays and associative arrays, Caches, In-memory and on-disk key-value databases, Essential features (simplicity, speed, scalability), Master-slave and masterless replication, Keys and hash functions, Values and limitations on searching values, Key-value terminology (key, value, namespace, partition, partition key, schemaless), Architecture terms (cluster, ring, replication), Implementation terms (hash functions, collision, compression), Designing for key-value databases, Limitations and design patterns.
+
+Topic 3 – Column Family Databases: Origins in Google BigTable, Column family structure, Dynamic control over columns, Indexing by row, column name and time stamp, Controlling location of data, Reading and writing atomic rows, Maintaining rows in sorted order, Differences and similarities to key-value and document databases, Architectures used in column family databases, When to use column family databases, Terminology (keyspace, row key, column, column families), Designing for column family databases (denormalize instead of join, valueless columns, single-row entities, avoiding hotspotting, column value versions, avoiding complex data structures).
+
+Topic 4 – Analyzing Big Data: Describing and predicting with statistics, Finding patterns with machine learning, Tools for analyzing Big Data, Case study: customer data analysis.
+
+Topic 5 – Document Databases: What is a document, Structure of JSON objects, Documents and key-value pairs, Managing multiple documents in collections, Tips on designing collections, Basic operations on document databases, MongoDB, Document database terminology (document, collection, embedded document, schemaless, polymorphic schema), Vertical and horizontal partitioning (sharding), Designing for document databases, Case study: customer manifests.
+
+Topic 6 – Graph Databases: What is a graph, Graphs and network modeling, Advantages of graph databases (faster queries without joins, simplified modeling, multiple relations between entities), Graph database terminology and elements of graphs, Designing for graph databases, Getting started with graph design, Case study: designing a social network graph database.",Required
+1901473,Operating Systems,3,Computer Science,"The main goal of this course is to equip students with knowledge and skills on how the operating systems manage the computer system components and allocate resources to users in optimized and convenient ways.
+A1) Know and understand the basic concepts of operating system.
+A2) Understand how the operating system manages resources: CPU, main memory, external storage, input/output devices, and files.
+B1) Analyze and recognize the significance of several processor scheduling techniques.
+B2) Analyze and recognize the significance of several synchronization techniques.
+B3) Design a simple monitor.
+B4) Analyze and recognize the significance of several deadlock handling approaches.
+B5) Analyze and recognize the significance of several memory management techniques.
+B6) Analyze and recognize the significance of several disk scheduling and I/O device techniques.
+B7) Compare between protection and security in sequential and distributed systems.
+C1) Implement typical operating system CPU scheduling techniques.
+C2) Implement typical operating system techniques for process synchronization.
+C3) Implement typical operating system techniques for deadlock handling.
+C4) Implement typical operating system techniques for memory management.
+C5) Implement typical operating system techniques for file and disk management.
+D1) Discuss and work in a group in order to design and implement simple operating system techniques.
+D2) Present the implemented operating system techniques and make a demo.","This course enables students to understand and implement operating systems functions in managing computer systems component. It includes the following major topics: Introduction to Hardware and Software Concepts; Process and CPU scheduling, Threads, Synchronous and Concurrent Execution, Deadlock and Indefinite Postponement; Memory management: Physical and Virtual Memory; Management of external storage and I/O devices: Files management; Performance and Optimization; Security and Protection; and Distributed Systems.",Course,"Topic 1 – Introduction: Computer system components, O.S. history, Batch, Real time, Multiprogramming, Multiprocessor, Time sharing and Distributed systems.
+
+Topic 2 – O.S. Structures: System components, O.S. services, System calls, Communication, System structure, Virtual machines, Samples of operating systems.
+
+Topic 3 – Process: Concepts, PCB, Process scheduling, Operations on processes, Cooperating processes, Interprocess communication.
+
+Topic 4 – CPU Scheduling: Concepts, Scheduling criteria, Scheduling algorithms.
+
+Topic 5 – Threads: Motivation, Benefits, User and kernel threads, Multithreading models.
+
+Topic 6 – Process Synchronization: Background, Critical section problem and its three solutions, Multiple process solution, Synchronization hardware, Semaphores (usage, implementation), Classic problems of synchronization.
+
+Topic 7 – Deadlock: System model, Deadlock characterization, Methods for handling deadlock, Deadlock prevention, Deadlock avoidance, Deadlock detection, Recovery from deadlock.
+
+Topic 8 – Main Memory: Address binding, Logical & physical addresses, Dynamic loading and linking.
+
+Topic 9 – Virtual Memory: Background, Demand paging, Process allocation, Replacement strategies.
+
+Topic 10 – File System Interface: File concept, Access methods, Directory structure, File system mounting, File sharing, Protection.
+
+Topic 11 – Mass Storage Structure: Basic method, Hardware support, Protection, Page table structure, Shared pages.
+
+Topic 12 – I/O Systems: Overview, I/O hardware, Application I/O interface, Kernel I/O subsystem, Transforming I/O requests to hardware operations, Streams, Performance.
+
+Topic 13 – Protection, Security, and Distributed System Structure: Protection, Security, Distributed systems and networking topologies.",Required
+1915371,Pattern Recognition and Information Analysis,3,Artificial Intelligence,"This course aims to provide DS and AI students with an in-depth exploration of pattern recognition methodologies and their techniques. By the end of this course, students will have a profound understanding of pattern recognition workflow, data preprocessing, different types of classifiers, and meta-learning. Students will be equipped with the knowledge to design, implement, and evaluate learning systems for a variety of complex tasks and challenges.
+A1) Understand the theory behind various concepts related to pattern recognition, and data preprocessing.
+A2) Understand the mathematical foundation of pattern recognition, data reduction, transfer, and meta-learning.
+A3) Understand the concept of problem-solving as recognition and learn how to extract patterns from data.
+B1) Apply pattern recognition techniques to practical problems.
+B2) Comprehend the principles of problem-solving through pattern recognition and acquire proficiency in utilizing both statistical and non-statistical techniques for data analysis.
+C1) Demonstrate competency in applying various algorithms to solve real-world problems.
+C2) Apply Python and deep learning libraries proficiently to implement and evaluate various algorithms.","This course is designed to immerse DS and AI students in the intricacies of Pattern Recognition. Beginning with an introduction to the foundational principles of pattern recognition, students will embark on a journey through representing patterns, feature extraction, and selection, explore distance-based classification and statistics-based classification, and delve into inferring class models, classifier testing, and validation. Advanced topics like Meta-learning will be further introduced in this course.",Course,"Introduction to Pattern Recognition , Mathematical Background , Learning , Representing Patterns , Data Preprocessing - Feature Extraction and Selection , Distance-Based Classification , Statistics-Based Classification , Inferring Class Models , Classifier Testing and Validation , Ensemble Classification , Model-Free Classification , Meta-learning , Advanced Topics in Pattern Recognition , Final Project and Presentation.",Required
+1911322,Information Security and Privacy,3,Computer Science,"The main goal of this course is to provide students an introduction to information security and privacy issues and take as a case study healthcare data privacy and security.
+A1) Understand the meaning of information security.
+A2) Understand security threats, security models, and building security functions.
+A3) Understand public key cryptography.
+A4) Understand symmetric key cryptography.
+A5) Understand cryptographic hash functions.
+A6) Understand cryptographic protocols such as IPSec, TLS.
+A7) Understand firewalls.
+A8) Understand access control.
+A9) Understand the main concepts of developing a secure software.
+A10) Understand risk management and its application to healthcare systems.
+B1) Distinguish between public and symmetric key encryptions.
+B2) Distinguish between different cryptographic protocols and the usage of each one of them.
+B3) Explain the different ways of key distribution.
+B4) Identify the different authentication and authorization techniques.
+B5) Identify code vulnerabilities.
+B6) Identify security requirements in healthcare systems.
+C1) Analyze some computational aspects related to public key cryptography.
+C2) Analyze some computational aspects related to symmetric key cryptography.
+C3) Analyze security protocols.
+C4) Develop a secure software.
+C5) Develop a secure healthcare system.
+D1) Use tools to specify languages.","This course provides an introduction to information security and privacy. The course covers topics related to cryptography such as symmetric and asymmetric encryptions, hash functions, digital signatures, key management, and public key infrastructures. Also, the course covers topics related to network security as packet sniffing, spoofing, TLS, IPSec, Firewalls, wireless networks security. Furthermore, topics related to Authentication, Authorization, Web security and Steganography will be covered. Risk analysis and ethics, and their applications to the development of a secure healthcare system as a case study will be presented. Practical hands-on will be provided.",Course,"Information and Network Security Concepts , Classical Ciphers: Caesar, Substitution, Playfair , Monoalphabetic, Vigenère, Vernam, One-time pad, Columnar , DES , 3DES , AES , Block Ciphers , Public Key Cryptography , RSA , Diffie-Hellman , Hash Functions , MAC , Digital Signature , Symmetric Key Distribution , Public Key Distribution , Certificates , Email Security , SSL/TLS , IPSec , Firewalls , User Authentication , Authorization , SQL Injection , XSS , Buffer Overflow , Risk Management and Information Security and Privacy in Healthcare Systems , Ethics.",Required
+1902372,Software Engineering,3,Computer Information Systems,"The aim of this course is to provide students with a thorough understanding of software engineering principles and methodologies, enabling them to initiate, analyze, develop, and manage software systems that meet stakeholders' needs while adhering to quality, ethical, and budgetary standards.
+A1) Recall and explain the key principles of professional software engineering, including its historical evolution, main lifecycle phases, and various software development models (e.g., waterfall, agile), highlighting their strengths, weaknesses, and suitability for specific projects.
+A2) Identify and explain the fundamental concepts of software design, including the components and diagrams of the Unified Modeling Language (UML) used to model various perspectives of a software system.
+B1) Elicit, analyze, and document software requirements using industry-standard techniques, including interviews, user stories, and requirements models (i.e., use case models).
+B2) Apply modeling standards (i.e., UML) for the development and communication of software architecture and system models effectively.
+B3) Apply basic project management techniques in planning, monitoring, and controlling small software projects.
+C1) Support project management activities to ensure the successful delivery of software projects, aligning with requirements, budgets, and timelines.
+C2) Evaluate ethical and legal considerations and make informed decisions in software engineering projects, supported by relevant case studies.","This course aims to present software engineering as a body of knowledge. The course is designed to present software engineering concepts and principles in parallel with the Software Development Life Cycle (SDLC). The course will begin with an introduction to software engineering, giving students a definition of this body of knowledge, as well as a discussion of the main methodologies of software engineering including agile methods i.e., XP. Students will then learn about the five major phases of the SDLC: requirements gathering and analysis, design, coding/implementation, validation, and evolution. This includes software modelling using Unified Modelling Language (UML), a standardized general-purpose modelling language used to create visual models of object-oriented software, for requirements gathering and analysis, and design. Students will also learn about project management and quality management for the purpose of delivering high-quality software that satisfies customer needs and is within budget and schedule.",Course,"Topic 1 – Professional Software Development: Introduction to the course, Professional software development, Software engineering ethics, Case studies.
+
+Topic 2 – Software Processes: Software process models, Process activities, Coping with change, RUP, Software process improvement.
+
+Topic 3 – Agile Methods: Plan-driven and agile development, Extreme programming, SCRUM.
+
+Topic 4 – Project Management: Success criteria, Software management distinctions, Management activities, Risk management.
+
+Topic 5 – Project Planning: Software pricing, Plan-driven development, Project scheduling, Agile planning, Estimation techniques, Scheduling example, Practical session on scheduling.
+
+Topic 6 – Requirements Engineering: Functional and non-functional requirements, The software requirements document, Requirements specification, Requirements engineering processes, Requirements discovery, Requirements validation, Requirements management, Requirements management tool, Writing requirements test cases.
+
+Topic 7 – Design and Modelling: Context models, Interaction models, Structural models, Behavioral models, Model-driven engineering, Complete example using UML, Practical sessions on UML modelling.
+
+Topic 8 – Quality Management: Software quality, Quality planning, Software standards, Reviews and inspections, Quality management and agile development, Software measurement.
+
+Topic 9 – Selected Topics on Software Engineering: Software architecture, Testing, DevOps and code management, Test-first development (XP).",Required
+1904254,Advanced Web Development,3,Information Technology,"The aim of this course is to enhance students understanding of the PHP scripting language to the high end, and provides the student with the necessary tools to write scripts that are secure, efficient and reliable.
+A1) Understand the basic structure and syntax of the PHP scripting language and PHP development environment/platform and the interface with a remote server.
+A2) Understand how to handle user input via form processing and URL tokens.
+A3) Perform other Web-based activities (send e-mail, authenticate users, handle cookies and sessions, and implement object-oriented programming).
+A4) Understand how to program PHP server applications and use embedded SQL to interact with a database to provide N-tier Web-based applications and administer MySQL.
+B1) Discuss the advantages of PHP and Wamp/Xampp/Tomcat tools.
+B2) Configure Wamp/Xampp/Tomcat environment, design Web database applications.
+B3) Integrate XHTML, CSS, PHP, MySQL to build interactive Web sites.
+C1) Implement practical PHP cases using Wamp/Xampp/Tomcat platform.
+C2) Apply all course knowledge in real world cases.","This course introduces students to the PHP programming language, the MySQL commonly used to create dynamic websites, such as server-side scripting programming, database access for three-tier data-driven applications, and asynchronous communication between client and server for fast partial update of client windows. The course comprises the fundamentals of programming with PHP, relational database design and operations with MySQL, and web solutions using PHP and MySQL. It also includes the basics of using content management systems for managing website content.",Course,"Introduction to PHP: Basic Syntax , Defining Variables and Constants , PHP Data Types , XAMPP Software , Operators and Expressions , Multitier Application Architecture , Arrays , Functions and Manipulating Strings , String Functions , String Matching with Regular Expressions , Handling HTML Forms with PHP , Working with Files and Directories , Manipulating MySQL Databases with PHP , phpMyAdmin , Working with Databases and MySQL , Working with Databases and MySQL with Forms , State Management , Creating Web Services , PHP: JavaScript / AJAX.",Required
+1901341,Theory of Algorithms,3,Computer Science,"Upon successful completion of this course students will be able to:
+A1) Know and understand basic terms associated with algorithms; such as time and space complexities, Big O notation, Big Omega notation, Big Theta notation, etc.
+A2) Know and understand basic terms associated with graphs; such as directed and undirected graphs, path, cycle, strongly and weakly connected graphs, tree and forest, etc.
+A3) Know and understand sequential, divide-and-conquer and greedy approaches.
+A4) Know the advantages and disadvantages of various sorting, searching, and minimum spanning tree algorithms.
+A5) Understand the structure of various sorting algorithms; such as insertion sort, merge sort, heap sort, quicksort, etc.
+A6) Understand the structure of various searching algorithms; such as breadth-first search, depth-first search, etc.
+A7) Understand the structure of various minimum spanning tree algorithms.
+A8) Know the applications of various sorting, searching, minimum spanning tree algorithms.
+B1) Analyze and evaluate various sorting algorithms.
+B2) Analyze and evaluate various searching algorithms.
+B3) Analyze and evaluate various minimum spanning tree algorithms.
+C1) Design various sorting algorithms using sequential and divide-and-conquer approaches.
+C2) Design various searching algorithms.
+C3) Design various minimum spanning tree algorithms using greedy approach.
+D1) Discuss and evaluate in class the design of various algorithms.","Definition of an algorithm; Algorithm design and techniques, such as sequential versus divide-and-conquer; Algorithm analysis; Concept of basic operations; Concept of worst, best, and average case analysis; Complexity analysis: big O, Omega and Theta notations; Recurrence equations and recursive algorithms; Searching and sorting algorithms; Concept of graphs; Graph algorithms.",Course,"Topic 1 – Introduction: What is an algorithm?, Algorithms as a technology, Components of an algorithm, Example: Greatest common divisor, Algorithm's efficiency.
+
+Topic 2 – Getting Started: Insertion sort, Analyzing and designing algorithms, Merge sort (divide and conquer).
+
+Topic 3 – Growth of Functions: Complexity (worst-case, best-case, and average-case), Example: Sequential search, Growth rates of functions (polynomials, exponents, logarithms, summation, and factorials), Proofs by counterexample, contradiction, and induction.
+
+Topic 4 – Recurrences and Induction: Induction proofs, Recurrence equations, Recurrence trees, Substitution method, Iteration method, Master method.
+
+Topic 5 – Heap Sort: Heap property, Build heap, Heap sort, Performance comparisons (insertion sort, merge sort, and heap sort), Max-priority queues and basic operations (max, extract-max, increase-key, and insert).
+
+Topic 6 – Quick Sort: Advantages and disadvantages, Partitioning (choice of pivot: rightmost element, randomly, and median of three), Worst, best, and average case partitioning, Randomized quick sort.
+
+Topic 7 – Graphs: Graph terminologies, Representations of graphs, Breadth-first search, Depth-first search.
+
+Topic 8 – Minimum Spanning Trees: Finding a minimum spanning tree, Algorithms by Prim and Kruskal.",Required
+1915441,Data Visualization,3,Data Science,"On completion of this course, students should be able to: Understand principles and techniques for transforming raw data into visualizations, covering relative representation, quantity, dispersion, and multivariate visualization; Develop practical skills in data visualization using R, including the implementation of figure design principles; Apply theoretical understanding to real-world problem-solving, exploring techniques for visualizing amounts, distributions, proportions, and associations among quantitative variables; Demonstrate competence in solving problems through teamwork and communication skills in R programming.
+A) Understanding principles and techniques of transforming raw data into visualizations.
+B) Understanding principles of figure design and creating effective multi-panel figures.
+C) Developing practical skills in data visualization, from mapping data onto aesthetics to implementing figure design principles.
+D) Applying different techniques to data visualization.
+E) Explore real-world problems in the context of data visualization for effective representation.
+F) Demonstrating competence in solving real-world problems in R programming.
+G) Demonstrating teamwork and communication skills through group work activities.","This course presents a comprehensive exploration of data visualization essentials, covering techniques from transforming raw data to creating engaging visualizations using R programming language. Topics include Quantity Visualization, Dispersion Visualization, Relative Representation, Multivariate Visualization, Time Series Visualization. Students will gain proficiency in visualizing patterns, trends, geospatial data, uncertainty, and proportional representation. The curriculum also covers figure design principles, and hands-on implementation using R programming software.",Course,"Introduction to Data Visualization , Data Visualization Essentials , Quantity Visualization , Dispersion Visualization , Relative Representation , Multivariate Visualization , Time Series Visualization , Patterns and Trends Visualization , Geospatial Data Visualization , Uncertainty Visualization , Proportional Representation , Handling Overlapping , Precision in Data Visualization , Best Practices in Data Visualization , Course Wrap-up and Project Presentations.",Required
+1901765,Computer Networks,3,Computer Science,"The aim of the course is to enable students to (1) understand various details of networking protocols and architectures, (2) understand and analyze advanced Internet protocols, (3) discuss the impact of newly introduced protocols on network convergence and service offering, (4) run simulation to study and analyze network protocols, and (5) study and analyze network protocols.
+A1) Be able to understand various details of networking protocols and architectures.
+A2) Be able to understand and analyze advanced Internet protocols.
+A3) Know the principle of Internet mobility and its detailed protocol.
+B1) Discuss the details of commonly used protocols.
+B2) Discuss the impact of newly introduced protocols on network convergence and service offering.
+B3) Provide a design for new protocol extensions.
+C1) Use a simulation to study and analyze network protocols.
+D1) Discuss advanced network architectures and protocols.
+D2) Present certain state-of-art topics in computer networks.
+D3) Analyze and design new protocols.","This course builds on principles established in the undergraduate computer network course. Topics to be covered include: wireless network protocols, routing and discovery protocols, VLANs, Multicast protocols, Advanced topics in the Transport layer, Mobile IP, and quality of service principles.",Course,"Revisiting Major Concepts, Research Areas and Applications , OSI Model , Review of Basic Signaling , Channel Capacity , IPv4 and Network Design , VLANs , Advanced Routing Protocols: RIP, OSPF, BGP , Wireless (IEEE 802.11) , Quality of Service , Advanced Topics: Mobile IP , Software Defined Networking (SDN) , Discussion and Presentation of Class Project.",Required

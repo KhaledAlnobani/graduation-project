@@ -1,0 +1,3283 @@
+{
+  "completed_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "results": {
+    "1": [
+      {
+        "name": "CPU scheduling algorithms",
+        "description": "Algorithms that determine the order and duration of process execution on the CPU to optimize performance criteria such as throughput and latency."
+      },
+      {
+        "name": "User-level threads",
+        "description": "Lightweight execution units managed in user space, providing concurrency without kernel intervention."
+      },
+      {
+        "name": "Kernel-level threads",
+        "description": "Operating system-managed threads that execute in kernel mode, allowing true parallelism on multiprocessor systems."
+      },
+      {
+        "name": "Multithreading models",
+        "description": "Architectural approaches defining how multiple threads are mapped to processes and CPUs, such as many-to-one, one-to-one, and many-to-many."
+      },
+      {
+        "name": "Semaphores",
+        "description": "Synchronization primitives using integer counters to control access to shared resources and enforce mutual exclusion."
+      },
+      {
+        "name": "Monitor (synchronization construct)",
+        "description": "High-level concurrency mechanism encapsulating shared data and procedures with implicit mutual exclusion and condition variables."
+      },
+      {
+        "name": "Critical section problem",
+        "description": "Challenge of ensuring that only one process at a time executes a code segment accessing shared resources."
+      },
+      {
+        "name": "Synchronization hardware",
+        "description": "Processor-supported instructions and atomic operations that facilitate safe concurrent access to shared memory."
+      },
+      {
+        "name": "Deadlock prevention",
+        "description": "Techniques that structurally eliminate circular wait conditions to ensure deadlocks cannot arise."
+      },
+      {
+        "name": "Deadlock avoidance",
+        "description": "Dynamic resource allocation strategies that assess safe states before granting resources to avoid deadlocks."
+      },
+      {
+        "name": "Deadlock detection",
+        "description": "Algorithms that periodically examine resource allocation graphs to identify existing deadlocks."
+      },
+      {
+        "name": "Deadlock recovery",
+        "description": "Methods for breaking deadlocks, such as terminating processes or preempting resources."
+      },
+      {
+        "name": "Demand paging",
+        "description": "Virtual memory technique that loads pages into physical memory only when they are referenced."
+      },
+      {
+        "name": "Page replacement strategies",
+        "description": "Algorithms that decide which memory pages to evict when new pages must be loaded, e.g., LRU, FIFO."
+      },
+      {
+        "name": "File access methods",
+        "description": "Procedures for reading and writing data in files, such as sequential, direct, and indexed access."
+      },
+      {
+        "name": "File system mounting",
+        "description": "Process of attaching a file system hierarchy to a directory tree, making its files accessible."
+      },
+      {
+        "name": "Disk scheduling algorithms",
+        "description": "Methods that order disk I/O requests to minimize seek time and improve throughput, such as SCAN and C-SCAN."
+      },
+      {
+        "name": "Interprocess communication",
+        "description": "Mechanisms enabling processes to exchange data and synchronize, including pipes, message queues, and shared memory."
+      },
+      {
+        "name": "Process Control Block",
+        "description": "Data structure maintained by the OS containing a process's state, resources, and execution context."
+      },
+      {
+        "name": "Address binding",
+        "description": "Mapping of logical addresses to physical memory locations performed at compile, load, or execution time."
+      },
+      {
+        "name": "Virtual memory",
+        "description": "Abstraction that provides processes with an address space larger than physical memory using paging or segmentation."
+      },
+      {
+        "name": "Virtual machines",
+        "description": "Software emulations of hardware platforms that allow multiple isolated operating system instances to run concurrently."
+      },
+      {
+        "name": "Protection mechanisms",
+        "description": "OS features that enforce access control policies to restrict operations on resources."
+      },
+      {
+        "name": "Security mechanisms",
+        "description": "Techniques such as authentication, encryption, and auditing that safeguard system integrity and confidentiality."
+      },
+      {
+        "name": "Distributed system structures",
+        "description": "Architectural designs that coordinate multiple networked computers to provide unified services and resource sharing."
+      }
+    ],
+    "2": [
+      {
+        "name": "Feature Extraction",
+        "description": "Process of deriving informative attributes from raw data to represent underlying patterns for analysis."
+      },
+      {
+        "name": "Feature Selection",
+        "description": "Technique for identifying and retaining a subset of relevant features to improve model performance and reduce dimensionality."
+      },
+      {
+        "name": "Distance-Based Classification",
+        "description": "Classification method that assigns class labels based on distances between data points and class prototypes or neighbors."
+      },
+      {
+        "name": "Statistics-Based Classification",
+        "description": "Approach that uses statistical models, such as probability distributions, to predict class membership."
+      },
+      {
+        "name": "Class Model Inference",
+        "description": "Deriving probabilistic or parametric representations of classes from training data to support classification."
+      },
+      {
+        "name": "Classifier Testing",
+        "description": "Evaluating a trained classifier's performance on unseen data to assess predictive accuracy."
+      },
+      {
+        "name": "Classifier Validation",
+        "description": "Procedures for estimating a model's generalization ability, often using cross‑validation or hold‑out sets."
+      },
+      {
+        "name": "Ensemble Classification",
+        "description": "Combining predictions from multiple classifiers to improve overall decision accuracy."
+      },
+      {
+        "name": "Model-Free Classification",
+        "description": "Classification techniques that do not assume an explicit parametric model, e.g., nearest‑neighbor methods."
+      },
+      {
+        "name": "Meta-learning",
+        "description": "Learning to adapt or select learning algorithms based on experience across multiple tasks."
+      },
+      {
+        "name": "Data Preprocessing",
+        "description": "Transforming raw data through cleaning, normalization, and formatting to prepare for analysis."
+      },
+      {
+        "name": "Pattern Representation",
+        "description": "Encoding patterns in a structured form, such as vectors or feature spaces, for computational processing."
+      },
+      {
+        "name": "Python",
+        "description": "High‑level programming language widely used for data analysis, machine learning, and scientific computing."
+      },
+      {
+        "name": "Deep Learning Libraries",
+        "description": "Software frameworks, such as TensorFlow or PyTorch, that provide building blocks for constructing and training neural network models."
+      }
+    ],
+    "3": [
+      {
+        "name": "Caesar Cipher",
+        "description": "A substitution cipher that shifts each plaintext letter by a fixed number of positions in the alphabet."
+      },
+      {
+        "name": "Substitution Cipher",
+        "description": "A cipher that replaces each plaintext symbol with a different ciphertext symbol according to a fixed mapping."
+      },
+      {
+        "name": "Playfair Cipher",
+        "description": "A digraph substitution cipher that encrypts pairs of letters using a 5×5 matrix keyed by a secret phrase."
+      },
+      {
+        "name": "Monoalphabetic Cipher",
+        "description": "A substitution cipher using a single, fixed alphabetic mapping for all plaintext letters."
+      },
+      {
+        "name": "Vigenère Cipher",
+        "description": "A polyalphabetic cipher that encrypts text using a repeating keyword to select Caesar shifts for each letter."
+      },
+      {
+        "name": "Vernam Cipher",
+        "description": "A stream cipher that combines plaintext with a random key of equal length using bitwise XOR, achieving perfect secrecy."
+      },
+      {
+        "name": "One-time Pad",
+        "description": "An encryption method using a random key equal in length to the message, combined via XOR, providing information-theoretic security."
+      },
+      {
+        "name": "Columnar Transposition Cipher",
+        "description": "A permutation cipher that writes plaintext into rows of a grid and reads columns according to a keyword order."
+      },
+      {
+        "name": "Data Encryption Standard (DES)",
+        "description": "A symmetric block cipher that encrypts 64-bit blocks using a 56-bit key through 16 Feistel rounds."
+      },
+      {
+        "name": "Triple DES (3DES)",
+        "description": "A symmetric encryption scheme applying DES three times with either two or three keys to increase effective key length."
+      },
+      {
+        "name": "Advanced Encryption Standard (AES)",
+        "description": "A symmetric block cipher that encrypts 128-bit blocks using 128/192/256-bit keys with substitution‑permutation network rounds."
+      },
+      {
+        "name": "RSA Algorithm",
+        "description": "An asymmetric encryption and signature scheme based on the computational difficulty of factoring large composite integers."
+      },
+      {
+        "name": "Diffie-Hellman Key Exchange",
+        "description": "A protocol that enables two parties to jointly derive a shared secret over an insecure channel using modular exponentiation."
+      },
+      {
+        "name": "Cryptographic Hash Functions",
+        "description": "Deterministic algorithms that map arbitrary input data to fixed-size digests, providing preimage resistance and collision resistance."
+      },
+      {
+        "name": "Message Authentication Code (MAC)",
+        "description": "A short tag generated from a message and secret key to verify data integrity and authenticity."
+      },
+      {
+        "name": "Digital Signature",
+        "description": "A cryptographic construct that binds a signer’s private key to a message, enabling verification of origin and integrity."
+      },
+      {
+        "name": "Public Key Infrastructure (PKI) Certificates",
+        "description": "Digitally signed documents that bind public keys to entity identities, enabling trusted public key distribution."
+      },
+      {
+        "name": "Transport Layer Security (TLS)",
+        "description": "A protocol that provides encrypted, authenticated communication over networks using handshake negotiation of cryptographic parameters."
+      },
+      {
+        "name": "IP Security (IPSec)",
+        "description": "A suite of protocols that encrypt and authenticate IP packets to secure network layer communications."
+      },
+      {
+        "name": "Firewalls",
+        "description": "Network devices or software that enforce security policies by filtering inbound and outbound traffic based on predefined rules."
+      },
+      {
+        "name": "SQL Injection",
+        "description": "An attack technique that injects malicious SQL code into queries to manipulate or retrieve unauthorized database information."
+      },
+      {
+        "name": "Cross-site Scripting (XSS)",
+        "description": "A web vulnerability where attackers inject client-side scripts into pages viewed by other users to hijack sessions or steal data."
+      },
+      {
+        "name": "Buffer Overflow",
+        "description": "A programming error where data exceeds a memory buffer’s bounds, potentially allowing arbitrary code execution."
+      },
+      {
+        "name": "Steganography",
+        "description": "The practice of concealing hidden information within ordinary digital media to avoid detection."
+      },
+      {
+        "name": "Key Distribution",
+        "description": "Methods for securely delivering cryptographic keys to parties, such as using public key exchange or trusted authorities."
+      },
+      {
+        "name": "Access Control",
+        "description": "Mechanisms that restrict resource usage to authorized subjects based on policies like role‑based or discretionary models."
+      },
+      {
+        "name": "Authentication",
+        "description": "The process of verifying the identity of a user or system, often via passwords, tokens, or biometric factors."
+      },
+      {
+        "name": "Risk Management",
+        "description": "A systematic approach to identifying, assessing, and mitigating security threats to protect assets."
+      },
+      {
+        "name": "Packet Sniffing",
+        "description": "The capture and analysis of network packets to monitor traffic or intercept data."
+      },
+      {
+        "name": "Spoofing",
+        "description": "The falsification of network packet source information to masquerade as a trusted entity."
+      }
+    ],
+    "4": [
+      {
+        "name": "Extreme Programming",
+        "description": "An agile software development methodology emphasizing frequent releases, pair programming, continuous integration, and customer involvement."
+      },
+      {
+        "name": "Scrum",
+        "description": "A lightweight agile framework that organizes work into time‑boxed sprints, using roles, events, and artifacts to manage product development."
+      },
+      {
+        "name": "Waterfall model",
+        "description": "A sequential software development lifecycle where each phase (requirements, design, implementation, verification, maintenance) is completed before the next begins."
+      },
+      {
+        "name": "Rational Unified Process",
+        "description": "An iterative software development framework that structures activities into phases and disciplines, integrating use‑case driven, architecture‑centric, and risk‑focused practices."
+      },
+      {
+        "name": "Unified Modeling Language",
+        "description": "A standardized visual language for specifying, constructing, and documenting object‑oriented software systems through various diagram types."
+      },
+      {
+        "name": "UML Use Case Diagram",
+        "description": "A UML diagram that captures functional requirements by illustrating actors, their goals, and interactions with system use cases."
+      },
+      {
+        "name": "UML Class Diagram",
+        "description": "A UML structural diagram that models system classes, attributes, operations, and relationships such as inheritance and associations."
+      },
+      {
+        "name": "User Stories",
+        "description": "Short, informal requirements statements describing a user’s need, goal, and benefit, typically formatted as “As a … I want … so that …”."
+      },
+      {
+        "name": "Requirements elicitation interviews",
+        "description": "A technique for gathering stakeholder information through structured or semi‑structured conversations to uncover functional and non‑functional system needs."
+      },
+      {
+        "name": "Software requirements specification",
+        "description": "A formal document that precisely defines system functionality, performance, interfaces, and constraints to guide design and verification."
+      },
+      {
+        "name": "Requirements validation",
+        "description": "The process of confirming that documented requirements accurately reflect stakeholder intentions and are feasible, complete, and testable."
+      },
+      {
+        "name": "Requirements management tool",
+        "description": "Software that tracks, organizes, and controls changes to requirements throughout the project lifecycle."
+      },
+      {
+        "name": "Project scheduling",
+        "description": "The activity of allocating tasks to time periods, defining start and finish dates, and sequencing dependencies to create a project timeline."
+      },
+      {
+        "name": "Risk management",
+        "description": "The systematic identification, analysis, and mitigation of potential project threats to minimize impact on objectives."
+      },
+      {
+        "name": "Software quality planning",
+        "description": "Defining quality objectives, standards, and processes to ensure that software products meet specified requirements and stakeholder expectations."
+      },
+      {
+        "name": "Software inspections",
+        "description": "A formal peer review technique where reviewers examine source code or documents to detect defects early without executing the software."
+      },
+      {
+        "name": "Software measurement",
+        "description": "Quantitative assessment of software attributes such as size, complexity, and performance to support management and improvement decisions."
+      },
+      {
+        "name": "Software architecture",
+        "description": "The high‑level structural design of a system, defining components, their interfaces, and the patterns governing their interaction."
+      },
+      {
+        "name": "Software testing",
+        "description": "The practice of executing software with controlled inputs to verify that it behaves as expected and to uncover defects."
+      },
+      {
+        "name": "DevOps",
+        "description": "A set of practices that integrate software development and IT operations to enable continuous delivery, automation, and collaboration."
+      },
+      {
+        "name": "Code management",
+        "description": "Version control processes and tools that track changes to source code, support branching, merging, and collaborative development."
+      },
+      {
+        "name": "Test‑first development",
+        "description": "A development approach where tests are written before code, guiding design and ensuring functionality from the outset."
+      },
+      {
+        "name": "Model‑driven engineering",
+        "description": "An approach that uses abstract models as primary artifacts, automatically generating code and other artifacts through model transformations."
+      },
+      {
+        "name": "Software estimation techniques",
+        "description": "Methods such as expert judgment, analogy, and parametric models used to predict effort, duration, and cost of software projects."
+      }
+    ],
+    "8": [
+      {
+        "name": "IEEE 802.11",
+        "description": "A set of standards defining wireless local area network communication, specifying physical and MAC layer protocols for Wi‑Fi."
+      },
+      {
+        "name": "Routing Information Protocol",
+        "description": "A distance‑vector interior gateway protocol that exchanges routing information to determine shortest paths within an autonomous system."
+      },
+      {
+        "name": "Open Shortest Path First",
+        "description": "A link‑state interior gateway protocol that builds a complete network topology map to compute shortest‑path routes using Dijkstra's algorithm."
+      },
+      {
+        "name": "Border Gateway Protocol",
+        "description": "An exterior gateway protocol that exchanges routing and reachability information between autonomous systems on the Internet."
+      },
+      {
+        "name": "Virtual LAN",
+        "description": "A network segmentation technique that partitions a physical LAN into separate broadcast domains using switch configuration and tagging."
+      },
+      {
+        "name": "Mobile IP",
+        "description": "A protocol enabling seamless IP connectivity for mobile nodes by maintaining a permanent home address while routing traffic through a foreign agent."
+      },
+      {
+        "name": "Quality of Service",
+        "description": "Mechanisms that prioritize and manage network traffic to guarantee bandwidth, latency, and reliability for specific applications."
+      },
+      {
+        "name": "Multicast protocols",
+        "description": "Communication methods that deliver a single data stream to multiple recipients efficiently, using group management and routing techniques."
+      },
+      {
+        "name": "OSI Model",
+        "description": "A conceptual framework that defines seven hierarchical layers for standardizing network functions and interactions."
+      },
+      {
+        "name": "Channel Capacity",
+        "description": "The maximum theoretical data rate of a communication channel, defined by Shannon's theorem based on bandwidth and signal‑to‑noise ratio."
+      },
+      {
+        "name": "IPv4",
+        "description": "The fourth version of the Internet Protocol, providing 32‑bit addressing and routing for packet‑switched networks."
+      },
+      {
+        "name": "Software Defined Networking",
+        "description": "An architecture that separates the control plane from the data plane, allowing programmable network management via centralized controllers."
+      },
+      {
+        "name": "Network Design",
+        "description": "The process of planning and structuring network topology, addressing, and device placement to meet performance and reliability requirements."
+      }
+    ],
+    "7": [
+      {
+        "name": "R",
+        "description": "R is a programming language and environment for statistical computing and graphics, widely used for data analysis and visualization."
+      },
+      {
+        "name": "Quantity Visualization",
+        "description": "Quantity visualization techniques display absolute magnitudes of data using visual encodings such as bar lengths, area, or position to compare values."
+      },
+      {
+        "name": "Dispersion Visualization",
+        "description": "Dispersion visualization methods illustrate the spread or variability of data points, often using box plots, violin plots, or error bars."
+      },
+      {
+        "name": "Relative Representation",
+        "description": "Relative representation visualizes ratios or proportions between categories, commonly employing stacked bar charts, pie charts, or normalized histograms."
+      },
+      {
+        "name": "Multivariate Visualization",
+        "description": "Multivariate visualization depicts relationships among three or more variables using techniques like scatterplot matrices, parallel coordinates, or heatmaps."
+      },
+      {
+        "name": "Time Series Visualization",
+        "description": "Time series visualization presents data points ordered in time, using line charts, area charts, or temporal heatmaps to reveal trends and patterns."
+      },
+      {
+        "name": "Geospatial Data Visualization",
+        "description": "Geospatial data visualization maps spatial information onto geographic coordinates, employing choropleth maps, point maps, or heatmaps to show location-based patterns."
+      },
+      {
+        "name": "Uncertainty Visualization",
+        "description": "Uncertainty visualization conveys confidence or variability in data through visual elements such as error bands, confidence intervals, or probabilistic shading."
+      },
+      {
+        "name": "Proportional Representation",
+        "description": "Proportional representation visualizes parts of a whole using area- or angle-based encodings like pie charts or treemaps to reflect relative sizes."
+      },
+      {
+        "name": "Figure design principles",
+        "description": "Figure design principles are guidelines for creating clear, effective visualizations, covering aspects like layout, color, labeling, and visual hierarchy."
+      },
+      {
+        "name": "Multi-panel figures",
+        "description": "Multi-panel figures arrange multiple related plots within a single composite layout to facilitate comparative analysis across variables or conditions."
+      },
+      {
+        "name": "Mapping data onto aesthetics",
+        "description": "Mapping data onto aesthetics assigns data variables to visual properties such as position, color, size, or shape to encode information in a plot."
+      }
+    ],
+    "0": [
+      {
+        "name": "NoSQL Databases",
+        "description": "Database systems that forgo traditional relational schemas, offering flexible data models and horizontal scalability."
+      },
+      {
+        "name": "CAP Theorem",
+        "description": "Principle stating a distributed system can simultaneously provide at most two of Consistency, Availability, and Partition tolerance."
+      },
+      {
+        "name": "ACID",
+        "description": "Set of properties—Atomicity, Consistency, Isolation, Durability—ensuring reliable transaction processing in databases."
+      },
+      {
+        "name": "BASE",
+        "description": "Consistency model for NoSQL systems emphasizing Basically Available, Soft state, Eventual consistency."
+      },
+      {
+        "name": "Distributed Database",
+        "description": "A database spread across multiple networked nodes, enabling data partitioning and replication."
+      },
+      {
+        "name": "Data Consistency",
+        "description": "Guarantee that all replicas reflect the same data values after updates."
+      },
+      {
+        "name": "Data Availability",
+        "description": "Ability of a system to remain operational and serve requests despite failures."
+      },
+      {
+        "name": "Scalability",
+        "description": "Capability to handle increased load by adding resources, often horizontally."
+      },
+      {
+        "name": "Quorum",
+        "description": "A majority-based protocol requiring a subset of nodes to agree before an operation commits."
+      },
+      {
+        "name": "Key-Value Database",
+        "description": "A storage system that maps unique keys to opaque values for fast retrieval."
+      },
+      {
+        "name": "Cache",
+        "description": "A high-speed storage layer that temporarily holds frequently accessed data to reduce latency."
+      },
+      {
+        "name": "In-Memory Key-Value Store",
+        "description": "A key-value database that keeps all data in RAM for ultra-low latency access."
+      },
+      {
+        "name": "On-Disk Key-Value Store",
+        "description": "A key-value database that persists data on disk, balancing durability with performance."
+      },
+      {
+        "name": "Master-Slave Replication",
+        "description": "Replication model where a primary node handles writes and propagates changes to secondary read-only nodes."
+      },
+      {
+        "name": "Masterless Replication",
+        "description": "Replication architecture where all nodes are equal peers, each capable of handling reads and writes."
+      },
+      {
+        "name": "Hash Function",
+        "description": "Algorithm that maps input data to fixed-size hash values, used for key distribution in storage systems."
+      },
+      {
+        "name": "Namespace",
+        "description": "Logical grouping that isolates keys to avoid naming collisions within a key-value store."
+      },
+      {
+        "name": "Partition Key",
+        "description": "Attribute used to determine data placement across partitions in distributed storage."
+      },
+      {
+        "name": "Cluster",
+        "description": "Set of interconnected nodes that work together to provide a unified database service."
+      },
+      {
+        "name": "Ring",
+        "description": "Topology where nodes are arranged in a circular fashion, often used in consistent hashing."
+      },
+      {
+        "name": "Replication",
+        "description": "Process of copying data across multiple nodes to improve fault tolerance and read performance."
+      },
+      {
+        "name": "Collision Handling",
+        "description": "Techniques such as chaining or open addressing to resolve hash value conflicts."
+      },
+      {
+        "name": "Compression",
+        "description": "Method of reducing data size for storage efficiency, often applied to values in key-value stores."
+      },
+      {
+        "name": "Column Family Database",
+        "description": "A NoSQL model organizing data into rows with flexible column families, enabling sparse storage."
+      },
+      {
+        "name": "Google BigTable",
+        "description": "A distributed, column-family NoSQL database developed by Google for large-scale data storage."
+      },
+      {
+        "name": "Column Family",
+        "description": "Group of related columns stored together within a row in a column-family database."
+      },
+      {
+        "name": "Row Key",
+        "description": "Primary identifier for a row in a column-family database, used for data retrieval."
+      },
+      {
+        "name": "Keyspace",
+        "description": "Top-level namespace that groups column families in a column-family database."
+      },
+      {
+        "name": "Denormalization",
+        "description": "Design approach that duplicates data to reduce join operations and improve read performance."
+      },
+      {
+        "name": "Hotspotting",
+        "description": "Performance issue where a disproportionate amount of traffic targets a single partition or node."
+      },
+      {
+        "name": "Column Versioning",
+        "description": "Storing multiple timestamped versions of a column value to support temporal queries."
+      },
+      {
+        "name": "Atomic Row Operations",
+        "description": "Operations that read or write an entire row as a single indivisible transaction."
+      },
+      {
+        "name": "Statistical Analysis",
+        "description": "Application of descriptive and inferential statistics to summarize and interpret large datasets."
+      },
+      {
+        "name": "Machine Learning",
+        "description": "Algorithmic techniques that enable systems to learn patterns from data and make predictions."
+      },
+      {
+        "name": "Document Database",
+        "description": "NoSQL system storing semi-structured data as self-contained documents, often in JSON format."
+      },
+      {
+        "name": "MongoDB",
+        "description": "A widely used open-source document database that stores data as BSON (binary JSON) documents."
+      },
+      {
+        "name": "JSON",
+        "description": "Lightweight data-interchange format using key-value pairs and hierarchical structures."
+      },
+      {
+        "name": "Collection",
+        "description": "Container grouping related documents within a document database."
+      },
+      {
+        "name": "Embedded Document",
+        "description": "A document nested within another document to represent hierarchical relationships."
+      },
+      {
+        "name": "Schemaless",
+        "description": "Data model allowing documents to have varying structures without a predefined schema."
+      },
+      {
+        "name": "Polymorphic Schema",
+        "description": "Design where documents of the same collection can have different fields and types."
+      },
+      {
+        "name": "Sharding",
+        "description": "Horizontal partitioning technique that distributes data across multiple servers based on a shard key."
+      },
+      {
+        "name": "Graph Database",
+        "description": "Database that models data as nodes and edges, enabling efficient traversal of relationships."
+      },
+      {
+        "name": "Graph Modeling",
+        "description": "Design process of representing entities as vertices and their connections as edges."
+      },
+      {
+        "name": "Social Network Graph",
+        "description": "Graph structure representing users as nodes and their relationships as edges, typical use case for graph databases."
+      }
+    ],
+    "5": [
+      {
+        "name": "PHP",
+        "description": "PHP is a server-side scripting language used to generate dynamic web pages and handle backend logic."
+      },
+      {
+        "name": "MySQL",
+        "description": "MySQL is an open-source relational database management system that stores and retrieves structured data using SQL."
+      },
+      {
+        "name": "XAMPP",
+        "description": "XAMPP is a cross‑platform package that bundles Apache, MySQL, PHP, and Perl for local web development."
+      },
+      {
+        "name": "WAMP",
+        "description": "WAMP is a Windows-based stack providing Apache, MySQL, and PHP for developing and testing web applications."
+      },
+      {
+        "name": "Tomcat",
+        "description": "Apache Tomcat is a Java servlet container that can host web applications and serve dynamic content."
+      },
+      {
+        "name": "phpMyAdmin",
+        "description": "phpMyAdmin is a web-based interface for managing MySQL databases, allowing query execution and schema administration."
+      },
+      {
+        "name": "XHTML",
+        "description": "XHTML is a markup language that combines HTML and XML syntax rules for well‑structured web documents."
+      },
+      {
+        "name": "CSS",
+        "description": "CSS (Cascading Style Sheets) defines presentation rules for HTML/XHTML elements, controlling layout, colors, and typography."
+      },
+      {
+        "name": "JavaScript",
+        "description": "JavaScript is a client‑side scripting language that enables interactive behavior and dynamic content in web browsers."
+      },
+      {
+        "name": "AJAX",
+        "description": "AJAX (Asynchronous JavaScript and XML) allows web pages to exchange data with a server without full page reloads."
+      },
+      {
+        "name": "Regular Expressions",
+        "description": "Regular Expressions are pattern‑matching strings used to search, validate, and manipulate text."
+      },
+      {
+        "name": "HTML Form Processing",
+        "description": "HTML Form Processing handles user‑submitted data from web forms, parsing inputs and performing server‑side validation."
+      },
+      {
+        "name": "File Handling",
+        "description": "File Handling provides operations to read, write, upload, and manage files and directories on a server."
+      },
+      {
+        "name": "State Management",
+        "description": "State Management maintains user context across HTTP requests using mechanisms such as sessions, cookies, or tokens."
+      },
+      {
+        "name": "Web Services",
+        "description": "Web Services expose functionality over a network using standardized protocols like HTTP, enabling programmatic interaction between applications."
+      },
+      {
+        "name": "Object-oriented Programming",
+        "description": "Object-oriented Programming structures code into classes and objects, supporting inheritance, encapsulation, and polymorphism."
+      },
+      {
+        "name": "Embedded SQL",
+        "description": "Embedded SQL integrates SQL statements directly within host language code to interact with relational databases."
+      },
+      {
+        "name": "N-tier Architecture",
+        "description": "N-tier Architecture separates application logic into distinct layers (presentation, business, data) to improve scalability and maintainability."
+      },
+      {
+        "name": "Cookies",
+        "description": "Cookies are small data pieces stored on the client side to preserve user preferences and session identifiers."
+      },
+      {
+        "name": "Sessions",
+        "description": "Sessions store server‑side data linked to a client, enabling persistent state across multiple requests."
+      },
+      {
+        "name": "Email Sending",
+        "description": "Email Sending uses server‑side functions to compose and transmit messages via SMTP protocols."
+      },
+      {
+        "name": "User Authentication",
+        "description": "User Authentication verifies identity credentials, granting access to protected resources."
+      },
+      {
+        "name": "Arrays",
+        "description": "Arrays are ordered collections of elements that can be indexed and iterated in programming languages."
+      },
+      {
+        "name": "Functions",
+        "description": "Functions encapsulate reusable code blocks that accept inputs, perform operations, and return results."
+      },
+      {
+        "name": "String Functions",
+        "description": "String Functions perform operations such as concatenation, trimming, and searching on textual data."
+      },
+      {
+        "name": "Operators",
+        "description": "Operators perform arithmetic, logical, and comparison operations on operands within expressions."
+      },
+      {
+        "name": "Variables and Constants",
+        "description": "Variables store mutable data values, while constants hold immutable values defined at compile time."
+      },
+      {
+        "name": "Data Types",
+        "description": "Data Types define the kind of values (e.g., integer, string, boolean) that variables can hold."
+      }
+    ],
+    "6": [
+      {
+        "name": "Insertion Sort",
+        "description": "Insertion Sort is a comparison-based sorting algorithm that builds the final sorted array one element at a time by inserting each element into its proper position."
+      },
+      {
+        "name": "Merge Sort",
+        "description": "Merge Sort is a divide-and-conquer sorting algorithm that recursively splits arrays, sorts subarrays, and merges them to produce a sorted sequence."
+      },
+      {
+        "name": "Heap Sort",
+        "description": "Heap Sort sorts elements by first building a binary heap and then repeatedly extracting the maximum element to produce a sorted array."
+      },
+      {
+        "name": "Quick Sort",
+        "description": "Quick Sort is a divide-and-conquer sorting algorithm that partitions an array around a pivot and recursively sorts the subarrays."
+      },
+      {
+        "name": "Randomized Quick Sort",
+        "description": "Randomized Quick Sort selects a pivot uniformly at random to improve average-case performance and reduce the likelihood of worst-case partitions."
+      },
+      {
+        "name": "Sequential Search",
+        "description": "Sequential Search, also known as linear search, examines each element in a list in order until the target value is found or the list ends."
+      },
+      {
+        "name": "Breadth-First Search",
+        "description": "Breadth-First Search is a graph traversal algorithm that explores vertices level by level using a queue to find shortest path distances in unweighted graphs."
+      },
+      {
+        "name": "Depth-First Search",
+        "description": "Depth-First Search is a graph traversal algorithm that explores as far as possible along each branch before backtracking, using a stack or recursion."
+      },
+      {
+        "name": "Prim's Algorithm",
+        "description": "Prim's Algorithm constructs a minimum spanning tree by repeatedly adding the cheapest edge that expands the growing tree from a selected start vertex."
+      },
+      {
+        "name": "Kruskal's Algorithm",
+        "description": "Kruskal's Algorithm builds a minimum spanning tree by sorting all edges and adding the smallest edge that does not create a cycle, using a disjoint-set structure."
+      },
+      {
+        "name": "Big O Notation",
+        "description": "Big O Notation describes an upper bound on the growth rate of an algorithm's running time or space usage as input size increases."
+      },
+      {
+        "name": "Big Omega Notation",
+        "description": "Big Omega Notation provides a lower bound on the asymptotic growth of an algorithm's resource consumption."
+      },
+      {
+        "name": "Big Theta Notation",
+        "description": "Big Theta Notation characterizes a tight bound, indicating that an algorithm's complexity grows both at least and at most proportionally to a given function."
+      },
+      {
+        "name": "Algorithm Complexity",
+        "description": "Algorithm Complexity quantifies the amount of time or space an algorithm requires relative to input size, often expressed using asymptotic notations."
+      },
+      {
+        "name": "Worst-Case Complexity",
+        "description": "Worst-Case Complexity denotes the maximum resource usage an algorithm may incur over all possible inputs of a given size."
+      },
+      {
+        "name": "Best-Case Complexity",
+        "description": "Best-Case Complexity denotes the minimal resource usage an algorithm may exhibit for some inputs of a given size."
+      },
+      {
+        "name": "Average-Case Complexity",
+        "description": "Average-Case Complexity estimates the expected resource usage of an algorithm averaged over a distribution of inputs."
+      },
+      {
+        "name": "Recurrence Equation",
+        "description": "A Recurrence Equation expresses the running time of a recursive algorithm in terms of its size on smaller subproblems."
+      },
+      {
+        "name": "Master Method",
+        "description": "The Master Method provides a closed-form asymptotic solution for divide-and-conquer recurrences of the form T(n)=aT(n/b)+f(n)."
+      },
+      {
+        "name": "Recurrence Tree",
+        "description": "A Recurrence Tree visualizes the expansion of a recurrence relation to sum contributions across recursive levels."
+      },
+      {
+        "name": "Substitution Method",
+        "description": "The Substitution Method proves asymptotic bounds by assuming a form for the solution and verifying it via mathematical induction."
+      },
+      {
+        "name": "Iteration Method",
+        "description": "The Iteration Method solves recurrences by repeatedly expanding the relation to express the solution as a summation."
+      },
+      {
+        "name": "Induction Proof",
+        "description": "An Induction Proof establishes a statement for all natural numbers by proving a base case and an inductive step."
+      },
+      {
+        "name": "Proof by Contradiction",
+        "description": "Proof by Contradiction demonstrates a statement's truth by assuming its negation leads to a logical inconsistency."
+      },
+      {
+        "name": "Divide-and-Conquer Algorithm",
+        "description": "Divide-and-Conquer Algorithms solve problems by recursively breaking them into smaller subproblems, solving each, and combining the results."
+      },
+      {
+        "name": "Greedy Algorithm",
+        "description": "Greedy Algorithms build a solution iteratively by selecting the locally optimal choice at each step, aiming for a globally optimal result."
+      },
+      {
+        "name": "Sequential Algorithm",
+        "description": "Sequential Algorithms process input elements in a linear order without recursion or parallelism."
+      },
+      {
+        "name": "Max-Priority Queue",
+        "description": "A Max-Priority Queue is an abstract data type that supports insertion and extraction of the maximum element efficiently, often implemented with a binary heap."
+      },
+      {
+        "name": "Heap Property",
+        "description": "The Heap Property requires each parent node in a binary heap to be greater than or equal to its child nodes, ensuring the maximum element resides at the root."
+      },
+      {
+        "name": "Graph Representation",
+        "description": "Graph Representation defines how vertices and edges are stored, commonly using adjacency matrices or adjacency lists."
+      },
+      {
+        "name": "Directed Graph",
+        "description": "A Directed Graph is a set of vertices connected by edges having a direction from a source vertex to a target vertex."
+      },
+      {
+        "name": "Undirected Graph",
+        "description": "An Undirected Graph consists of vertices connected by edges without orientation, allowing traversal in both directions."
+      },
+      {
+        "name": "Strongly Connected Graph",
+        "description": "A Strongly Connected Graph is a directed graph where every vertex is reachable from every other vertex via directed paths."
+      },
+      {
+        "name": "Weakly Connected Graph",
+        "description": "A Weakly Connected Graph is a directed graph that becomes connected when edge directions are ignored."
+      },
+      {
+        "name": "Tree",
+        "description": "A Tree is an acyclic connected graph where any two vertices are linked by exactly one simple path."
+      },
+      {
+        "name": "Forest",
+        "description": "A Forest is a disjoint collection of trees, representing an acyclic graph with multiple components."
+      },
+      {
+        "name": "Path",
+        "description": "A Path is a sequence of edges connecting a series of distinct vertices in a graph."
+      },
+      {
+        "name": "Cycle",
+        "description": "A Cycle is a path that starts and ends at the same vertex with at least one edge."
+      }
+    ],
+    "9": [
+      {
+        "name": "Propositional Logic",
+        "description": "A formal system using Boolean variables and logical connectives to evaluate truth of statements and construct logical expressions."
+      },
+      {
+        "name": "Predicate Logic",
+        "description": "An extension of propositional logic that incorporates quantifiers and predicates to express statements about objects and their properties."
+      },
+      {
+        "name": "Propositional Equivalences",
+        "description": "Logical identities that allow transformation of propositional formulas while preserving truth values, such as De Morgan's laws and distributive laws."
+      },
+      {
+        "name": "Quantifiers",
+        "description": "Symbols (∀, ∃) that specify the scope of variables in predicate logic, indicating universal or existential statements."
+      },
+      {
+        "name": "Nested Quantifiers",
+        "description": "Quantifier expressions placed within the scope of other quantifiers to express complex statements about multiple variables."
+      },
+      {
+        "name": "Rules of Inference",
+        "description": "Logical deduction patterns, such as Modus Ponens and Modus Tollens, used to derive conclusions from premises."
+      },
+      {
+        "name": "Proof Techniques",
+        "description": "Systematic methods for establishing mathematical statements, including direct proof, contradiction, contrapositive, and construction."
+      },
+      {
+        "name": "Mathematical Induction",
+        "description": "A proof method that establishes a base case and proves that if a statement holds for n, it holds for n + 1."
+      },
+      {
+        "name": "Set Theory",
+        "description": "The study of collections of distinct objects, focusing on membership, subsets, unions, intersections, and complements."
+      },
+      {
+        "name": "Set Operations",
+        "description": "Operations on sets such as union, intersection, difference, and Cartesian product that combine or relate elements."
+      },
+      {
+        "name": "Functions",
+        "description": "Mappings from a domain to a codomain that assign exactly one output value to each input element."
+      },
+      {
+        "name": "Sequences",
+        "description": "Ordered lists of elements indexed by integers, often defined by recurrence or explicit formulas."
+      },
+      {
+        "name": "Summations",
+        "description": "Notation (∑) representing the addition of a sequence of terms over a specified index range."
+      },
+      {
+        "name": "Matrices",
+        "description": "Rectangular arrays of numbers or symbols that represent linear transformations and support operations like addition and multiplication."
+      },
+      {
+        "name": "Divisibility",
+        "description": "A relation between integers where one integer is a multiple of another without remainder."
+      },
+      {
+        "name": "Modular Arithmetic",
+        "description": "Arithmetic system dealing with integers modulo a fixed positive number, focusing on congruence classes."
+      },
+      {
+        "name": "Prime Numbers",
+        "description": "Integers greater than 1 whose only positive divisors are 1 and themselves."
+      },
+      {
+        "name": "Greatest Common Divisor",
+        "description": "The largest integer that divides two or more integers without leaving a remainder."
+      },
+      {
+        "name": "Least Common Multiple",
+        "description": "The smallest positive integer that is a multiple of each integer in a given set."
+      },
+      {
+        "name": "Relations",
+        "description": "Subsets of Cartesian products that associate elements of one set with elements of another."
+      },
+      {
+        "name": "Relation Representation",
+        "description": "Ways to depict relations, such as matrices, directed graphs, or ordered pairs."
+      },
+      {
+        "name": "Relation Closures",
+        "description": "Extended relations that add properties like reflexivity, symmetry, or transitivity to satisfy specific criteria."
+      },
+      {
+        "name": "Equivalence Relations",
+        "description": "Relations that are reflexive, symmetric, and transitive, partitioning a set into equivalence classes."
+      },
+      {
+        "name": "Partial Orderings",
+        "description": "Binary relations that are reflexive, antisymmetric, and transitive, defining a hierarchy among elements."
+      },
+      {
+        "name": "Graphs",
+        "description": "Mathematical structures consisting of vertices connected by edges, used to model pairwise relationships."
+      },
+      {
+        "name": "Graph Models",
+        "description": "Representations of real-world problems using graphs, such as network flow or social networks."
+      },
+      {
+        "name": "Graph Terminology",
+        "description": "Standard vocabulary for graphs, including vertices, edges, degree, path, cycle, and adjacency."
+      },
+      {
+        "name": "Special Graph Types",
+        "description": "Specific categories of graphs like trees, bipartite, complete, and planar graphs."
+      },
+      {
+        "name": "Graph Connectivity",
+        "description": "A property describing whether there exists a path between every pair of vertices in a graph."
+      },
+      {
+        "name": "Trees",
+        "description": "Connected acyclic graphs where any two vertices are linked by exactly one simple path."
+      },
+      {
+        "name": "Tree Traversal",
+        "description": "Algorithms for visiting all nodes of a tree in systematic orders such as preorder, inorder, and postorder."
+      }
+    ],
+    "10": [
+      {
+        "name": "Vectors",
+        "description": "Mathematical objects representing magnitude and direction in a coordinate space, used as fundamental entities in linear algebra computations."
+      },
+      {
+        "name": "Vector Addition",
+        "description": "Operation that combines two vectors component‑wise to produce a resultant vector."
+      },
+      {
+        "name": "Scalar Multiplication",
+        "description": "Multiplying a vector by a scalar, scaling its magnitude without changing its direction."
+      },
+      {
+        "name": "Inner Product",
+        "description": "A binary operation that maps two vectors to a scalar, measuring similarity and defining vector length and angles."
+      },
+      {
+        "name": "Linear Functions",
+        "description": "Mappings between vector spaces that preserve vector addition and scalar multiplication, represented by matrix multiplication."
+      },
+      {
+        "name": "Taylor Approximation",
+        "description": "Series expansion technique that approximates a function near a point using derivatives of increasing order."
+      },
+      {
+        "name": "Regression Model",
+        "description": "Statistical model that fits a relationship between independent variables and a continuous target using least‑squares estimation."
+      },
+      {
+        "name": "Vector Norm",
+        "description": "Function that assigns a non‑negative length to a vector, commonly the Euclidean (L2) norm."
+      },
+      {
+        "name": "Euclidean Distance",
+        "description": "Metric that computes the straight‑line distance between two points in Euclidean space."
+      },
+      {
+        "name": "Standard Deviation",
+        "description": "Statistical measure of the dispersion of a set of values around their mean."
+      },
+      {
+        "name": "Angle Between Vectors",
+        "description": "Measure of the orientation difference between two vectors, derived from the inner product and norms."
+      },
+      {
+        "name": "k-means Clustering",
+        "description": "Iterative algorithm that partitions data into k groups by minimizing within‑cluster variance."
+      },
+      {
+        "name": "Linear Independence",
+        "description": "Property of a set of vectors where no vector can be expressed as a linear combination of the others."
+      },
+      {
+        "name": "Basis",
+        "description": "A minimal set of linearly independent vectors that span a vector space."
+      },
+      {
+        "name": "Orthonormal Vectors",
+        "description": "Vectors that are both orthogonal and of unit length, simplifying projections and matrix operations."
+      },
+      {
+        "name": "Zero Matrix",
+        "description": "Matrix in which all entries are zero, acting as the additive identity in matrix algebra."
+      },
+      {
+        "name": "Identity Matrix",
+        "description": "Square matrix with ones on the diagonal and zeros elsewhere, serving as the multiplicative identity."
+      },
+      {
+        "name": "Matrix Transpose",
+        "description": "Operation that flips a matrix over its diagonal, swapping rows with columns."
+      },
+      {
+        "name": "Matrix Addition",
+        "description": "Element‑wise addition of two matrices of identical dimensions."
+      },
+      {
+        "name": "Matrix Norm",
+        "description": "Function that assigns a size or length to a matrix, such as the Frobenius norm."
+      },
+      {
+        "name": "Matrix-Vector Multiplication",
+        "description": "Product of a matrix and a vector yielding a transformed vector in the matrix’s codomain."
+      },
+      {
+        "name": "Geometric Transformations",
+        "description": "Linear mappings such as rotations, scalings, and shears applied to geometric objects via matrices."
+      },
+      {
+        "name": "Incidence Matrix",
+        "description": "Binary matrix representing relationships between elements of two sets, often used in graph theory."
+      },
+      {
+        "name": "Matrix Convolution",
+        "description": "Operation that combines two matrices by sliding one over the other and summing element‑wise products."
+      },
+      {
+        "name": "Affine Transformations",
+        "description": "Compositions of linear transformations and translations, represented by augmented matrices."
+      },
+      {
+        "name": "Matrix Multiplication",
+        "description": "Binary operation that combines rows of the first matrix with columns of the second to produce a new matrix."
+      },
+      {
+        "name": "Composition of Linear Functions",
+        "description": "Sequential application of linear maps, equivalent to multiplying their representing matrices."
+      },
+      {
+        "name": "Matrix Power",
+        "description": "Repeated multiplication of a square matrix by itself, denoted as the matrix raised to an integer exponent."
+      },
+      {
+        "name": "QR Factorization",
+        "description": "Decomposition of a matrix into an orthogonal matrix Q and an upper‑triangular matrix R."
+      },
+      {
+        "name": "Matrix Inversion",
+        "description": "Process of finding a matrix that, when multiplied with the original, yields the identity matrix."
+      },
+      {
+        "name": "Eigenvalues",
+        "description": "Scalars λ such that multiplying a matrix by a vector scales the vector by λ without changing its direction."
+      },
+      {
+        "name": "Eigenvectors",
+        "description": "Non‑zero vectors that only scale (not rotate) when a linear transformation represented by a matrix is applied."
+      },
+      {
+        "name": "Least Squares Problem",
+        "description": "Optimization formulation that minimizes the sum of squared residuals between observed and predicted values."
+      },
+      {
+        "name": "Least Squares Data Fitting",
+        "description": "Technique that fits a model to data by minimizing squared errors, often yielding a linear regression line."
+      },
+      {
+        "name": "Model Validation",
+        "description": "Assessment process that evaluates a model’s performance on unseen data to prevent overfitting."
+      },
+      {
+        "name": "Feature Engineering",
+        "description": "Creation, transformation, or selection of input variables to improve model accuracy and interpretability."
+      },
+      {
+        "name": "Least Squares Classifier",
+        "description": "Linear classifier that assigns class labels by minimizing squared error between predicted and actual class indicators."
+      },
+      {
+        "name": "Multi-class Classifier",
+        "description": "Algorithm that categorizes inputs into more than two distinct classes, often extending binary classifiers."
+      },
+      {
+        "name": "Python",
+        "description": "High‑level programming language widely used for implementing linear algebra computations and data‑science workflows."
+      }
+    ],
+    "11": [
+      {
+        "name": "C++",
+        "description": "A compiled, statically-typed programming language supporting object-oriented, generic, and procedural paradigms."
+      },
+      {
+        "name": "Pointers",
+        "description": "Variables that store memory addresses, enabling indirect access to data."
+      },
+      {
+        "name": "Dynamic memory allocation",
+        "description": "Runtime allocation and deallocation of memory using new and delete operators."
+      },
+      {
+        "name": "Operator precedence",
+        "description": "Rules determining the order in which operators are evaluated in expressions."
+      },
+      {
+        "name": "Type casting",
+        "description": "Explicit conversion of a value from one data type to another."
+      },
+      {
+        "name": "Arithmetic operators",
+        "description": "Operators (+, -, *, /, %) performing basic mathematical calculations on numeric operands."
+      },
+      {
+        "name": "Relational operators",
+        "description": "Operators (==, !=, <, >, <=, >=) that compare two values and yield Boolean results."
+      },
+      {
+        "name": "Bitwise operators",
+        "description": "Operators (&, |, ^, ~, <<, >>) that manipulate individual bits of integer operands."
+      },
+      {
+        "name": "Logical operators",
+        "description": "Operators (&&, ||, !) that combine Boolean expressions."
+      },
+      {
+        "name": "Selection statements",
+        "description": "Control structures (if, if-else, nested if, switch) that choose execution paths based on conditions."
+      },
+      {
+        "name": "Conditional operator",
+        "description": "Ternary operator (?:) that selects one of two expressions based on a Boolean condition."
+      },
+      {
+        "name": "Switch statement",
+        "description": "Multi-way branch statement that selects execution based on the value of an integral expression."
+      },
+      {
+        "name": "Repetition statements",
+        "description": "Loop constructs (while, for, do-while) that repeat a block of code."
+      },
+      {
+        "name": "Break statement",
+        "description": "Control statement that exits the nearest enclosing loop or switch."
+      },
+      {
+        "name": "Continue statement",
+        "description": "Control statement that skips remaining loop iteration and proceeds to the next iteration."
+      },
+      {
+        "name": "Preprocessor directives",
+        "description": "Commands beginning with # that instruct the compiler to include files or define macros before compilation."
+      },
+      {
+        "name": "I/O streams",
+        "description": "Abstractions (cin, cout, cerr) for reading from and writing to input/output devices."
+      },
+      {
+        "name": "Output formatting",
+        "description": "Manipulators (\\n, \\t, showpoint, fixed, setprecision) that control the appearance of printed data."
+      },
+      {
+        "name": "Predefined I/O functions",
+        "description": "Standard library functions such as get and getline for reading character input."
+      },
+      {
+        "name": "Input failure handling",
+        "description": "Techniques to detect and respond to errors during input operations."
+      },
+      {
+        "name": "Sequential file I/O",
+        "description": "Reading from and writing to files in a linear, record-by-record manner."
+      },
+      {
+        "name": "Predefined math functions",
+        "description": "Standard library functions (sqrt, pow, fabs, fmod, ceil, floor, abs, toupper, tolower) providing common mathematical and character operations."
+      },
+      {
+        "name": "Value-returning functions",
+        "description": "Functions that compute and return a value to the caller."
+      },
+      {
+        "name": "Void functions",
+        "description": "Functions that perform actions without returning a value."
+      },
+      {
+        "name": "Call by value",
+        "description": "Parameter passing method where a copy of the argument is supplied to the function."
+      },
+      {
+        "name": "Call by reference",
+        "description": "Parameter passing method where a function receives an alias to the original argument."
+      },
+      {
+        "name": "Call by pointer",
+        "description": "Parameter passing method where a function receives the memory address of an argument."
+      },
+      {
+        "name": "Function overloading",
+        "description": "Defining multiple functions with the same name but different parameter lists."
+      },
+      {
+        "name": "Default arguments",
+        "description": "Function parameters that assume a predefined value when omitted by the caller."
+      },
+      {
+        "name": "Scope resolution operator",
+        "description": "Operator (::) that specifies the namespace or class context of a name."
+      },
+      {
+        "name": "Global variables",
+        "description": "Variables declared outside any function, accessible throughout the program."
+      },
+      {
+        "name": "Side effects",
+        "description": "Changes in program state or observable behavior caused by executing a function."
+      },
+      {
+        "name": "String type",
+        "description": "Standard library class (std::string) representing mutable sequences of characters."
+      },
+      {
+        "name": "String operations",
+        "description": "Member functions (length, size, find, substr, swap) that manipulate string objects."
+      },
+      {
+        "name": "Enumeration data type",
+        "description": "User-defined type consisting of named integral constants."
+      },
+      {
+        "name": "One-dimensional arrays",
+        "description": "Contiguous collection of elements of the same type indexed by a single integer."
+      },
+      {
+        "name": "Two-dimensional arrays",
+        "description": "Array of arrays providing a matrix-like structure indexed by two integers."
+      },
+      {
+        "name": "Dynamic arrays",
+        "description": "Arrays whose size is allocated at runtime using new and managed via pointers."
+      },
+      {
+        "name": "Array indexing",
+        "description": "Accessing array elements using zero-based integer positions."
+      },
+      {
+        "name": "Array bounds",
+        "description": "Limits defining the valid index range for an array."
+      },
+      {
+        "name": "Array initialization",
+        "description": "Specifying initial values for array elements at declaration."
+      },
+      {
+        "name": "Arrays as function parameters",
+        "description": "Passing arrays to functions, typically as pointers to the first element."
+      },
+      {
+        "name": "Square arrays",
+        "description": "Two-dimensional arrays with equal number of rows and columns."
+      },
+      {
+        "name": "Variables",
+        "description": "Named storage locations that hold data values during program execution."
+      },
+      {
+        "name": "Assignment statements",
+        "description": "Expressions that store a computed value into a variable using the = operator."
+      },
+      {
+        "name": "Expressions",
+        "description": "Combinations of operands and operators that evaluate to a value."
+      },
+      {
+        "name": "Increment and decrement operators",
+        "description": "Unary operators (++, --) that increase or decrease a variable's value by one."
+      }
+    ],
+    "12": [
+      {
+        "name": "Data classification",
+        "description": "The process of categorizing data into types such as qualitative or quantitative for appropriate statistical analysis."
+      },
+      {
+        "name": "Distribution table",
+        "description": "A tabular representation showing frequencies or probabilities of distinct data values or intervals."
+      },
+      {
+        "name": "Histogram",
+        "description": "A bar graph that visualizes the frequency distribution of continuous data by grouping values into bins."
+      },
+      {
+        "name": "Frequency polygon",
+        "description": "A line graph connecting the midpoints of histogram bars to illustrate the shape of a distribution."
+      },
+      {
+        "name": "Ogive",
+        "description": "A cumulative frequency graph that displays the running total of data frequencies across ordered intervals."
+      },
+      {
+        "name": "Stem-and-leaf plot",
+        "description": "A textual plot that splits each data value into a stem (leading digits) and leaf (trailing digit) to show distribution."
+      },
+      {
+        "name": "Dot plot",
+        "description": "A simple scatter of dots along a single axis representing individual data points for small data sets."
+      },
+      {
+        "name": "Scatter plot",
+        "description": "A two‑dimensional graph that displays paired numerical values to reveal relationships or correlations."
+      },
+      {
+        "name": "Pie chart",
+        "description": "A circular chart divided into slices representing proportional contributions of categorical data."
+      },
+      {
+        "name": "Pareto chart",
+        "description": "A bar chart ordered by descending frequency combined with a cumulative line, highlighting the most significant factors."
+      },
+      {
+        "name": "Time series chart",
+        "description": "A plot of data points indexed in chronological order to visualize trends over time."
+      },
+      {
+        "name": "Box-and-whisker plot",
+        "description": "A graphical summary showing median, quartiles, and potential outliers of a data distribution."
+      },
+      {
+        "name": "Mean",
+        "description": "The arithmetic average of a set of numerical values, calculated by summing and dividing by the count."
+      },
+      {
+        "name": "Median",
+        "description": "The middle value of an ordered data set, separating the lower half from the upper half."
+      },
+      {
+        "name": "Mode",
+        "description": "The most frequently occurring value(s) in a data set."
+      },
+      {
+        "name": "Weighted mean",
+        "description": "An average where each data point contributes proportionally to a predefined weight."
+      },
+      {
+        "name": "Grouped mean",
+        "description": "The mean calculated from data presented in frequency groups using class midpoints."
+      },
+      {
+        "name": "Range",
+        "description": "The difference between the maximum and minimum values in a data set."
+      },
+      {
+        "name": "Variance",
+        "description": "The average of squared deviations from the mean, measuring data dispersion."
+      },
+      {
+        "name": "Standard deviation",
+        "description": "The square root of variance, representing average distance of data points from the mean."
+      },
+      {
+        "name": "Coefficient of variation",
+        "description": "The ratio of standard deviation to the mean, expressed as a percentage, indicating relative variability."
+      },
+      {
+        "name": "Empirical rule",
+        "description": "A rule stating that for normal distributions, 68%, 95%, and 99.7% of data lie within 1, 2, and 3 standard deviations of the mean."
+      },
+      {
+        "name": "Chebyshev's theorem",
+        "description": "A theorem providing a minimum proportion of data within k standard deviations of the mean for any distribution."
+      },
+      {
+        "name": "Quartile",
+        "description": "Values that divide an ordered data set into four equal parts, denoted Q1, Q2, Q3."
+      },
+      {
+        "name": "Percentile",
+        "description": "A measure indicating the percentage of data points below a given value."
+      },
+      {
+        "name": "Fractile",
+        "description": "A general term for points that divide a distribution into equal proportions, such as deciles or quintiles."
+      },
+      {
+        "name": "Z-score",
+        "description": "A standardized score indicating how many standard deviations a data point is from the mean."
+      },
+      {
+        "name": "Distribution shape",
+        "description": "The overall form of a data distribution, e.g., symmetric, skewed, or uniform."
+      },
+      {
+        "name": "Outlier detection",
+        "description": "Techniques for identifying data points that deviate markedly from the overall pattern."
+      },
+      {
+        "name": "Probability experiment",
+        "description": "A process with well-defined outcomes used to study random phenomena."
+      },
+      {
+        "name": "Fundamental counting principle",
+        "description": "A rule stating that if one event can occur in m ways and a second in n ways, the combined events have m × n possibilities."
+      },
+      {
+        "name": "Complementary event",
+        "description": "An event that includes all outcomes not in the specified event, together forming the sample space."
+      },
+      {
+        "name": "Sample space",
+        "description": "The set of all possible outcomes of a probability experiment."
+      },
+      {
+        "name": "Conditional probability",
+        "description": "The probability of an event occurring given that another event has already occurred."
+      },
+      {
+        "name": "Independent event",
+        "description": "Two events whose occurrence probabilities do not affect each other."
+      },
+      {
+        "name": "Dependent event",
+        "description": "Events where the occurrence of one influences the probability of the other."
+      },
+      {
+        "name": "Multiplication rule",
+        "description": "A formula for finding the probability of the intersection of events, adjusting for independence or dependence."
+      },
+      {
+        "name": "Bayes' theorem",
+        "description": "A theorem that relates conditional probabilities, allowing revision of prior probabilities with new evidence."
+      },
+      {
+        "name": "Mutually exclusive event",
+        "description": "Events that cannot occur simultaneously; their intersection is empty."
+      },
+      {
+        "name": "Addition rule",
+        "description": "A rule for computing the probability of the union of two events, accounting for overlap."
+      },
+      {
+        "name": "Permutation",
+        "description": "An arrangement of objects where order matters, counted as n!/(n‑k)! for k selections."
+      },
+      {
+        "name": "Combination",
+        "description": "A selection of objects where order does not matter, counted as n!/[k!(n‑k)!]."
+      },
+      {
+        "name": "Random variable",
+        "description": "A function that assigns numerical values to outcomes of a random experiment."
+      },
+      {
+        "name": "Probability distribution",
+        "description": "A function that provides the probabilities of all possible values of a discrete random variable or the density for a continuous one."
+      },
+      {
+        "name": "Expectation",
+        "description": "The weighted average of all possible values of a random variable, representing its long‑run mean."
+      },
+      {
+        "name": "Binomial distribution",
+        "description": "A discrete distribution describing the number of successes in a fixed number of independent Bernoulli trials."
+      },
+      {
+        "name": "Poisson distribution",
+        "description": "A discrete distribution modeling the count of events occurring in a fixed interval when events happen independently at a constant rate."
+      },
+      {
+        "name": "Normal distribution",
+        "description": "A continuous, symmetric distribution characterized by its mean and standard deviation, with the familiar bell‑shaped curve."
+      },
+      {
+        "name": "Normal approximation to binomial",
+        "description": "An approximation that uses the normal distribution to estimate binomial probabilities when n is large and p not extreme."
+      },
+      {
+        "name": "Central limit theorem",
+        "description": "A theorem stating that the sampling distribution of the sample mean approaches normality as sample size grows, regardless of the population shape."
+      },
+      {
+        "name": "Sampling distribution",
+        "description": "The probability distribution of a statistic (e.g., mean) computed from repeated random samples of a population."
+      },
+      {
+        "name": "Confidence interval (known variance)",
+        "description": "An interval estimate for a population mean using the normal distribution when the population standard deviation is known."
+      },
+      {
+        "name": "Confidence interval (unknown variance)",
+        "description": "An interval estimate for a population mean using the t‑distribution when the population standard deviation is unknown."
+      },
+      {
+        "name": "Confidence interval for proportion",
+        "description": "An interval estimate for a population proportion based on the normal approximation to the binomial."
+      },
+      {
+        "name": "Confidence interval for variance",
+        "description": "An interval estimate for a population variance derived from the chi‑square distribution."
+      },
+      {
+        "name": "Confidence interval for standard deviation",
+        "description": "An interval estimate for a population standard deviation obtained by taking square roots of variance confidence limits."
+      },
+      {
+        "name": "Hypothesis test for mean (known variance)",
+        "description": "A statistical test that evaluates a claim about a population mean using the z‑statistic when variance is known."
+      },
+      {
+        "name": "Hypothesis test for mean (unknown variance)",
+        "description": "A test that assesses a population mean using the t‑statistic when variance must be estimated from the sample."
+      },
+      {
+        "name": "Hypothesis test for proportion",
+        "description": "A test that determines whether a sample proportion differs significantly from a hypothesized population proportion."
+      },
+      {
+        "name": "Hypothesis test for variance",
+        "description": "A test, often based on the chi‑square distribution, that evaluates claims about a population variance."
+      },
+      {
+        "name": "Hypothesis test for standard deviation",
+        "description": "A test that assesses a claim about a population standard deviation, derived from the chi‑square variance test."
+      },
+      {
+        "name": "Independent-samples mean test (known variance)",
+        "description": "A two‑sample test comparing means of independent groups using the z‑statistic when both variances are known."
+      },
+      {
+        "name": "Independent-samples mean test (unknown variance)",
+        "description": "A two‑sample t‑test comparing means of independent groups when variances are estimated from the data."
+      },
+      {
+        "name": "Paired-samples mean test",
+        "description": "A test that compares means of two related samples by analyzing the differences with a t‑statistic."
+      },
+      {
+        "name": "Two-sample proportion test",
+        "description": "A test that compares the proportions of two independent groups using the z‑statistic."
+      }
+    ],
+    "13": [
+      {
+        "name": "HTTP",
+        "description": "Hypertext Transfer Protocol, the foundational protocol for transmitting web resources between clients and servers over the Internet."
+      },
+      {
+        "name": "FTP",
+        "description": "File Transfer Protocol, a standard network protocol used to transfer files between a client and a server."
+      },
+      {
+        "name": "XHTML",
+        "description": "Extensible Hypertext Markup Language, an XML-based version of HTML that enforces stricter syntax rules for web pages."
+      },
+      {
+        "name": "HTML5",
+        "description": "HTML5, the latest version of the Hypertext Markup Language for structuring and presenting web content."
+      },
+      {
+        "name": "HTML Forms",
+        "description": "HTML Forms, elements that collect user input and submit data to a server for processing."
+      },
+      {
+        "name": "HTML Tables",
+        "description": "HTML Tables, markup structures for displaying data in rows and columns within a web page."
+      },
+      {
+        "name": "HTML Lists",
+        "description": "HTML Lists, ordered or unordered markup elements for presenting a series of items."
+      },
+      {
+        "name": "Meta Elements",
+        "description": "Meta Elements, HTML tags that provide metadata such as character set, viewport, and page description."
+      },
+      {
+        "name": "CSS3",
+        "description": "Cascading Style Sheets Level 3, a stylesheet language for describing the presentation of HTML documents."
+      },
+      {
+        "name": "Inline Styles",
+        "description": "Inline Styles, CSS declarations applied directly within an element's style attribute."
+      },
+      {
+        "name": "Embedded Style Sheets",
+        "description": "Embedded Style Sheets, CSS rules placed inside a HTML document's <style> block."
+      },
+      {
+        "name": "External Style Sheets",
+        "description": "External Style Sheets, separate .css files linked to HTML documents to define site-wide styling."
+      },
+      {
+        "name": "Box Model",
+        "description": "Box Model, CSS concept that defines content, padding, border, and margin dimensions of an element."
+      },
+      {
+        "name": "JavaScript",
+        "description": "JavaScript, a client‑side scripting language for adding interactivity and dynamic behavior to web pages."
+      },
+      {
+        "name": "Prompt Dialogs",
+        "description": "Prompt Dialogs, JavaScript functions that display a modal box to obtain user input."
+      },
+      {
+        "name": "Arithmetic Operators",
+        "description": "Arithmetic Operators, symbols in JavaScript for performing mathematical calculations such as +, -, *, and /."
+      },
+      {
+        "name": "Equality Operators",
+        "description": "Equality Operators, JavaScript operators (==, ===) used to compare values for equality."
+      },
+      {
+        "name": "Relational Operators",
+        "description": "Relational Operators, JavaScript operators (<, >, <=, >=) used to compare the order of values."
+      },
+      {
+        "name": "If Statement",
+        "description": "If Statement, a JavaScript control structure that executes a block of code when a condition evaluates to true."
+      },
+      {
+        "name": "If...else Statement",
+        "description": "If...else Statement, a JavaScript construct that provides alternative execution paths based on a condition."
+      },
+      {
+        "name": "While Loop",
+        "description": "While Loop, a JavaScript repetition statement that continues executing while a condition remains true."
+      },
+      {
+        "name": "For Loop",
+        "description": "For Loop, a JavaScript control structure that iterates a block of code a specified number of times."
+      },
+      {
+        "name": "Do...while Loop",
+        "description": "Do...while Loop, a JavaScript repetition statement that executes its body at least once before testing the condition."
+      },
+      {
+        "name": "Switch Statement",
+        "description": "Switch Statement, a JavaScript multi‑way branch that selects code to execute based on an expression's value."
+      },
+      {
+        "name": "Break Statement",
+        "description": "Break Statement, a JavaScript command that exits the nearest enclosing loop or switch block."
+      },
+      {
+        "name": "Continue Statement",
+        "description": "Continue Statement, a JavaScript command that skips the remainder of the current loop iteration and proceeds to the next."
+      },
+      {
+        "name": "Labelled Break",
+        "description": "Labelled Break, a JavaScript statement that breaks out of a specified outer loop using a label."
+      },
+      {
+        "name": "Labelled Continue",
+        "description": "Labelled Continue, a JavaScript statement that continues a specified outer loop using a label."
+      },
+      {
+        "name": "Logical Operators",
+        "description": "Logical Operators, JavaScript operators (&&, ||, !) used to combine or invert boolean expressions."
+      },
+      {
+        "name": "JavaScript Functions",
+        "description": "JavaScript Functions, reusable blocks of code that can be invoked with arguments and may return values."
+      },
+      {
+        "name": "Scope Rules",
+        "description": "Scope Rules, JavaScript rules that determine the visibility and lifetime of variables within functions and blocks."
+      },
+      {
+        "name": "Global Functions",
+        "description": "Global Functions, JavaScript functions defined in the global execution context and accessible from any script."
+      },
+      {
+        "name": "Random Number Generation",
+        "description": "Random Number Generation, technique using Math.random() to produce pseudo‑random numeric values in JavaScript."
+      },
+      {
+        "name": "Form Processing with JavaScript",
+        "description": "Form Processing with JavaScript, client‑side handling and validation of HTML form data using script."
+      },
+      {
+        "name": "JavaScript Objects",
+        "description": "JavaScript Objects, collections of key‑value pairs that represent entities and can contain properties and methods."
+      },
+      {
+        "name": "Math Object",
+        "description": "Math Object, built‑in JavaScript object providing mathematical constants and functions such as sin, cos, and sqrt."
+      },
+      {
+        "name": "String Object",
+        "description": "String Object, built‑in JavaScript object offering methods for creating and manipulating text strings."
+      },
+      {
+        "name": "Date Object",
+        "description": "Date Object, built‑in JavaScript object for creating, formatting, and performing calculations with dates and times."
+      },
+      {
+        "name": "Document Object",
+        "description": "Document Object, the root node of the HTML DOM accessed via the document variable in JavaScript."
+      },
+      {
+        "name": "Window Object",
+        "description": "Window Object, the global JavaScript object representing the browser window and providing methods for controlling it."
+      },
+      {
+        "name": "One-Dimensional Arrays",
+        "description": "One-Dimensional Arrays, linear data structures in JavaScript for storing ordered collections of elements."
+      },
+      {
+        "name": "Array Passing",
+        "description": "Array Passing, technique of providing a JavaScript array as an argument to a function for processing."
+      }
+    ],
+    "14": [
+      {
+        "name": "Airflow",
+        "description": "An open-source workflow orchestration platform that programmatically schedules, executes, and monitors complex data pipelines."
+      },
+      {
+        "name": "CSV",
+        "description": "Comma-separated values (CSV) file format for representing tabular data as plain text with fields separated by commas."
+      },
+      {
+        "name": "Excel",
+        "description": "Microsoft Excel file format used for storing spreadsheet data, supporting formulas, charts, and structured tables."
+      },
+      {
+        "name": "JSON",
+        "description": "JavaScript Object Notation (JSON) lightweight data-interchange format using key‑value pairs and hierarchical structures."
+      },
+      {
+        "name": "MySQL",
+        "description": "An open-source relational database management system that uses SQL for defining, manipulating, and querying structured data."
+      },
+      {
+        "name": "SQL Server",
+        "description": "Microsoft SQL Server, a relational database management system providing T‑SQL query language and enterprise data services."
+      },
+      {
+        "name": "SQL",
+        "description": "Structured Query Language, a standardized language for managing and querying relational databases."
+      },
+      {
+        "name": "Data Warehouse",
+        "description": "A centralized repository optimized for analytical querying and reporting of large volumes of structured data."
+      },
+      {
+        "name": "Data Lake",
+        "description": "A storage architecture that holds raw, unprocessed data in its native format, supporting diverse data types."
+      },
+      {
+        "name": "Cloud Computing",
+        "description": "Delivery of computing resources—servers, storage, databases, networking—over the internet on a pay‑as‑you-go basis."
+      },
+      {
+        "name": "ETL",
+        "description": "Extract‑Transform‑Load process that moves data from source systems, applies transformations, and loads it into target storage."
+      },
+      {
+        "name": "Data Pipeline",
+        "description": "A series of automated steps that ingest, process, and move data from sources to destinations."
+      },
+      {
+        "name": "Data Wrangling",
+        "description": "The process of cleaning, reshaping, and enriching raw data to prepare it for analysis."
+      },
+      {
+        "name": "Data Profiling",
+        "description": "Analyzing data sources to collect statistics and metadata about data quality, distribution, and structure."
+      },
+      {
+        "name": "Data Cleansing",
+        "description": "Identifying and correcting errors, inconsistencies, and inaccuracies within datasets."
+      },
+      {
+        "name": "Feature Engineering",
+        "description": "Creating, transforming, and selecting input variables to improve predictive model performance."
+      },
+      {
+        "name": "Exploratory Data Analysis",
+        "description": "Initial investigation of datasets using statistical summaries and visualizations to uncover patterns and anomalies."
+      },
+      {
+        "name": "Data Modeling",
+        "description": "Designing logical and physical schemas that define how data is stored, related, and accessed."
+      },
+      {
+        "name": "Data Staging",
+        "description": "Temporary storage area where raw data is held before transformation and loading into target systems."
+      },
+      {
+        "name": "Joins",
+        "description": "Database operations that combine rows from two or more tables based on related columns."
+      },
+      {
+        "name": "Data Visualization",
+        "description": "Graphical representation of data using charts, plots, or dashboards to communicate insights."
+      },
+      {
+        "name": "Job Scheduling",
+        "description": "Automating the execution of recurring tasks or workflows at specified times or intervals."
+      },
+      {
+        "name": "Data Structures",
+        "description": "Organized formats for storing and organizing data, such as arrays, linked lists, and trees."
+      },
+      {
+        "name": "Data Collection",
+        "description": "Gathering raw data from various sources, including sensors, APIs, and files."
+      },
+      {
+        "name": "Data Importing",
+        "description": "Loading external data files or streams into a database or processing environment."
+      },
+      {
+        "name": "Data Querying",
+        "description": "Retrieving specific information from data stores using query languages or APIs."
+      },
+      {
+        "name": "Performance Monitoring",
+        "description": "Continuous observation of system metrics to assess and ensure optimal operation."
+      },
+      {
+        "name": "System Finetuning",
+        "description": "Adjusting configuration and resources of data systems to improve efficiency and throughput."
+      },
+      {
+        "name": "Predictive Modeling",
+        "description": "Statistical or machine‑learning techniques that forecast future outcomes based on historical data."
+      },
+      {
+        "name": "Feature Generation",
+        "description": "Automatically creating new variables from raw data to capture underlying patterns."
+      },
+      {
+        "name": "Feature Extraction",
+        "description": "Deriving informative attributes from raw data, often using domain‑specific transformations."
+      }
+    ],
+    "15": [
+      {
+        "name": "Functions",
+        "description": "A relation that assigns each input from a domain a unique output, forming the basis for calculus operations."
+      },
+      {
+        "name": "Domain of a Function",
+        "description": "The set of all permissible input values for which a function is defined."
+      },
+      {
+        "name": "Range of a Function",
+        "description": "The set of all possible output values produced by a function."
+      },
+      {
+        "name": "Operations on Functions",
+        "description": "Procedures such as addition, subtraction, multiplication, division, and composition applied to combine or transform functions."
+      },
+      {
+        "name": "Graphs of Functions",
+        "description": "Visual representations plotting input values against corresponding outputs to illustrate a function's behavior."
+      },
+      {
+        "name": "Trigonometric Functions",
+        "description": "Periodic functions (sine, cosine, tangent, etc.) relating angles to ratios of sides in right triangles."
+      },
+      {
+        "name": "Limits",
+        "description": "The value that a function approaches as its input approaches a specified point."
+      },
+      {
+        "name": "Limit at Infinity",
+        "description": "The behavior of a function as the input grows without bound."
+      },
+      {
+        "name": "Infinite Limits",
+        "description": "Situations where a function grows without bound as the input approaches a finite point."
+      },
+      {
+        "name": "Indeterminate Forms",
+        "description": "Expressions like 0/0 or ∞/∞ that require additional analysis to evaluate limits."
+      },
+      {
+        "name": "Continuity",
+        "description": "A property where a function's limit at a point equals its value, ensuring no jumps or breaks."
+      },
+      {
+        "name": "Continuity of Trigonometric Functions",
+        "description": "The uninterrupted behavior of sine, cosine, and related functions across their domains."
+      },
+      {
+        "name": "Derivative",
+        "description": "The instantaneous rate of change of a function with respect to its variable."
+      },
+      {
+        "name": "Techniques of Differentiation",
+        "description": "Methods such as product, quotient, and chain rules used to compute derivatives."
+      },
+      {
+        "name": "Derivatives of Trigonometric Functions",
+        "description": "Formulas giving rates of change for sine, cosine, tangent, etc."
+      },
+      {
+        "name": "Chain Rule",
+        "description": "A formula for differentiating composite functions by multiplying outer and inner derivatives."
+      },
+      {
+        "name": "Implicit Differentiation",
+        "description": "A technique for finding derivatives of equations not solved for the dependent variable."
+      },
+      {
+        "name": "Differentials",
+        "description": "Infinitesimal changes in variables used to approximate function variations."
+      },
+      {
+        "name": "Rolle's Theorem",
+        "description": "A statement that a differentiable function with equal endpoint values has at least one interior point with zero derivative."
+      },
+      {
+        "name": "Mean Value Theorem",
+        "description": "Guarantees a point where a function's instantaneous slope equals its average slope over an interval."
+      },
+      {
+        "name": "Extended Mean Value Theorem",
+        "description": "Generalization of the Mean Value Theorem relating two functions' derivatives."
+      },
+      {
+        "name": "L'Hôpital's Rule",
+        "description": "A method for evaluating limits of indeterminate forms by differentiating numerator and denominator."
+      },
+      {
+        "name": "Increasing Functions",
+        "description": "Functions whose values rise as the input increases, indicated by positive derivatives."
+      },
+      {
+        "name": "Decreasing Functions",
+        "description": "Functions whose values fall as the input increases, indicated by negative derivatives."
+      },
+      {
+        "name": "Concavity",
+        "description": "The curvature direction of a function, determined by the sign of its second derivative."
+      },
+      {
+        "name": "Maximum and Minimum Values",
+        "description": "The greatest or least function values on a domain, identified via critical points and endpoints."
+      },
+      {
+        "name": "Asymptotes",
+        "description": "Lines that a graph approaches arbitrarily closely but never reaches, often occurring in rational functions."
+      },
+      {
+        "name": "Vertical Tangents",
+        "description": "Points where a curve has an undefined slope, creating a sharp corner or infinite slope."
+      },
+      {
+        "name": "Antiderivative",
+        "description": "A function whose derivative equals the given function, representing indefinite integration."
+      },
+      {
+        "name": "Indefinite Integral",
+        "description": "The family of antiderivatives expressed with a constant of integration."
+      },
+      {
+        "name": "Definite Integral",
+        "description": "The signed area under a curve between two bounds, computed via limit of Riemann sums."
+      },
+      {
+        "name": "Fundamental Theorem of Calculus",
+        "description": "Links differentiation and integration, stating that integration accumulates area and differentiation recovers the original function."
+      },
+      {
+        "name": "Area under a Curve",
+        "description": "The integral representing total accumulation of a function's values over an interval."
+      },
+      {
+        "name": "Area between Two Curves",
+        "description": "The integral of the difference between upper and lower functions over a shared interval."
+      },
+      {
+        "name": "Inverse Functions",
+        "description": "Functions that reverse the mapping of a given function, swapping inputs and outputs."
+      },
+      {
+        "name": "Inverse Trigonometric Functions",
+        "description": "Functions that return the angle corresponding to a given trigonometric ratio."
+      },
+      {
+        "name": "Logarithmic Functions",
+        "description": "Functions that are inverses of exponentials, expressing exponents needed to obtain a value."
+      },
+      {
+        "name": "Exponential Functions",
+        "description": "Functions of the form a^x where the variable appears in the exponent, modeling growth."
+      },
+      {
+        "name": "Hyperbolic Functions",
+        "description": "Analogues of trigonometric functions defined via exponential expressions, such as sinh and cosh."
+      },
+      {
+        "name": "Inverses of Hyperbolic Functions",
+        "description": "Functions that return the argument of a hyperbolic function, e.g., arsinh."
+      }
+    ],
+    "16": [
+      {
+        "name": "Referencing Styles",
+        "description": "Standardized formats for documenting source information in academic and technical writing, such as APA, MLA, and IEEE."
+      },
+      {
+        "name": "Citation",
+        "description": "The practice of acknowledging sources within a text by providing in‑text references that correspond to a bibliography."
+      },
+      {
+        "name": "Quotation",
+        "description": "Inclusion of verbatim text from a source, marked and attributed according to citation standards."
+      },
+      {
+        "name": "Plagiarism Avoidance",
+        "description": "Techniques for ensuring original work by properly attributing sources and using paraphrasing to prevent unauthorized copying."
+      },
+      {
+        "name": "Copyright Law",
+        "description": "Legal framework granting creators exclusive rights to reproduce, distribute, and adapt their original works."
+      },
+      {
+        "name": "Fair Use",
+        "description": "Doctrine allowing limited use of copyrighted material without permission for purposes such as criticism, education, or research."
+      },
+      {
+        "name": "Creative Commons Licenses",
+        "description": "Standardized public licenses that enable creators to grant specific usage permissions while retaining certain rights."
+      },
+      {
+        "name": "Intellectual Property Rights",
+        "description": "Legal protections covering creations of the mind, including patents, trademarks, copyrights, and trade secrets."
+      },
+      {
+        "name": "Technical Report Types",
+        "description": "Various structured documents such as books, articles, proposals, user manuals, progress reports, and memorandums used to convey technical information."
+      },
+      {
+        "name": "User Manual Writing",
+        "description": "Creation of instructional documentation that guides end‑users in operating hardware or software products."
+      },
+      {
+        "name": "Progress Report Writing",
+        "description": "Preparation of periodic documents that summarize project status, achievements, and upcoming tasks."
+      },
+      {
+        "name": "Memorandum Writing",
+        "description": "Drafting of concise internal communications that record decisions, policies, or requests within an organization."
+      },
+      {
+        "name": "Proposal Writing",
+        "description": "Development of persuasive documents outlining objectives, methods, and resources to secure approval or funding."
+      },
+      {
+        "name": "Table of Contents Creation",
+        "description": "Organizing a document’s headings into a hierarchical list that facilitates navigation."
+      },
+      {
+        "name": "Figure Creation",
+        "description": "Design and integration of visual elements such as diagrams, charts, or images to illustrate data or concepts."
+      },
+      {
+        "name": "Table Creation",
+        "description": "Construction of structured grids that present data in rows and columns for easy comparison."
+      },
+      {
+        "name": "Error Identification in Data Presentation",
+        "description": "Detecting inaccuracies, mislabeling, or misleading visualizations in figures and tables."
+      },
+      {
+        "name": "Report Introduction Writing",
+        "description": "Composing the opening section that states purpose, scope, and background of a technical document."
+      },
+      {
+        "name": "Main Text Composition",
+        "description": "Developing the central narrative that details methodology, results, and analysis in a report."
+      },
+      {
+        "name": "Conclusion Writing",
+        "description": "Summarizing findings, implications, and recommendations at the end of a technical document."
+      },
+      {
+        "name": "Supporting Sections Composition",
+        "description": "Creating ancillary parts such as acknowledgments, references, and appendices that complement the main report."
+      },
+      {
+        "name": "IT Professional Ethics",
+        "description": "Principles governing responsible behavior, confidentiality, and integrity for information technology practitioners."
+      },
+      {
+        "name": "Programming Ethics",
+        "description": "Guidelines for writing code responsibly, including considerations of security, privacy, and societal impact."
+      },
+      {
+        "name": "AI Ethics",
+        "description": "Examination of moral issues related to artificial intelligence, such as bias, accountability, and transparency."
+      },
+      {
+        "name": "AI Risk Assessment",
+        "description": "Evaluation of potential harms and uncertainties associated with deploying AI systems, including safety and societal impact."
+      },
+      {
+        "name": "Electronic Crime Awareness",
+        "description": "Understanding of illegal activities involving computers, such as hacking, fraud, and unauthorized data access."
+      },
+      {
+        "name": "Computer Abuse Prevention",
+        "description": "Strategies to deter misuse of computing resources, including policy enforcement and monitoring."
+      },
+      {
+        "name": "Cyberbullying Prevention",
+        "description": "Measures to identify and mitigate online harassment and intimidation."
+      },
+      {
+        "name": "Privacy Protection",
+        "description": "Techniques for safeguarding personal information from unauthorized collection or disclosure."
+      },
+      {
+        "name": "Confidentiality Management",
+        "description": "Procedures for ensuring that sensitive data is accessed only by authorized individuals."
+      },
+      {
+        "name": "Anonymity Techniques",
+        "description": "Methods for concealing user identities online, such as pseudonyms and encryption."
+      },
+      {
+        "name": "Social Media Ethics",
+        "description": "Guidelines for responsible behavior and content creation on digital social platforms."
+      },
+      {
+        "name": "Freedom of Expression",
+        "description": "Legal and ethical principle allowing individuals to voice opinions without undue censorship, balanced against other rights."
+      },
+      {
+        "name": "Ethical Writing Guidelines",
+        "description": "Standards for producing clear, honest, and properly attributed technical documents."
+      },
+      {
+        "name": "Technical Writing Style Guidelines",
+        "description": "Rules governing tone, structure, and language to achieve clarity and consistency in technical documentation."
+      }
+    ],
+    "17": [
+      {
+        "name": "Perceptron",
+        "description": "A single-layer binary classifier that updates weights via gradient descent to separate linearly separable data."
+      },
+      {
+        "name": "Linear Regression",
+        "description": "A statistical method modeling the relationship between a dependent variable and one or more independent variables using a linear equation."
+      },
+      {
+        "name": "Logistic Regression",
+        "description": "A classification algorithm that models the probability of binary outcomes using the logistic sigmoid function."
+      },
+      {
+        "name": "Model Selection",
+        "description": "The process of choosing a predictive model and its hyperparameters based on performance metrics and validation techniques."
+      },
+      {
+        "name": "Statistical Learning",
+        "description": "A framework combining statistical theory and machine learning to infer patterns from data and assess model uncertainty."
+      },
+      {
+        "name": "Support Vector Machine",
+        "description": "A supervised learning algorithm that finds the optimal hyperplane maximizing margin between classes, using kernels for non-linear separation."
+      },
+      {
+        "name": "Ensemble Learning",
+        "description": "Techniques that combine multiple models, such as bagging or boosting, to improve predictive accuracy and robustness."
+      },
+      {
+        "name": "Bayesian Network",
+        "description": "A probabilistic graphical model representing variables and their conditional dependencies via a directed acyclic graph."
+      },
+      {
+        "name": "Reinforcement Learning",
+        "description": "A learning paradigm where an agent learns optimal actions through trial-and-error interactions with an environment to maximize cumulative reward."
+      },
+      {
+        "name": "Self-Organizing Map",
+        "description": "An unsupervised neural network that projects high-dimensional data onto a low-dimensional grid preserving topological relationships."
+      },
+      {
+        "name": "Deep Learning",
+        "description": "A subset of machine learning employing multi-layer neural networks to learn hierarchical feature representations from raw data."
+      },
+      {
+        "name": "Neural Network",
+        "description": "A computational model composed of interconnected nodes (neurons) organized in layers to approximate complex functions through weighted connections."
+      }
+    ],
+    "18": [
+      {
+        "name": "Python",
+        "description": "A high-level, interpreted programming language widely used for data analysis, machine learning, and scientific computing."
+      },
+      {
+        "name": "Pandas",
+        "description": "A Python library providing data structures and functions for efficient manipulation and analysis of tabular data."
+      },
+      {
+        "name": "Matplotlib",
+        "description": "A Python plotting library that generates static, interactive, and animated visualizations of data."
+      },
+      {
+        "name": "Seaborn",
+        "description": "A Python statistical visualization library built on Matplotlib, offering high-level interface for attractive and informative graphics."
+      },
+      {
+        "name": "Data collection",
+        "description": "The process of acquiring raw data from various sources, such as APIs, files, or sensors, for subsequent analysis."
+      },
+      {
+        "name": "Data storage",
+        "description": "Methods and systems for persisting collected data, including databases, file systems, and cloud storage services."
+      },
+      {
+        "name": "Data pipeline",
+        "description": "A sequence of automated steps that ingest, process, and move data from source to destination."
+      },
+      {
+        "name": "Data wrangling",
+        "description": "The practice of restructuring and enriching raw data to make it suitable for analysis."
+      },
+      {
+        "name": "Data cleaning",
+        "description": "Techniques for detecting and correcting errors, inconsistencies, and inaccuracies in datasets."
+      },
+      {
+        "name": "Missing value imputation",
+        "description": "Statistical methods for estimating and filling absent entries in a dataset."
+      },
+      {
+        "name": "Outlier detection",
+        "description": "Procedures for identifying data points that deviate markedly from the majority of observations."
+      },
+      {
+        "name": "Data transformation",
+        "description": "Operations that convert data into a different format or structure, such as scaling, encoding, or aggregation."
+      },
+      {
+        "name": "Descriptive statistics",
+        "description": "Statistical measures that summarize and describe the main features of a dataset."
+      },
+      {
+        "name": "Central tendency",
+        "description": "Metrics, such as mean, median, and mode, that represent the typical value of a data distribution."
+      },
+      {
+        "name": "Distribution analysis",
+        "description": "Examination of the shape, spread, and probability characteristics of a dataset's values."
+      },
+      {
+        "name": "Correlation analysis",
+        "description": "Statistical assessment of the strength and direction of relationships between variables."
+      },
+      {
+        "name": "Exploratory Data Analysis",
+        "description": "An approach using visual and quantitative techniques to uncover patterns, anomalies, and hypotheses in data."
+      },
+      {
+        "name": "Data visualization",
+        "description": "The creation of graphical representations to communicate data insights effectively."
+      },
+      {
+        "name": "Supervised learning",
+        "description": "Machine learning paradigm where models are trained on labeled data to predict outcomes."
+      },
+      {
+        "name": "Unsupervised learning",
+        "description": "Machine learning approach that discovers hidden structures in unlabeled data, such as clustering."
+      },
+      {
+        "name": "Train-test split",
+        "description": "A validation technique that partitions a dataset into training and testing subsets to evaluate model performance."
+      },
+      {
+        "name": "GDPR",
+        "description": "The European Union regulation governing personal data protection, requiring lawful processing and privacy safeguards."
+      },
+      {
+        "name": "Data governance",
+        "description": "Framework of policies and procedures that ensure data quality, security, and compliance across an organization."
+      },
+      {
+        "name": "Algorithmic bias",
+        "description": "Systematic and unfair discrimination in model outcomes caused by biased data or design."
+      }
+    ],
+    "19": [
+      {
+        "name": "Data Cleaning",
+        "description": "The process of detecting and correcting inaccurate, incomplete, or inconsistent data to improve data quality for analysis."
+      },
+      {
+        "name": "Data Warehousing",
+        "description": "A centralized repository that stores integrated data from multiple sources, optimized for query and analysis."
+      },
+      {
+        "name": "OLAP",
+        "description": "Online Analytical Processing, a set of techniques for fast multidimensional analytical queries on large data warehouses."
+      },
+      {
+        "name": "Itemset Mining",
+        "description": "The discovery of frequent sets of items that co-occur within transactional datasets."
+      },
+      {
+        "name": "Apriori Algorithm",
+        "description": "An iterative algorithm that identifies frequent itemsets by pruning candidates using the Apriori property and generates association rules."
+      },
+      {
+        "name": "FP-Growth Algorithm",
+        "description": "A pattern mining method that builds a compact frequent-pattern tree to extract frequent itemsets without candidate generation."
+      },
+      {
+        "name": "Association Rule Mining",
+        "description": "The extraction of implication rules that describe relationships between items in large datasets, expressed as antecedent ⇒ consequent."
+      },
+      {
+        "name": "Decision Tree",
+        "description": "A hierarchical model that splits data based on feature values to predict categorical or continuous outcomes."
+      },
+      {
+        "name": "Naive Bayes",
+        "description": "A probabilistic classifier applying Bayes' theorem with strong independence assumptions between features."
+      },
+      {
+        "name": "Artificial Neural Network",
+        "description": "A computational model composed of interconnected nodes organized in layers to learn complex patterns from data."
+      },
+      {
+        "name": "k-Nearest Neighbors",
+        "description": "A non-parametric classification/regression method that assigns labels based on the majority class of the k closest training instances."
+      },
+      {
+        "name": "Support Vector Machine",
+        "description": "A supervised learning algorithm that finds the optimal hyperplane separating classes with maximum margin, optionally using kernel functions."
+      },
+      {
+        "name": "Ensemble Learning",
+        "description": "Techniques that combine predictions from multiple models to improve overall predictive performance."
+      },
+      {
+        "name": "Imbalanced Data",
+        "description": "A dataset condition where class distributions are skewed, requiring specialized techniques to prevent bias toward majority classes."
+      },
+      {
+        "name": "Agglomerative Hierarchical Clustering",
+        "description": "A bottom‑up clustering method that iteratively merges the closest pairs of clusters to form a dendrogram."
+      },
+      {
+        "name": "k-means",
+        "description": "An iterative partitioning algorithm that assigns data points to k clusters by minimizing within‑cluster variance."
+      },
+      {
+        "name": "DBSCAN",
+        "description": "Density-Based Spatial Clustering of Applications with Noise, a clustering algorithm that groups points based on density and identifies outliers."
+      },
+      {
+        "name": "CUR Algorithm",
+        "description": "A matrix approximation technique that selects actual rows (C) and columns (R) from a data matrix to construct a low-rank approximation."
+      },
+      {
+        "name": "BFR Algorithm",
+        "description": "Bradley–Fayyad–Reina algorithm for clustering large, high‑dimensional datasets using incremental summarization of clusters."
+      },
+      {
+        "name": "Principal Component Analysis",
+        "description": "A linear dimensionality reduction method that transforms data to orthogonal components capturing maximal variance."
+      },
+      {
+        "name": "Singular Value Decomposition",
+        "description": "A matrix factorization that decomposes a matrix into product of orthogonal matrices and singular values, used for compression and noise reduction."
+      },
+      {
+        "name": "Outlier Detection",
+        "description": "Techniques for identifying data points that deviate markedly from the majority of a dataset."
+      },
+      {
+        "name": "Dimensionality Reduction",
+        "description": "Methods that reduce the number of random variables under consideration while preserving essential structure."
+      },
+      {
+        "name": "Pattern Mining",
+        "description": "The process of discovering recurring structures or regularities within large datasets."
+      },
+      {
+        "name": "Classification",
+        "description": "The supervised learning task of assigning categorical labels to instances based on learned decision boundaries."
+      },
+      {
+        "name": "Clustering",
+        "description": "The unsupervised learning task of grouping similar data points into clusters without predefined labels."
+      }
+    ],
+    "20": [
+      {
+        "name": "Azure",
+        "description": "Azure is Microsoft’s public cloud platform offering compute, storage, networking, and managed services via a web-based portal and APIs."
+      },
+      {
+        "name": "AWS",
+        "description": "AWS (Amazon Web Services) is Amazon’s cloud computing platform providing on-demand compute, storage, databases, and networking services."
+      },
+      {
+        "name": "REST",
+        "description": "REST (Representational State Transfer) is an architectural style for designing stateless web APIs that use standard HTTP methods."
+      },
+      {
+        "name": "Load Balancing",
+        "description": "Load balancing distributes incoming network traffic across multiple servers to improve availability and performance."
+      },
+      {
+        "name": "Caching",
+        "description": "Caching stores frequently accessed data in fast-access storage to reduce latency and load on primary data sources."
+      },
+      {
+        "name": "Distributed Transactions",
+        "description": "Distributed transactions ensure atomicity and consistency across multiple networked databases or services."
+      },
+      {
+        "name": "Identity Management",
+        "description": "Identity management handles creation, maintenance, and authentication of user identities within a system."
+      },
+      {
+        "name": "Authorization",
+        "description": "Authorization determines whether an authenticated user has permission to perform specific actions or access resources."
+      },
+      {
+        "name": "Linux",
+        "description": "Linux is an open-source Unix-like operating system kernel widely used for servers and cloud environments."
+      },
+      {
+        "name": "IP",
+        "description": "IP (Internet Protocol) is the principal network layer protocol for addressing and routing packets across networks."
+      },
+      {
+        "name": "HTTP",
+        "description": "HTTP (Hypertext Transfer Protocol) is an application-layer protocol for transmitting hypermedia documents over the web."
+      },
+      {
+        "name": "Virtual Private Cloud",
+        "description": "Virtual Private Cloud (VPC) is an isolated virtual network within a public cloud, allowing custom IP ranges and subnets."
+      },
+      {
+        "name": "Serverless Computing",
+        "description": "Serverless computing lets developers run code without managing servers, automatically scaling in response to events."
+      },
+      {
+        "name": "Docker",
+        "description": "Docker is a containerization platform that packages applications and dependencies into lightweight, portable containers."
+      },
+      {
+        "name": "Kubernetes",
+        "description": "Kubernetes is an open-source orchestration system for automating deployment, scaling, and management of containerized applications."
+      },
+      {
+        "name": "MapReduce",
+        "description": "MapReduce is a programming model for processing large data sets with parallelizable map and reduce operations."
+      },
+      {
+        "name": "Spark",
+        "description": "Apache Spark is a fast, in-memory distributed computing engine for large-scale data processing and analytics."
+      },
+      {
+        "name": "Hadoop",
+        "description": "Apache Hadoop is an open-source framework for distributed storage and processing of big data using the HDFS file system and MapReduce."
+      },
+      {
+        "name": "TensorFlow",
+        "description": "TensorFlow is an open-source machine learning library for building and training neural network models."
+      },
+      {
+        "name": "Cloud File System",
+        "description": "A cloud file system provides scalable, distributed file storage accessible over network protocols in cloud environments."
+      },
+      {
+        "name": "Cloud Database",
+        "description": "A cloud database is a managed database service hosted on a cloud platform, offering scalability and automated maintenance."
+      },
+      {
+        "name": "Scalable Data Storage",
+        "description": "Scalable data storage refers to cloud-based storage solutions that can dynamically expand capacity to handle growing data volumes."
+      },
+      {
+        "name": "Cloud Machine Learning",
+        "description": "Cloud machine learning offers managed services and platforms for building, training, and deploying ML models in the cloud."
+      },
+      {
+        "name": "Cloud Analytics",
+        "description": "Cloud analytics encompasses cloud-hosted tools and services for processing and visualizing large data sets."
+      },
+      {
+        "name": "Graph Processing",
+        "description": "Graph processing involves algorithms and systems for analyzing and traversing graph-structured data at scale."
+      },
+      {
+        "name": "Graph Database",
+        "description": "A graph database stores data as nodes and edges, enabling efficient traversal and relationship queries."
+      },
+      {
+        "name": "IaaS",
+        "description": "IaaS (Infrastructure as a Service) provides virtualized computing resources such as servers, storage, and networking over the internet."
+      },
+      {
+        "name": "PaaS",
+        "description": "PaaS (Platform as a Service) offers a managed environment for developing, testing, and deploying applications without handling underlying infrastructure."
+      },
+      {
+        "name": "SaaS",
+        "description": "SaaS (Software as a Service) delivers fully functional software applications over the internet on a subscription basis."
+      }
+    ],
+    "21": [
+      {
+        "name": "Entity Relationship Model",
+        "description": "A conceptual data modeling technique that represents entities, attributes, and relationships to design relational database schemas."
+      },
+      {
+        "name": "ER Mapping",
+        "description": "The process of converting an Entity‑Relationship diagram into relational tables, keys, and constraints."
+      },
+      {
+        "name": "Database Normalization",
+        "description": "A systematic method of organizing tables to reduce redundancy and improve data integrity through normal forms."
+      },
+      {
+        "name": "SQL",
+        "description": "Structured Query Language, a declarative language for defining, querying, and manipulating relational database data."
+      },
+      {
+        "name": "Relational Algebra",
+        "description": "A formal query language consisting of operators that manipulate relations to produce new relations."
+      },
+      {
+        "name": "Oracle Database",
+        "description": "A commercial relational database management system by Oracle Corporation supporting SQL, PL/SQL, and enterprise features."
+      },
+      {
+        "name": "Oracle Forms",
+        "description": "A development tool for creating data entry and query interfaces that interact with Oracle databases."
+      },
+      {
+        "name": "Oracle Reports",
+        "description": "A reporting tool for designing and generating formatted outputs from Oracle database queries."
+      },
+      {
+        "name": "Stored Procedures",
+        "description": "Precompiled SQL code blocks stored in the database that execute procedural logic on demand."
+      },
+      {
+        "name": "Triggers",
+        "description": "Database objects that automatically execute specified actions in response to data modification events."
+      },
+      {
+        "name": "Database Functions",
+        "description": "User-defined functions that return a value and can be invoked within SQL statements."
+      },
+      {
+        "name": "ANSI-SPARC Architecture",
+        "description": "A three‑level database architecture (external, conceptual, internal) defining data abstraction and independence."
+      },
+      {
+        "name": "Database Security",
+        "description": "Mechanisms and policies that protect database assets from unauthorized access and threats."
+      },
+      {
+        "name": "Data Integrity",
+        "description": "Constraints and rules ensuring accuracy and consistency of data within a database."
+      },
+      {
+        "name": "Database Management System",
+        "description": "Software that provides tools for creating, managing, and querying databases."
+      },
+      {
+        "name": "Relational Model",
+        "description": "A data model representing information as tables (relations) with rows and columns."
+      },
+      {
+        "name": "Database Design",
+        "description": "The systematic process of defining database structures, relationships, and constraints to meet application requirements."
+      },
+      {
+        "name": "Relational Database",
+        "description": "A database that stores data in structured tables adhering to the relational model."
+      },
+      {
+        "name": "Relational Database Design",
+        "description": "The practice of modeling and organizing tables, keys, and relationships for a relational database."
+      },
+      {
+        "name": "Relational Database Implementation",
+        "description": "The practical steps of creating, populating, and configuring a relational database system."
+      }
+    ],
+    "22": [
+      {
+        "name": "C++",
+        "description": "C++ is a compiled, statically-typed programming language supporting object-oriented, generic, and low-level memory manipulation features."
+      },
+      {
+        "name": "Pointers",
+        "description": "Pointers are variables that store memory addresses, enabling direct access and manipulation of dynamically allocated data."
+      },
+      {
+        "name": "Dynamic Memory Management",
+        "description": "Dynamic memory management involves allocating and deallocating memory at runtime using operators such as new and delete."
+      },
+      {
+        "name": "Array List",
+        "description": "Array List is a contiguous memory implementation of a list that provides indexed access and amortized constant-time append."
+      },
+      {
+        "name": "Stack",
+        "description": "Stack is a LIFO abstract data type supporting push and pop operations."
+      },
+      {
+        "name": "Queue",
+        "description": "Queue is a FIFO abstract data type supporting enqueue and dequeue operations."
+      },
+      {
+        "name": "Array Stack",
+        "description": "Array Stack implements a stack using a fixed-size or resizable array for storage."
+      },
+      {
+        "name": "Linked Stack",
+        "description": "Linked Stack implements a stack using singly linked nodes, allowing dynamic growth without resizing."
+      },
+      {
+        "name": "Array Queue",
+        "description": "Array Queue implements a queue using a circular buffer within a contiguous array."
+      },
+      {
+        "name": "Linked Queue",
+        "description": "Linked Queue implements a queue using singly linked nodes, supporting dynamic size."
+      },
+      {
+        "name": "Singly Linked List",
+        "description": "Singly Linked List is a linear collection of nodes where each node points to its successor."
+      },
+      {
+        "name": "Doubly Linked List",
+        "description": "Doubly Linked List is a linear collection of nodes with forward and backward pointers for bidirectional traversal."
+      },
+      {
+        "name": "Circular Linked List",
+        "description": "Circular Linked List links the last node back to the first, forming a closed loop."
+      },
+      {
+        "name": "Recursion",
+        "description": "Recursion is a programming technique where a function calls itself to solve subproblems."
+      },
+      {
+        "name": "Binary Search Tree",
+        "description": "Binary Search Tree is a binary tree where left descendants contain smaller keys and right descendants larger keys."
+      },
+      {
+        "name": "AVL Tree",
+        "description": "AVL Tree is a self-balancing binary search tree maintaining height difference of at most one between subtrees."
+      },
+      {
+        "name": "Red-Black Tree",
+        "description": "Red-Black Tree is a self-balancing binary search tree using node colors to enforce balanced paths."
+      },
+      {
+        "name": "Segment Tree",
+        "description": "Segment Tree is a binary tree data structure that stores intervals to enable efficient range queries and updates."
+      },
+      {
+        "name": "Hash Table",
+        "description": "Hash Table stores key-value pairs using a hash function to compute index positions."
+      },
+      {
+        "name": "Collision Resolution",
+        "description": "Collision Resolution comprises techniques such as chaining or open addressing to handle hash index conflicts."
+      },
+      {
+        "name": "STL Vector",
+        "description": "STL Vector is a sequence container that provides dynamic array functionality with contiguous storage."
+      },
+      {
+        "name": "STL List",
+        "description": "STL List is a doubly linked list container offering constant-time insertion and removal at any position."
+      },
+      {
+        "name": "STL Stack",
+        "description": "STL Stack is an adaptor container providing LIFO stack operations on an underlying sequence."
+      },
+      {
+        "name": "STL Queue",
+        "description": "STL Queue is an adaptor container providing FIFO queue operations on an underlying container."
+      },
+      {
+        "name": "STL Priority Queue",
+        "description": "STL Priority Queue is an adaptor that orders elements by priority using a heap structure."
+      },
+      {
+        "name": "STL Map",
+        "description": "STL Map is an associative container that stores sorted key-value pairs with logarithmic lookup."
+      },
+      {
+        "name": "STL Set",
+        "description": "STL Set is an associative container that stores unique sorted elements with logarithmic search."
+      },
+      {
+        "name": "STL Pair",
+        "description": "STL Pair is a simple struct template that holds two heterogeneous values as first and second."
+      },
+      {
+        "name": "Templates",
+        "description": "Templates enable generic programming in C++ by allowing functions and classes to operate with arbitrary types."
+      },
+      {
+        "name": "Classes",
+        "description": "Classes define user-defined types encapsulating data members and member functions in C++."
+      },
+      {
+        "name": "Inheritance",
+        "description": "Inheritance allows a class to acquire properties and behaviors from a base class."
+      },
+      {
+        "name": "Composition",
+        "description": "Composition models a has-a relationship by embedding objects of other classes as member variables."
+      }
+    ],
+    "23": [
+      {
+        "name": "Python",
+        "description": "Python is a high-level, interpreted programming language known for its readability and extensive standard library."
+      },
+      {
+        "name": "IDLE",
+        "description": "IDLE is Python's integrated development and learning environment providing an editor, interactive shell, and debugging tools."
+      },
+      {
+        "name": "Python Shell",
+        "description": "The Python Shell is an interactive command-line interpreter that executes Python statements line by line."
+      },
+      {
+        "name": "Object-Oriented Programming",
+        "description": "Object-Oriented Programming is a paradigm organizing code into objects that encapsulate data and behavior, supporting inheritance and polymorphism."
+      },
+      {
+        "name": "Data Structures",
+        "description": "Data structures are organized formats for storing and accessing data efficiently, such as lists, tuples, sets, and dictionaries."
+      },
+      {
+        "name": "Algorithms",
+        "description": "Algorithms are step-by-step computational procedures designed to solve problems or perform data processing tasks."
+      },
+      {
+        "name": "Lists",
+        "description": "Lists are mutable, ordered collections in Python that allow duplicate elements and support indexing and slicing."
+      },
+      {
+        "name": "Multidimensional Lists",
+        "description": "Multidimensional lists are nested Python lists used to represent matrix-like data structures."
+      },
+      {
+        "name": "Tuples",
+        "description": "Tuples are immutable, ordered sequences in Python that can store heterogeneous elements."
+      },
+      {
+        "name": "Sets",
+        "description": "Sets are unordered collections of unique, hashable elements in Python supporting membership testing and set operations."
+      },
+      {
+        "name": "Dictionaries",
+        "description": "Dictionaries are mutable, unordered mappings of hashable keys to values, enabling fast key-based retrieval."
+      },
+      {
+        "name": "Strings",
+        "description": "Strings are immutable sequences of Unicode characters used to represent textual data in Python."
+      },
+      {
+        "name": "Mathematical Functions",
+        "description": "Mathematical functions are built-in or library routines that perform numeric calculations such as trigonometry, exponentiation, and logarithms."
+      },
+      {
+        "name": "Loops",
+        "description": "Loops are control structures that repeatedly execute a block of code, including for and while loops."
+      },
+      {
+        "name": "Functions",
+        "description": "Functions are reusable blocks of code defined with def that accept parameters and may return values."
+      },
+      {
+        "name": "Inheritance",
+        "description": "Inheritance allows a Python class to derive attributes and methods from a parent class, enabling code reuse."
+      },
+      {
+        "name": "Polymorphism",
+        "description": "Polymorphism lets different Python classes implement the same interface, allowing interchangeable use of objects."
+      },
+      {
+        "name": "Special Methods",
+        "description": "Special methods are predefined Python functions with double underscores (e.g., __init__) that customize object behavior."
+      },
+      {
+        "name": "Files",
+        "description": "File handling provides mechanisms to read from and write to external files using open, read, write, and close operations."
+      },
+      {
+        "name": "Exception Handling",
+        "description": "Exception handling manages runtime errors using try, except, finally blocks to maintain program flow."
+      },
+      {
+        "name": "Tkinter",
+        "description": "Tkinter is Python's standard library for creating graphical user interfaces with widgets and event handling."
+      },
+      {
+        "name": "CGI",
+        "description": "CGI (Common Gateway Interface) enables Python scripts to generate dynamic web content on a server."
+      },
+      {
+        "name": "Databases",
+        "description": "Databases are organized collections of data accessed via query languages, allowing persistent storage and retrieval."
+      },
+      {
+        "name": "NLTK",
+        "description": "NLTK is a Python library offering tools for tokenization, parsing, and linguistic analysis of text."
+      },
+      {
+        "name": "Social Web Mining",
+        "description": "Social Web Mining involves extracting and analyzing data from social media platforms to discover patterns and insights."
+      },
+      {
+        "name": "Python Packages",
+        "description": "Python packages are modular collections of modules and resources that extend functionality and can be installed via package managers."
+      }
+    ],
+    "24": [
+      {
+        "name": "MATLAB",
+        "description": "A high-level programming environment and language for numerical computation, visualization, and algorithm development, widely used for engineering and scientific applications."
+      },
+      {
+        "name": "Descriptive Statistics",
+        "description": "Techniques for summarizing and describing data characteristics, including measures of central tendency, dispersion, and distribution shape."
+      },
+      {
+        "name": "Data Visualization",
+        "description": "Graphical representation of data using plots, charts, and figures to reveal patterns, trends, and insights."
+      },
+      {
+        "name": "Probability Theory",
+        "description": "Mathematical framework describing random events, quantifying uncertainty through axioms, events, and probability measures."
+      },
+      {
+        "name": "Probability Density Function",
+        "description": "A function that describes the relative likelihood of a continuous random variable taking specific values, integrating to one over its domain."
+      },
+      {
+        "name": "Random Variable",
+        "description": "A variable whose possible values are numerical outcomes of a random phenomenon, defined by a probability distribution."
+      },
+      {
+        "name": "Probability Distribution",
+        "description": "A function assigning probabilities to outcomes of a random variable, discrete or continuous, characterizing its behavior."
+      },
+      {
+        "name": "Sampling Methods",
+        "description": "Procedures for selecting a subset of observations from a population to estimate characteristics, including random, stratified, and systematic sampling."
+      },
+      {
+        "name": "Linear Regression",
+        "description": "Statistical technique modeling the linear relationship between a dependent variable and one or more independent variables."
+      },
+      {
+        "name": "Multidimensional Regression",
+        "description": "Extension of regression analysis modeling relationships between a dependent variable and multiple independent variables across several dimensions."
+      },
+      {
+        "name": "Hypothesis Testing",
+        "description": "Statistical method for evaluating whether observed data provide sufficient evidence to reject a null hypothesis in favor of an alternative."
+      },
+      {
+        "name": "Statistical Validation",
+        "description": "Process of assessing the reliability and accuracy of statistical models or results using techniques such as cross-validation or goodness-of-fit tests."
+      }
+    ],
+    "25": [
+      {
+        "name": "Process Control Block",
+        "description": "A data structure maintained by the OS that stores information about a process, such as state, registers, and resource allocations."
+      },
+      {
+        "name": "CPU Scheduling",
+        "description": "The OS mechanism that decides the order and duration of CPU allocation to runnable processes."
+      },
+      {
+        "name": "Scheduling Algorithms",
+        "description": "Methods like Round Robin, Priority, and Multilevel Queue used to implement CPU scheduling policies."
+      },
+      {
+        "name": "Threads",
+        "description": "Lightweight execution units within a process that share its resources while allowing concurrent operations."
+      },
+      {
+        "name": "User Threads",
+        "description": "Threads managed in user space without kernel intervention, relying on a runtime library for scheduling."
+      },
+      {
+        "name": "Kernel Threads",
+        "description": "Threads created and scheduled directly by the operating system kernel, offering true parallelism on multiple CPUs."
+      },
+      {
+        "name": "Multithreading Models",
+        "description": "Architectures such as many-to-one, one-to-one, and many-to-many that define the relationship between user and kernel threads."
+      },
+      {
+        "name": "Process Synchronization",
+        "description": "Techniques that coordinate concurrent processes to ensure correct sequencing and data consistency."
+      },
+      {
+        "name": "Critical Section Problem",
+        "description": "The challenge of allowing only one process at a time to execute a shared code segment."
+      },
+      {
+        "name": "Semaphores",
+        "description": "Integer-based synchronization primitives that control access to shared resources through wait and signal operations."
+      },
+      {
+        "name": "Monitor",
+        "description": "A high-level synchronization construct that encapsulates shared data, procedures, and condition variables."
+      },
+      {
+        "name": "Deadlock",
+        "description": "A state where a set of processes are each waiting for resources held by the others, causing indefinite blocking."
+      },
+      {
+        "name": "Deadlock Prevention",
+        "description": "Strategies that structurally eliminate one of the necessary conditions for deadlock, such as resource ordering."
+      },
+      {
+        "name": "Deadlock Avoidance",
+        "description": "Dynamic allocation methods like the Banker's algorithm that ensure the system never enters an unsafe state."
+      },
+      {
+        "name": "Deadlock Detection",
+        "description": "Techniques that periodically examine resource allocation graphs to identify cycles indicating deadlock."
+      },
+      {
+        "name": "Deadlock Recovery",
+        "description": "Actions such as process termination or resource preemption used to break detected deadlocks."
+      },
+      {
+        "name": "Physical Memory Management",
+        "description": "The OS handling of actual RAM, including allocation, deallocation, and protection of memory frames."
+      },
+      {
+        "name": "Virtual Memory",
+        "description": "An abstraction that extends physical memory using disk storage, providing each process with its own address space."
+      },
+      {
+        "name": "Demand Paging",
+        "description": "A virtual memory technique that loads pages into RAM only when they are referenced."
+      },
+      {
+        "name": "Page Replacement Strategies",
+        "description": "Algorithms like FIFO, LRU, and Clock that decide which memory pages to evict when RAM is full."
+      },
+      {
+        "name": "Address Binding",
+        "description": "The process of mapping logical addresses generated by programs to physical addresses in memory."
+      },
+      {
+        "name": "Logical Address",
+        "description": "An address generated by the CPU during program execution, relative to a process's address space."
+      },
+      {
+        "name": "Physical Address",
+        "description": "The actual location in RAM where data resides after address translation."
+      },
+      {
+        "name": "Dynamic Loading",
+        "description": "Loading program modules into memory at runtime rather than at program start."
+      },
+      {
+        "name": "Dynamic Linking",
+        "description": "Resolving external references to libraries during program execution instead of at compile time."
+      },
+      {
+        "name": "File System Interface",
+        "description": "The set of system calls and APIs that applications use to manipulate files and directories."
+      },
+      {
+        "name": "File Access Methods",
+        "description": "Techniques such as sequential, direct, and indexed access for reading and writing file data."
+      },
+      {
+        "name": "Directory Structure",
+        "description": "The hierarchical organization of files and subdirectories within a file system."
+      },
+      {
+        "name": "File System Mounting",
+        "description": "The process of making a file system accessible at a specific point in the directory tree."
+      },
+      {
+        "name": "File Sharing",
+        "description": "Mechanisms that allow multiple processes or users to access the same file concurrently."
+      },
+      {
+        "name": "File Protection",
+        "description": "Access control policies that define permissions for reading, writing, and executing files."
+      },
+      {
+        "name": "I/O Systems",
+        "description": "Subsystems that manage communication between the CPU and peripheral devices."
+      },
+      {
+        "name": "I/O Hardware",
+        "description": "Physical devices such as disks, keyboards, and network cards that perform input and output operations."
+      },
+      {
+        "name": "Application I/O Interface",
+        "description": "High-level APIs that applications use to request I/O services without dealing with hardware details."
+      },
+      {
+        "name": "Kernel I/O Subsystem",
+        "description": "The OS component that translates application I/O requests into device-specific commands."
+      },
+      {
+        "name": "I/O Streams",
+        "description": "Abstractions that provide sequential read/write access to data sources like files or sockets."
+      },
+      {
+        "name": "Performance Optimization",
+        "description": "Techniques for improving system throughput, latency, and resource utilization."
+      },
+      {
+        "name": "Security",
+        "description": "Measures that protect system integrity, confidentiality, and availability against threats."
+      },
+      {
+        "name": "Protection",
+        "description": "Mechanisms that enforce access rights and isolate processes from each other."
+      },
+      {
+        "name": "Distributed Systems",
+        "description": "A collection of independent computers that appear as a single coherent system to users."
+      },
+      {
+        "name": "Networking Topologies",
+        "description": "Physical or logical arrangements of network nodes, such as star, mesh, or ring."
+      },
+      {
+        "name": "System Calls",
+        "description": "Programming interfaces through which user programs request services from the operating system kernel."
+      },
+      {
+        "name": "Virtual Machines",
+        "description": "Software emulations of hardware platforms that run guest operating systems in isolated environments."
+      }
+    ],
+    "26": [
+      {
+        "name": "Business Intelligence",
+        "description": "A set of technologies and practices for collecting, integrating, analyzing, and presenting business data to support decision-making."
+      },
+      {
+        "name": "Data Warehouse",
+        "description": "A centralized repository that stores integrated, historical data from multiple sources optimized for query and analysis."
+      },
+      {
+        "name": "Business Analytics",
+        "description": "The application of statistical and quantitative analysis to business data to drive insights and strategic decisions."
+      },
+      {
+        "name": "Data Preparation",
+        "description": "The process of cleaning, transforming, and structuring raw data into a suitable format for analysis."
+      },
+      {
+        "name": "Data Visualization",
+        "description": "The graphical representation of data using charts, plots, and dashboards to communicate insights."
+      },
+      {
+        "name": "Data Mining",
+        "description": "The automated discovery of patterns, correlations, and anomalies in large datasets using statistical and machine learning techniques."
+      },
+      {
+        "name": "Decision Trees",
+        "description": "A hierarchical predictive model that splits data based on feature values to make classification or regression decisions."
+      },
+      {
+        "name": "Artificial Neural Networks",
+        "description": "Computational models inspired by biological neurons, consisting of interconnected layers that learn complex patterns through weight adjustments."
+      },
+      {
+        "name": "K-means Clustering",
+        "description": "An unsupervised algorithm that partitions data into K clusters by minimizing intra-cluster variance."
+      },
+      {
+        "name": "K-nearest Neighbors",
+        "description": "A non-parametric method that classifies or predicts based on the majority label of the K closest training instances."
+      },
+      {
+        "name": "Association Rules",
+        "description": "Rules that identify frequent itemset relationships in transactional data, expressed as antecedent ⇒ consequent with support and confidence metrics."
+      },
+      {
+        "name": "Ensemble Learning",
+        "description": "Techniques that combine multiple predictive models to improve overall performance, such as bagging or boosting."
+      },
+      {
+        "name": "Machine Learning",
+        "description": "A field of AI focused on algorithms that enable computers to learn patterns from data without explicit programming."
+      },
+      {
+        "name": "Lazy Learning",
+        "description": "A family of algorithms that defer model generalization until query time, exemplified by K-nearest Neighbors."
+      },
+      {
+        "name": "Bayesian Learning",
+        "description": "Probabilistic learning methods that apply Bayes' theorem to update model parameters based on evidence."
+      },
+      {
+        "name": "Online Analytical Processing",
+        "description": "Multidimensional analytical queries that enable fast, interactive exploration of aggregated data across dimensions."
+      }
+    ]
+  }
+}

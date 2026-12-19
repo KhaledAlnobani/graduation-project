@@ -1,0 +1,820 @@
+applicantsCount,applyUrl,companyLinkedinUrl,companyLogo,companyName,descriptionHtml,descriptionText,employmentType,id,industries,inputUrl,jobFunction,jobPosterName,jobPosterPhoto,jobPosterProfileUrl,jobPosterTitle,link,location,postedAt,refId,salary,seniorityLevel,title,trackingId
+191,,https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_100_100/company-logo_100_100/0/1630570672166/ernstandyoung_logo?e=2147483647&v=beta&t=b0upZAfAhCLoq3ru166xwEzp681OHwS_p2jRguRs5Fo,EY,"We are the AI Hub delivering advisory services focused on data architecture and data-driven transformation.<br><br>We work closely with client and internal stakeholders, including cybersecurity and data protection teams, data analysts, and data scientists to ensure use cases have a solid foundation and deliverables meet expectations.<br><br>We support organizations in designing and delivering next-generation data platforms to accelerate analytics, decision-making, and innovation. Our work typically includes assessing architecture maturity, defining target-state data platform blueprints, and building pragmatic roadmaps that cover governance, protection, migration, and cloud enablement. We deliver in a consulting environment that requires strong stakeholder management, delivery discipline, compliance with regulatory requirements, and coordination across service lines when integrated delivery is needed.<br><br>Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.<br><br><strong>The opportunity<br><br></strong>As a Senior DevOps Engineer in the AI Hub, you will design, automate, secure, and operate cloud and hybrid platforms for AI-driven applications. You will own CI/CD, infrastructure as code, observability, release governance, and production readiness so teams can move from prototype to production safely and repeatably. Azure is the primary platform, with client on-prem/hybrid environments a key delivery context.<br><br><strong>Your Key Responsibilities<br><br></strong>You will partner with developers, AI/data engineers, product owners, security teams, and client stakeholders to architect solutions and standardize reliable delivery.<br><br><strong>Skills And Attributes For Success<br><br></strong><ul><li>Own an Azure-first DevOps/developer platform: reusable templates, pipeline blueprints, environment patterns, and deployment standards </li><li>Enable teams to ship quickly with CI/CD, IaC, observability, and security controls built into the “golden path” for new services </li><li>Partner on solution/platform architecture (hosting choices, environment design, integration patterns, security, scalability, reliability, production readiness) </li><li>Build and optimize CI/CD for front-end, back-end, data, and AI/ML services (Azure DevOps/GitHub Actions or equivalent) </li><li>Define and evolve IaC modules and standards (Bicep/Terraform/ARM) </li><li>Deploy and run services on Azure (App Service, Functions, Static Web Apps, Container Apps, AKS) with sound release and environment management (approvals, gates, rollback) </li><li>Embed security by design and in pipelines (Entra ID, managed identities, RBAC, Key Vault, private endpoints; scanning/policy checks; secure releases) </li><li>Establish operational readiness: monitoring/alerting, dashboards, runbooks, and incident response (Azure Monitor/App Insights/Log Analytics) </li><li>Help productionize AI/GenAI workloads (LLMOps/MLOps patterns, quality gates, monitoring) </li><li>Support cloud/hybrid/on-prem deployments (secure connectivity, network constraints, integration with client infrastructure) </li><li>Automate ops with scripting (PowerShell/Bash/Python/Azure CLI) and drive reliability/performance/cost improvements (RCA, capacity, optimization) </li><li>Collaborate across engineering, security, product, and clients; contribute runbooks, standards, and documentation that raise delivery quality <br><br></li></ul><strong>To qualify for the role you must have<br><br></strong><ul><li> 7+ years in DevOps/platform or cloud engineering (infrastructure automation) </li><li>Strong hands-on Azure experience in production/enterprise environments </li><li>CI/CD pipeline delivery (Azure DevOps, GitHub Actions, or similar) </li><li>Developer enablement via reusable platform patterns, templates, and deployment standards (internal developer platforms a plus) </li><li>Infrastructure as code (Bicep, Terraform, ARM, or equivalent) </li><li>Deploy/operate web apps, APIs, containers, and serverless on Azure (App Service, Functions, Container Apps, AKS, Key Vault, Monitor/Log Analytics, networking) </li><li>Docker and container patterns; Kubernetes/AKS strongly preferred </li><li>Observability/monitoring, alerting, incident response, and production troubleshooting </li><li>Enterprise security and hybrid/on-prem constraints (identity/RBAC, secrets, private networking, controlled releases, VPN/private endpoints) </li><li>Comfortable in iterative delivery teams (PoCs, MVPs, and production) <br><br></li></ul><strong>Ideally you’ll also have<br><br></strong><ul><li>Microsoft certifications (e.g., AZ-400 DevOps Engineer Expert) </li><li>Deep AKS/Kubernetes operations (Helm, ingress, registries, container security) </li><li>Reusable infrastructure modules (Terraform and/or Bicep) </li><li>Azure governance (Landing Zones, Policy, Defender for Cloud, Sentinel) </li><li>Regulated/security-sensitive environments (privacy, auditability, access control, data residency) </li><li>AI/GenAI platform experience (RAG, vector DBs, prompt/eval pipelines, monitoring) </li><li>On-prem/hybrid infrastructure (Windows/Linux, enterprise networking, VPN/private connectivity, modernization) </li><li>FinOps/cost optimization (monitoring, budgets, controls) </li><li>SAP/ERP and enterprise system integrations (Azure or hybrid) <br><br></li></ul><strong>What We Look For<br><br></strong>We are interested in entrepreneurs who have the confidence to develop and promote a brand new strategic vision both internally and externally. You will be business savvy with a passion for innovation as well as the motivation to create your own EY journey.<br><br><strong>What we offer<br><br></strong>We offer a competitive compensation package where you’ll be rewarded based on performance and recognized for the value you bring to our business. Plus, we offer:<br><br><ul><li>Continuous learning: You’ll develop the mindset and skills to navigate whatever comes next.</li><li>Success as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.</li><li>Transformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.</li><li>Diverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.<br><br></li></ul><strong>If you can demonstrate that you meet the criteria above, please contact us as soon as possible.<br><br></strong><strong>The Exceptional EY Experience. It’s Yours To Build.<br><br></strong><strong>EY | Building a better working world<br><br></strong>EY exists to build a better working world, helping to create long-term value for clients, people and society and build trust in the capital markets.<br><br>Enabled by data and technology, diverse EY teams in over 150 countries provide trust through assurance and help clients grow, transform and operate.<br><br>Working across assurance, consulting, law, strategy, tax and transactions, EY teams ask better questions to find new answers for the complex issues facing our world today.","We are the AI Hub delivering advisory services focused on data architecture and data-driven transformation.
+
+We work closely with client and internal stakeholders, including cybersecurity and data protection teams, data analysts, and data scientists to ensure use cases have a solid foundation and deliverables meet expectations.
+
+We support organizations in designing and delivering next-generation data platforms to accelerate analytics, decision-making, and innovation. Our work typically includes assessing architecture maturity, defining target-state data platform blueprints, and building pragmatic roadmaps that cover governance, protection, migration, and cloud enablement. We deliver in a consulting environment that requires strong stakeholder management, delivery discipline, compliance with regulatory requirements, and coordination across service lines when integrated delivery is needed.
+
+Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.
+
+The opportunity
+
+As a Senior DevOps Engineer in the AI Hub, you will design, automate, secure, and operate cloud and hybrid platforms for AI-driven applications. You will own CI/CD, infrastructure as code, observability, release governance, and production readiness so teams can move from prototype to production safely and repeatably. Azure is the primary platform, with client on-prem/hybrid environments a key delivery context.
+
+Your Key Responsibilities
+
+You will partner with developers, AI/data engineers, product owners, security teams, and client stakeholders to architect solutions and standardize reliable delivery.
+
+Skills And Attributes For Success
+
+
+
+- Own an Azure-first DevOps/developer platform: reusable templates, pipeline blueprints, environment patterns, and deployment standards 
+- Enable teams to ship quickly with CI/CD, IaC, observability, and security controls built into the “golden path” for new services 
+- Partner on solution/platform architecture (hosting choices, environment design, integration patterns, security, scalability, reliability, production readiness) 
+- Build and optimize CI/CD for front-end, back-end, data, and AI/ML services (Azure DevOps/GitHub Actions or equivalent) 
+- Define and evolve IaC modules and standards (Bicep/Terraform/ARM) 
+- Deploy and run services on Azure (App Service, Functions, Static Web Apps, Container Apps, AKS) with sound release and environment management (approvals, gates, rollback) 
+- Embed security by design and in pipelines (Entra ID, managed identities, RBAC, Key Vault, private endpoints; scanning/policy checks; secure releases) 
+- Establish operational readiness: monitoring/alerting, dashboards, runbooks, and incident response (Azure Monitor/App Insights/Log Analytics) 
+- Help productionize AI/GenAI workloads (LLMOps/MLOps patterns, quality gates, monitoring) 
+- Support cloud/hybrid/on-prem deployments (secure connectivity, network constraints, integration with client infrastructure) 
+- Automate ops with scripting (PowerShell/Bash/Python/Azure CLI) and drive reliability/performance/cost improvements (RCA, capacity, optimization) 
+- Collaborate across engineering, security, product, and clients; contribute runbooks, standards, and documentation that raise delivery quality 
+
+To qualify for the role you must have
+
+
+
+-  7+ years in DevOps/platform or cloud engineering (infrastructure automation) 
+- Strong hands-on Azure experience in production/enterprise environments 
+- CI/CD pipeline delivery (Azure DevOps, GitHub Actions, or similar) 
+- Developer enablement via reusable platform patterns, templates, and deployment standards (internal developer platforms a plus) 
+- Infrastructure as code (Bicep, Terraform, ARM, or equivalent) 
+- Deploy/operate web apps, APIs, containers, and serverless on Azure (App Service, Functions, Container Apps, AKS, Key Vault, Monitor/Log Analytics, networking) 
+- Docker and container patterns; Kubernetes/AKS strongly preferred 
+- Observability/monitoring, alerting, incident response, and production troubleshooting 
+- Enterprise security and hybrid/on-prem constraints (identity/RBAC, secrets, private networking, controlled releases, VPN/private endpoints) 
+- Comfortable in iterative delivery teams (PoCs, MVPs, and production) 
+
+Ideally you’ll also have
+
+
+
+- Microsoft certifications (e.g., AZ-400 DevOps Engineer Expert) 
+- Deep AKS/Kubernetes operations (Helm, ingress, registries, container security) 
+- Reusable infrastructure modules (Terraform and/or Bicep) 
+- Azure governance (Landing Zones, Policy, Defender for Cloud, Sentinel) 
+- Regulated/security-sensitive environments (privacy, auditability, access control, data residency) 
+- AI/GenAI platform experience (RAG, vector DBs, prompt/eval pipelines, monitoring) 
+- On-prem/hybrid infrastructure (Windows/Linux, enterprise networking, VPN/private connectivity, modernization) 
+- FinOps/cost optimization (monitoring, budgets, controls) 
+- SAP/ERP and enterprise system integrations (Azure or hybrid) 
+
+What We Look For
+
+We are interested in entrepreneurs who have the confidence to develop and promote a brand new strategic vision both internally and externally. You will be business savvy with a passion for innovation as well as the motivation to create your own EY journey.
+
+What we offer
+
+We offer a competitive compensation package where you’ll be rewarded based on performance and recognized for the value you bring to our business. Plus, we offer:
+
+
+
+- Continuous learning: You’ll develop the mindset and skills to navigate whatever comes next.
+- Success as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.
+- Transformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.
+- Diverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.
+
+If you can demonstrate that you meet the criteria above, please contact us as soon as possible.
+
+The Exceptional EY Experience. It’s Yours To Build.
+
+EY | Building a better working world
+
+EY exists to build a better working world, helping to create long-term value for clients, people and society and build trust in the capital markets.
+
+Enabled by data and technology, diverse EY teams in over 150 countries provide trust through assurance and help clients grow, transform and operate.
+
+Working across assurance, consulting, law, strategy, tax and transactions, EY teams ask better questions to find new answers for the complex issues facing our world today.",Full-time,4411393584,Professional Services,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/devops-engineer-senior-consultant-amman-at-ey-4411393584?position=43&pageNum=0&refId=2D6p4qqwdneWyJK6zsueCA%3D%3D&trackingId=GaNd2YTMUWcpha21HNr2rQ%3D%3D,"Amman, Amman, Jordan",2026-08-02,2D6p4qqwdneWyJK6zsueCA==,,Mid-Senior level,DevOps Engineer - Senior Consultant - Amman,GaNd2YTMUWcpha21HNr2rQ==
+25,,https://ae.linkedin.com/company/cfi-financial-group?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQEHBYe5yoOSqw/company-logo_100_100/B4DZqg87pOG8AQ-/0/1763636919338/cfi_financial_group_logo?e=2147483647&v=beta&t=dnZgJ4EtKY54qEOCdS-_2FROoB2OwFT528NZFOAHSho,CFI Financial Group,"<p><strong>Who are we?</strong></p><p>CFI Financial Group is an award-winning trading provider, possessing more than 25 years of experience with multiple offices around the world including London, Larnaca, Beirut, Amman, Dubai, Kuwait, Port Louis, and others.</p><p>Check out more about <strong>CFI</strong> here.</p><p>CFI is hiring! Make your mark in the online trading industry.</p><p>Are you looking to pursue a career in finance? Do you want to work with a dynamic and growing team in the exciting world of online trading and investing? If you answered yes, then we have some amazing opportunities for you!</p><p><br></p><p><strong>Description:</strong></p><p>We are seeking a highly skilled DevOps Engineer with expertise in infrastructure monitoring, observability, and dashboard development. The ideal candidate will be responsible for designing, implementing, and maintaining robust monitoring systems that ensure the reliability, performance, and scalability of our infrastructure and applications.</p><p><br></p><p><strong>Key Responsibilities:</strong></p><p><br></p><p> Monitoring &amp; Observability</p><ul><li>Design, deploy, and manage monitoring solutions using tools such as Prometheus, Grafana, Datadog, ELK, Zabbix, or New Relic.</li><li>Develop custom dashboards and visualization panels to track system health, application performance, and service-level indicators (SLIs).</li><li>Implement alerting strategies to proactively detect and address system anomalies.</li><li>Work closely with Dev, QA, and Ops teams to ensure all critical services are properly instrumented and observable.</li></ul><p>Automation &amp; Infrastructure</p><ul><li>Automate monitoring and alerting configuration through Infrastructure-as-Code (IaC) tools (e.g., Terraform).</li><li>Integrate monitoring pipelines into CI/CD workflows to ensure continuous visibility during deployments.</li><li>Maintain and optimize monitoring infrastructure for performance and cost efficiency.</li></ul><p>Incident Response</p><ul><li>Support incident management processes by providing accurate telemetry and actionable insights.</li><li>Develop and document runbooks and playbooks to standardize issue resolution.</li><li>Participate in on-call rotations and post-incident reviews to improve observability coverage.</li></ul><p>Collaboration &amp; Continuous Improvement</p><ul><li>Work with developers to define metrics, logs, and traces for new services.</li><li>Continuously assess and improve monitoring frameworks to align with evolving business and technical needs.</li><li>Provide training and documentation for internal teams on using dashboards and interpreting metrics.</li></ul><p><br></p><p><strong>Requirements:</strong></p><ul><li>Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).</li><li>3+ years of experience in a DevOps, SRE, or infrastructure engineering role.</li><li>Proven experience with monitoring and visualization tools such as Grafana, Prometheus, Loki, ELK Stack, Datadog, or CloudWatch.</li><li>Strong understanding of Linux systems, networking fundamentals, and cloud environments (AWS).</li><li>Familiarity with containerization and orchestration technologies like Docker and Kubernetes.</li><li>Knowledge of logging, tracing, and metrics best practices within observability stacks.</li></ul><p><br></p><p><strong>Why join CFI?</strong></p><p>· We’re a fast-growing, multinational company</p><p>· Competitive salaries and benefits</p><p>· Work and learn with industry professions</p><p>· Supportive and collaborative environment</p><p>· Unlimited opportunities for growth and development</p><p></p>","
+Who are we?
+CFI Financial Group is an award-winning trading provider, possessing more than 25 years of experience with multiple offices around the world including London, Larnaca, Beirut, Amman, Dubai, Kuwait, Port Louis, and others.
+Check out more about CFI here.
+CFI is hiring! Make your mark in the online trading industry.
+Are you looking to pursue a career in finance? Do you want to work with a dynamic and growing team in the exciting world of online trading and investing? If you answered yes, then we have some amazing opportunities for you!
+
+
+Description:
+We are seeking a highly skilled DevOps Engineer with expertise in infrastructure monitoring, observability, and dashboard development. The ideal candidate will be responsible for designing, implementing, and maintaining robust monitoring systems that ensure the reliability, performance, and scalability of our infrastructure and applications.
+
+
+Key Responsibilities:
+
+
+ Monitoring &amp; Observability
+
+- Design, deploy, and manage monitoring solutions using tools such as Prometheus, Grafana, Datadog, ELK, Zabbix, or New Relic.
+- Develop custom dashboards and visualization panels to track system health, application performance, and service-level indicators (SLIs).
+- Implement alerting strategies to proactively detect and address system anomalies.
+- Work closely with Dev, QA, and Ops teams to ensure all critical services are properly instrumented and observable.
+Automation &amp; Infrastructure
+
+- Automate monitoring and alerting configuration through Infrastructure-as-Code (IaC) tools (e.g., Terraform).
+- Integrate monitoring pipelines into CI/CD workflows to ensure continuous visibility during deployments.
+- Maintain and optimize monitoring infrastructure for performance and cost efficiency.
+Incident Response
+
+- Support incident management processes by providing accurate telemetry and actionable insights.
+- Develop and document runbooks and playbooks to standardize issue resolution.
+- Participate in on-call rotations and post-incident reviews to improve observability coverage.
+Collaboration &amp; Continuous Improvement
+
+- Work with developers to define metrics, logs, and traces for new services.
+- Continuously assess and improve monitoring frameworks to align with evolving business and technical needs.
+- Provide training and documentation for internal teams on using dashboards and interpreting metrics.
+
+
+Requirements:
+
+- Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).
+- 3+ years of experience in a DevOps, SRE, or infrastructure engineering role.
+- Proven experience with monitoring and visualization tools such as Grafana, Prometheus, Loki, ELK Stack, Datadog, or CloudWatch.
+- Strong understanding of Linux systems, networking fundamentals, and cloud environments (AWS).
+- Familiarity with containerization and orchestration technologies like Docker and Kubernetes.
+- Knowledge of logging, tracing, and metrics best practices within observability stacks.
+
+
+Why join CFI?
+· We’re a fast-growing, multinational company
+· Competitive salaries and benefits
+· Work and learn with industry professions
+· Supportive and collaborative environment
+· Unlimited opportunities for growth and development
+",Full-time,4447907317,Financial Services,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Information Technology,,,,,https://jo.linkedin.com/jobs/view/devops-engineer-at-cfi-financial-group-4447907317?position=45&pageNum=0&refId=2D6p4qqwdneWyJK6zsueCA%3D%3D&trackingId=%2BXidOqT3CgqwJN4%2FUv6YWA%3D%3D,"Amman, Jordan",2026-08-03,2D6p4qqwdneWyJK6zsueCA==,,Not Applicable,DevOps Engineer,+XidOqT3CgqwJN4/Uv6YWA==
+164,,https://ae.linkedin.com/company/aramex?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQFWAeB3NMIzkw/company-logo_100_100/company-logo_100_100/0/1738847714042?e=2147483647&v=beta&t=fczifix1M9gB17ZV8dH2OUBrHmYWOFGyQUGM-OueXYM,Aramex,"Job description:<br><br>   Purpose of the Job   <p>The D&amp;T Integration Engineer plays a critical role in handling customer and system integration within Aramex’s global network. This includes building and supporting integrations with customers, third parties, and internal systems (such as SAP, CargoWise, and Infolink), and automating the exchange of shipping, tracking, and financial data across the network.</p> <p>The team also owns the Aramex Shipping API, which allows customer systems to communicate directly with Aramex’s shipping and tracking systems, along with the enterprise iPaaS platform (Boomi) used to design, deploy, and operate integration processes at scale.</p>     Job Description   <p><strong>Customer:</strong></p> <ul> <li>Proactively engage with customers, vendors, and internal teams across the Technology division and the business to understand integration requirements and desired outcomes.</li> <li>Support customer onboarding onto Aramex integration channels (API, EDI, file-based), from requirements through UAT and go-live.</li> <li>Convey technical integration concepts clearly to non-technical stakeholders.</li> </ul> <p><strong>People:</strong></p> <ul> <li>Work closely with cross-functional teams, including product teams, business analysts, operations, and IT, to deliver end-to-end integration solutions.</li> <li>Provide training and support to business users on iPaaS and API capabilities and tools.</li> </ul> <p><strong>Operations:</strong></p> <ul> <li>Manage and maintain existing integration solutions, ensuring they are efficient, reliable, and secure.</li> <li>Monitor integration platform health and process execution; investigate and resolve incidents (failed processes, connectivity issues, queue backlogs) within agreed SLAs.</li> <li>Develop and manage APIs to enable seamless communication between applications and systems, ensuring they are secure, efficient, and well documented.</li> <li>Implement data transformation, cleansing, and enrichment processes while safeguarding data integrity across systems.</li> <li>Conduct thorough testing and validation of integration solutions against quality standards.</li> <li>Recommend and implement improvements to enhance integration processes, monitoring, and platform stability.</li> </ul> <p><strong>Financial Result:</strong></p> <ul> <li>Implement cost-effective integration solutions, leveraging cloud platforms and technologies to optimize resource utilization and reduce operational costs.</li> <li>Manage multiple integration projects and support tasks simultaneously, ensuring timely delivery within budget constraints</li> </ul>     Job Requirements - Experience and Education   <ul> <li>Bachelor’s degree in computer science, software engineering, or a related field.</li> <li>0-2 years of experience in software development or systems integration, including: <ul> <li>Integration development on an iPaaS platform, preferably Boomi (process design, connectors, APIs, error handling, deployment).</li> <li>API development and consumption using REST and SOAP, including authentication, versioning, and documentation.</li> <li>Electronic Data Interchange (EDI) formats such as X12 and EDIFACT, and FTP/SFTP connection setup and troubleshooting.</li> <li>Relational database systems such as MSSQL, including table design, stored procedures, and reporting queries.</li> <li>.NET-based development using C#.</li> </ul> </li> <li>Strong knowledge of integration patterns, RESTful APIs, web services, and messaging/queueing concepts (e.g., RabbitMQ).</li> <li>Familiarity with API management platforms is a plus.</li> <li>Experience integrating with ERP, TMS, or logistics platforms (e.g., SAP, CargoWise) is a plus.</li> <li>AWS and/or Azure experience is a plus.</li> <li>Proficient knowledge of Microsoft Office, including Excel and PowerPoint.</li> <li>Excellent analytical and problem-solving skills.</li> <li>Ability to learn, explore, understand, and troubleshoot complex systems and integration setups.</li> <li>Ability to convey knowledge and provide training.</li> <li>Excellent communication skills — working across multiple projects and communicating technical concepts to both technical and non-technical stakeholders effectively.</li> <li>A team player who supports other team members and has the confidence to ask for assistance when needed.</li> <li>Innovative and creative — developing new ideas that raise the business to the highest level of service excellence.</li> <li>Ability to adapt quickly to an existing complex environment.</li> <li>Passionate about building high-quality, scalable systems.</li> </ul>     Leadership Behaviors   Building Outstanding Teams Setting a clear direction Simplification Collaborate &amp; break silos Execution &amp; Accountability Growth mindset Innovation Inclusion External focus     Skills    <br><br>Profile description:<br><br><p>Aramex International L. L. C.</p>","Job description:
+
+   Purpose of the Job   
+The D&amp;T Integration Engineer plays a critical role in handling customer and system integration within Aramex’s global network. This includes building and supporting integrations with customers, third parties, and internal systems (such as SAP, CargoWise, and Infolink), and automating the exchange of shipping, tracking, and financial data across the network. 
+The team also owns the Aramex Shipping API, which allows customer systems to communicate directly with Aramex’s shipping and tracking systems, along with the enterprise iPaaS platform (Boomi) used to design, deploy, and operate integration processes at scale.     Job Description   
+Customer: 
+ 
+- Proactively engage with customers, vendors, and internal teams across the Technology division and the business to understand integration requirements and desired outcomes. 
+- Support customer onboarding onto Aramex integration channels (API, EDI, file-based), from requirements through UAT and go-live. 
+- Convey technical integration concepts clearly to non-technical stakeholders.  
+People: 
+ 
+- Work closely with cross-functional teams, including product teams, business analysts, operations, and IT, to deliver end-to-end integration solutions. 
+- Provide training and support to business users on iPaaS and API capabilities and tools.  
+Operations: 
+ 
+- Manage and maintain existing integration solutions, ensuring they are efficient, reliable, and secure. 
+- Monitor integration platform health and process execution; investigate and resolve incidents (failed processes, connectivity issues, queue backlogs) within agreed SLAs. 
+- Develop and manage APIs to enable seamless communication between applications and systems, ensuring they are secure, efficient, and well documented. 
+- Implement data transformation, cleansing, and enrichment processes while safeguarding data integrity across systems. 
+- Conduct thorough testing and validation of integration solutions against quality standards. 
+- Recommend and implement improvements to enhance integration processes, monitoring, and platform stability.  
+Financial Result: 
+ 
+- Implement cost-effective integration solutions, leveraging cloud platforms and technologies to optimize resource utilization and reduce operational costs. 
+- Manage multiple integration projects and support tasks simultaneously, ensuring timely delivery within budget constraints      Job Requirements - Experience and Education   
+ 
+- Bachelor’s degree in computer science, software engineering, or a related field. 
+- 0-2 years of experience in software development or systems integration, including: 
+ 
+- Integration development on an iPaaS platform, preferably Boomi (process design, connectors, APIs, error handling, deployment). 
+- API development and consumption using REST and SOAP, including authentication, versioning, and documentation. 
+- Electronic Data Interchange (EDI) formats such as X12 and EDIFACT, and FTP/SFTP connection setup and troubleshooting. 
+- Relational database systems such as MSSQL, including table design, stored procedures, and reporting queries. 
+- .NET-based development using C#.   
+- Strong knowledge of integration patterns, RESTful APIs, web services, and messaging/queueing concepts (e.g., RabbitMQ). 
+- Familiarity with API management platforms is a plus. 
+- Experience integrating with ERP, TMS, or logistics platforms (e.g., SAP, CargoWise) is a plus. 
+- AWS and/or Azure experience is a plus. 
+- Proficient knowledge of Microsoft Office, including Excel and PowerPoint. 
+- Excellent analytical and problem-solving skills. 
+- Ability to learn, explore, understand, and troubleshoot complex systems and integration setups. 
+- Ability to convey knowledge and provide training. 
+- Excellent communication skills — working across multiple projects and communicating technical concepts to both technical and non-technical stakeholders effectively. 
+- A team player who supports other team members and has the confidence to ask for assistance when needed. 
+- Innovative and creative — developing new ideas that raise the business to the highest level of service excellence. 
+- Ability to adapt quickly to an existing complex environment. 
+- Passionate about building high-quality, scalable systems.      Leadership Behaviors   Building Outstanding Teams Setting a clear direction Simplification Collaborate &amp; break silos Execution &amp; Accountability Growth mindset Innovation Inclusion External focus     Skills    
+
+Profile description:
+
+
+Aramex International L. L. C.",Full-time,4450251513,"Transportation, Logistics, Supply Chain and Storage",https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/d-t-analyst-platform-engineer-at-aramex-4450251513?position=37&pageNum=0&refId=2D6p4qqwdneWyJK6zsueCA%3D%3D&trackingId=QmvZVnFTgKCFYTl%2B94%2Bg%2FQ%3D%3D,"Amman, Amman, Jordan",2026-08-06,2D6p4qqwdneWyJK6zsueCA==,,Entry level,D&T Analyst - Platform Engineer,QmvZVnFTgKCFYTl+94+g/Q==
+200,,https://jo.linkedin.com/company/jordanbusinesssystems?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQFucdwZUOb8_w/company-logo_100_100/B4DZ7PTc8qKIAI-/0/1781594443874/jordanbusinesssystems_logo?e=2147483647&v=beta&t=sGqv9zKxQ1of-RKOT0kpaFLwjp5mEjpNUvvsG7uhA9w,Jordan Business Systems - JBS,"Developer - Software<br><br><strong>Job Scope<br><br></strong>We are looking for a talented software engineers to join our amazing professional services team to deliver smart state of the art solutions based on latest technologies.<br><br>This role requires a confident customer facing individuals that are capable of delivering and presenting solutions from conception through to delivery in a professional manner.<br><br><strong>Main Duties And Responsibilities<br><br></strong><ul><li>Designing and implementing application software Architecture according to best practices</li><li>Installing, Upgrading and configuring application software</li><li>supporting application software</li><li>Overseeing systems performance and troubleshooting issues</li><li>document related application operational procedures and guides</li><li>passion for learning new technologies<br><br><br></li></ul><strong>Position Requirements<br><br></strong><ul><li>Ability to solve problems in stressful situations</li><li>Strong attention to details</li><li>Ability to explain technical concepts to inexperienced users</li><li>knowledge in operating systems like Linux, AIX…etc.</li><li>Strong analytical, good debugging and problem solving skills</li><li>Self-motivated, hard worker, challenger</li><li>Fast learner and passionate to learn new technologies.</li><li>Team Player and able to work on own or within teams<br><br><br></li></ul><strong>Education<br><br></strong>Bachelor’s degree in Computer Science or equivalent<br><br><strong>Experience<br><br></strong><ul><li>At least 2+ years of relevant experience. </li><li>Knowledge with IBM products</li><li>knowledge of DevOps and CI/CD: practices, tools, implementation</li><li>Good skills in containerization and Kubernetes</li><li>Knowledge in RedHat OpenShift container platform</li><li>experience with databases, networks, installing and configuring application software</li><li>experience in web and application servers</li><li>Knowledge in scripting languages<br><br><br></li></ul>","Developer - Software
+
+Job Scope
+
+We are looking for a talented software engineers to join our amazing professional services team to deliver smart state of the art solutions based on latest technologies.
+
+This role requires a confident customer facing individuals that are capable of delivering and presenting solutions from conception through to delivery in a professional manner.
+
+Main Duties And Responsibilities
+
+
+
+- Designing and implementing application software Architecture according to best practices
+- Installing, Upgrading and configuring application software
+- supporting application software
+- Overseeing systems performance and troubleshooting issues
+- document related application operational procedures and guides
+- passion for learning new technologies
+
+
+Position Requirements
+
+
+
+- Ability to solve problems in stressful situations
+- Strong attention to details
+- Ability to explain technical concepts to inexperienced users
+- knowledge in operating systems like Linux, AIX…etc.
+- Strong analytical, good debugging and problem solving skills
+- Self-motivated, hard worker, challenger
+- Fast learner and passionate to learn new technologies.
+- Team Player and able to work on own or within teams
+
+
+Education
+
+Bachelor’s degree in Computer Science or equivalent
+
+Experience
+
+
+
+- At least 2+ years of relevant experience. 
+- Knowledge with IBM products
+- knowledge of DevOps and CI/CD: practices, tools, implementation
+- Good skills in containerization and Kubernetes
+- Knowledge in RedHat OpenShift container platform
+- experience with databases, networks, installing and configuring application software
+- experience in web and application servers
+- Knowledge in scripting languages
+
+
+",Full-time,4412237133,IT Services and IT Consulting,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,Salahuddin Shaik,https://media.licdn.com/dms/image/v2/C4D03AQGxF8n1cNu9rg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1650137686246?e=2147483647&v=beta&t=X9dtF5t9o8j-BdA86XRuAwVTMVEVDJSSR4sIYrJc9Y8,https://ae.linkedin.com/in/salauddin,Senior Talent Acquisition Partner - CEE & META,https://jo.linkedin.com/jobs/view/devops-engineer-at-jordan-business-systems-jbs-4412237133?position=35&pageNum=0&refId=2D6p4qqwdneWyJK6zsueCA%3D%3D&trackingId=ju2eeyXdWpP3ZUlmwyZAfA%3D%3D,"Amman, Amman, Jordan",2026-07-21,2D6p4qqwdneWyJK6zsueCA==,,Associate,DevOps Engineer,ju2eeyXdWpP3ZUlmwyZAfA==
+84,,https://iq.linkedin.com/company/infotech-business-solutions-sal?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQGSFKKiSeIdhA/company-logo_100_100/company-logo_100_100/0/1706283426040/infotech_business_solutions_sal_logo?e=2147483647&v=beta&t=EKOE0QDVr3v8Wub4q9LdVBY5u9R6c9PCSpH9VeLHIsQ,InfoTech Business Solutions,"Date: Aug 9, 2026<br><br>Location:<br><br>Amman, JO<br><br>Company: Jordanian Company for Systems Management, Business<br><br>Req ID: 3385<br><br>DevOps Engineer<br><br>Developer - Software<br><br>Job Scope<br><br>We are looking for a talented software engineers to join our amazing professional services team to deliver smart state of the art solutions based on latest technologies.<br><br>This role requires a confident customer facing individuals that are capable of delivering and presenting solutions from conception through to delivery in a professional manner.<br><br>Main Duties and Responsibilities<br><br><ul><li>Designing and implementing application software Architecture according to best practices</li><li>Installing, Upgrading and configuring application software</li><li>supporting application software</li><li>Overseeing systems performance and troubleshooting issues</li><li>document related application operational procedures and guides</li><li>passion for learning new technologies<br><br></li></ul>Position Requirements<br><br><ul><li>Ability to solve problems in stressful situations</li><li>Strong attention to details</li><li>Ability to explain technical concepts to inexperienced users</li><li>knowledge in operating systems like Linux, AIX…etc.</li><li>Strong analytical, good debugging and problem solving skills</li><li>Self-motivated, hard worker, challenger</li><li>Fast learner and passionate to learn new technologies.</li><li>Team Player and able to work on own or within teams<br><br></li></ul>Education<br><br>Bachelor’s degree in Computer Science or equivalent<br><br><strong>Experience<br><br></strong><ul><li>At least 2+ years of relevant experience. </li><li>Knowledge with IBM products</li><li>knowledge of DevOps and CI/CD: practices, tools, implementation</li><li>Good skills in containerization and Kubernetes</li><li>Knowledge in RedHat OpenShift container platform</li><li>experience with databases, networks, installing and configuring application software</li><li>experience in web and application servers</li><li>Knowledge in scripting languages<br><br></li></ul>DevOps Engineer<br><br>Date: Aug 9, 2026<br><br>Location:<br><br>Amman, JO<br><br>Company: Jordanian Company for Systems Management, Business<br><br>Req ID: 3385<br><br>DevOps Engineer<br><br>Developer - Software<br><br>Job Scope<br><br>We are looking for a talented software engineers to join our amazing professional services team to deliver smart state of the art solutions based on latest technologies.<br><br>This role requires a confident customer facing individuals that are capable of delivering and presenting solutions from conception through to delivery in a professional manner.<br><br>Main Duties and Responsibilities<br><br><ul><li>Designing and implementing application software Architecture according to best practices</li><li>Installing, Upgrading and configuring application software</li><li>supporting application software</li><li>Overseeing systems performance and troubleshooting issues</li><li>document related application operational procedures and guides</li><li>passion for learning new technologies<br><br></li></ul>Position Requirements<br><br><ul><li>Ability to solve problems in stressful situations</li><li>Strong attention to details</li><li>Ability to explain technical concepts to inexperienced users</li><li>knowledge in operating systems like Linux, AIX…etc.</li><li>Strong analytical, good debugging and problem solving skills</li><li>Self-motivated, hard worker, challenger</li><li>Fast learner and passionate to learn new technologies.</li><li>Team Player and able to work on own or within teams<br><br></li></ul>Education<br><br>Bachelor’s degree in Computer Science or equivalent<br><br><strong>Experience<br><br></strong><ul><li>At least 2+ years of relevant experience. </li><li>Knowledge with IBM products</li><li>knowledge of DevOps and CI/CD: practices, tools, implementation</li><li>Good skills in containerization and Kubernetes</li><li>Knowledge in RedHat OpenShift container platform</li><li>experience with databases, networks, installing and configuring application software</li><li>experience in web and application servers</li><li>Knowledge in scripting languages<br><br></li></ul>","Date: Aug 9, 2026
+
+Location:
+
+Amman, JO
+
+Company: Jordanian Company for Systems Management, Business
+
+Req ID: 3385
+
+DevOps Engineer
+
+Developer - Software
+
+Job Scope
+
+We are looking for a talented software engineers to join our amazing professional services team to deliver smart state of the art solutions based on latest technologies.
+
+This role requires a confident customer facing individuals that are capable of delivering and presenting solutions from conception through to delivery in a professional manner.
+
+Main Duties and Responsibilities
+
+
+
+- Designing and implementing application software Architecture according to best practices
+- Installing, Upgrading and configuring application software
+- supporting application software
+- Overseeing systems performance and troubleshooting issues
+- document related application operational procedures and guides
+- passion for learning new technologies
+
+Position Requirements
+
+
+
+- Ability to solve problems in stressful situations
+- Strong attention to details
+- Ability to explain technical concepts to inexperienced users
+- knowledge in operating systems like Linux, AIX…etc.
+- Strong analytical, good debugging and problem solving skills
+- Self-motivated, hard worker, challenger
+- Fast learner and passionate to learn new technologies.
+- Team Player and able to work on own or within teams
+
+Education
+
+Bachelor’s degree in Computer Science or equivalent
+
+Experience
+
+
+
+- At least 2+ years of relevant experience. 
+- Knowledge with IBM products
+- knowledge of DevOps and CI/CD: practices, tools, implementation
+- Good skills in containerization and Kubernetes
+- Knowledge in RedHat OpenShift container platform
+- experience with databases, networks, installing and configuring application software
+- experience in web and application servers
+- Knowledge in scripting languages
+
+DevOps Engineer
+
+Date: Aug 9, 2026
+
+Location:
+
+Amman, JO
+
+Company: Jordanian Company for Systems Management, Business
+
+Req ID: 3385
+
+DevOps Engineer
+
+Developer - Software
+
+Job Scope
+
+We are looking for a talented software engineers to join our amazing professional services team to deliver smart state of the art solutions based on latest technologies.
+
+This role requires a confident customer facing individuals that are capable of delivering and presenting solutions from conception through to delivery in a professional manner.
+
+Main Duties and Responsibilities
+
+
+
+- Designing and implementing application software Architecture according to best practices
+- Installing, Upgrading and configuring application software
+- supporting application software
+- Overseeing systems performance and troubleshooting issues
+- document related application operational procedures and guides
+- passion for learning new technologies
+
+Position Requirements
+
+
+
+- Ability to solve problems in stressful situations
+- Strong attention to details
+- Ability to explain technical concepts to inexperienced users
+- knowledge in operating systems like Linux, AIX…etc.
+- Strong analytical, good debugging and problem solving skills
+- Self-motivated, hard worker, challenger
+- Fast learner and passionate to learn new technologies.
+- Team Player and able to work on own or within teams
+
+Education
+
+Bachelor’s degree in Computer Science or equivalent
+
+Experience
+
+
+
+- At least 2+ years of relevant experience. 
+- Knowledge with IBM products
+- knowledge of DevOps and CI/CD: practices, tools, implementation
+- Good skills in containerization and Kubernetes
+- Knowledge in RedHat OpenShift container platform
+- experience with databases, networks, installing and configuring application software
+- experience in web and application servers
+- Knowledge in scripting languages
+
+",Full-time,4449285859,IT Services and IT Consulting,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/devops-engineer-at-infotech-business-solutions-4449285859?position=32&pageNum=0&refId=2D6p4qqwdneWyJK6zsueCA%3D%3D&trackingId=Ma3yQFWSkcrqjJlpw9MiwA%3D%3D,"Amman, Amman, Jordan",2026-08-09,2D6p4qqwdneWyJK6zsueCA==,,Not Applicable,DevOps Engineer,Ma3yQFWSkcrqjJlpw9MiwA==
+49,,https://ae.linkedin.com/company/managed-services-mss?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/C4E0BAQG9ZLuPYEf6PA/company-logo_100_100/company-logo_100_100/0/1677744412589/managed_services_mss_logo?e=2147483647&v=beta&t=KZikMDa86nvJBV26BGTOPP9_bSS-gNMi5O6xDv_TlX4,Managed Services (MSS),"<ul><li>Jobs</li><li>Cloud Engineer<br><br></li></ul>Apply Now!<br><br>Cloud Engineer<br><br>Amman, Jordan<br><br>We are seeking a skilled Cloud Engineer to design, implement, and manage cloud-based infrastructure to support our organization’s goals. The ideal candidate will possess expertise in cloud platforms, have a strong background in DevOps, and demonstrate the ability to develop and maintain scalable, secure, and efficient cloud solutions.<br><br>Communication Skills<br><br>Personal Evolution<br><br>Autonomy<br><br>Technical Expertise<br><br><strong>Responsibilities<br><br></strong><ul><li>Architect, deploy, and maintain cloud solutions on platforms such as OCI, AWS, Azure, or Google Cloud Platform (GCP).</li><li>Ensure scalability, security, and performance of cloud environments.</li><li>Understanding of DevSecOps and how it works on Cloud</li><li>Implement and enforce security best practices, including identity and access management (IAM), encryption, and network security.<br><br></li></ul>Must Have<br><br><ul><li>Bachelor Degree in Computer Science</li><li>5+ years of Experience in Cloud</li><li>1+ years of Experience on OCI Cloud</li><li>Deep understanding of cloud concepts such as (Compute, VCNs, Firewalls, Load Balancers, Security Lists, Cloud Governance, containers etc.)<br><br></li></ul>Nice to have<br><br><ul><li>Able to improve security mission-critical cloud solutions</li><li>Participate in building DevSecOps CI/CD pipeline</li><li>Strong analytical skills</li><li> Perfect written English<br><br></li></ul>Apply Now!","
+
+- Jobs
+- Cloud Engineer
+
+Apply Now!
+
+Cloud Engineer
+
+Amman, Jordan
+
+We are seeking a skilled Cloud Engineer to design, implement, and manage cloud-based infrastructure to support our organization’s goals. The ideal candidate will possess expertise in cloud platforms, have a strong background in DevOps, and demonstrate the ability to develop and maintain scalable, secure, and efficient cloud solutions.
+
+Communication Skills
+
+Personal Evolution
+
+Autonomy
+
+Technical Expertise
+
+Responsibilities
+
+
+
+- Architect, deploy, and maintain cloud solutions on platforms such as OCI, AWS, Azure, or Google Cloud Platform (GCP).
+- Ensure scalability, security, and performance of cloud environments.
+- Understanding of DevSecOps and how it works on Cloud
+- Implement and enforce security best practices, including identity and access management (IAM), encryption, and network security.
+
+Must Have
+
+
+
+- Bachelor Degree in Computer Science
+- 5+ years of Experience in Cloud
+- 1+ years of Experience on OCI Cloud
+- Deep understanding of cloud concepts such as (Compute, VCNs, Firewalls, Load Balancers, Security Lists, Cloud Governance, containers etc.)
+
+Nice to have
+
+
+
+- Able to improve security mission-critical cloud solutions
+- Participate in building DevSecOps CI/CD pipeline
+- Strong analytical skills
+-  Perfect written English
+
+Apply Now!",Full-time,4444860215,IT Services and IT Consulting,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/cloud-engineer-at-managed-services-mss-4444860215?position=30&pageNum=0&refId=2D6p4qqwdneWyJK6zsueCA%3D%3D&trackingId=3cRenL1OB5R9lvXAAaXXGg%3D%3D,"Amman, Amman, Jordan",2026-07-26,2D6p4qqwdneWyJK6zsueCA==,,Not Applicable,Cloud Engineer,3cRenL1OB5R9lvXAAaXXGg==
+121,,https://ch.linkedin.com/company/sita?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4E0BAQEct2bplOS3Uw/company-logo_100_100/company-logo_100_100/0/1713242143215/sita_logo?e=2147483647&v=beta&t=-LX3bXxbUr6yY93vt-_FgHfTZvIJ4FCWggo6WjTR1Yg,SITA,"<strong>Overview<br><br></strong>WELCOME TO SITA<br><br>At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.<br><br>You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a <strong>Great Place to Work</strong>® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.<br><br>Are you ready to love your job?<br><br>The adventure begins right here, with you, at SITA.<br><br><strong>About The Role &amp; Team<br><br></strong><strong> <br><br></strong>Site Reliability Engineer/ Expert/ Specialist you will be responsible for the proactive support of products so that there is high product performance that is continuously improved. Responsible for identifying and resolving the root causes of operational incidents, implementing solutions to improve stability and prevent recurrence. Manages the creation and maintenance of the event catalog to trigger events and develop both manual remediation approaches and automated workflows to resolve alerts. Oversee the deployment of IT services and solutions ensuring successful integration with minimal disruption. Focuses on operational automation and integration to enhance efficiency and collaboration between development and operations within service operations.<br><br><strong> <br><br></strong><strong>What You Will Do<br><br></strong><ul><li>Define, build, and maintain support systems to ensure high availability and performance.</li><li>Handle complex cases for the PSO.</li><li>Implement automation for system provisioning, self-healing, auto-recovery, deployment, and monitoring.</li><li>Perform incident response and root cause analysis (RCA) for critical system failures.</li><li>Monitor system performance and establish Service-Level Indicators (SLIs) and Service-Level Objectives (SLOs).</li><li>Collaborate with Development and Operations to integrate reliability best practices, including zero-downtime architecture.</li><li>Proactively identify and remediate performance issues.</li><li>Work closely with Product T&amp;E, ICE, and Service Architects for new product productization as SGS technical expert.</li><li>Coordinate with internal and external stakeholders to improve service performance and ensure high availability.</li><li>Ensure Operations readiness to support new products.</li><li>Accountable within SGS for in-scope product availability and performance.</li><li>Problem Management</li><li>Conduct thorough problem investigations and root cause analyses to diagnose recurring incidents and service disruptions.</li><li>Coordinate with Incident Management teams and collaborate with PSOs and Engineering/Product teams to implement permanent solutions.</li><li>Monitor effectiveness of problem resolution activities and provide regular reporting to ensure continuous improvement.</li><li>Event Management</li><li>Define, build, and maintain an event catalog specifying active events, thresholds, and remediation actions; optimize it for efficiency.</li><li>Develop event response protocols, provide training, and ensure efficient incident handling.</li><li>Customer &amp; Operational Support</li><li>Collaborate with Customer Success Managers to implement initiatives that enhance customer satisfaction and retention.</li><li>Prepare reports, documentation, and communication materials covering customer metrics, updates, and product changes.</li><li>Identify and implement improvements in internal processes and workflows.</li><li>Contribute to knowledge management resources such as FAQs and training materials.</li><li>Data Steward Responsibilities</li><li>Implement data governance policies defined by the Data Owner and ensure adherence to standards.</li><li>Monitor data quality, consistency, and compliance on an ongoing basis.</li><li>Act as a Subject Matter Expert (SME) for data within the assigned area, providing guidance and answering queries.<br><br></li></ul><strong> <br><br></strong><strong>Who You Are<br><br></strong><ul><li>Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field.</li><li>5+ years of experience in IT operations, service management, or infrastructure management, including roles such as Site Reliability Engineer, Problem Manager, or DevOps Manager.</li><li>Proven experience managing high-availability systems and ensuring operational reliability.</li><li>Extensive experience in root cause analysis (RCA), incident management, and developing permanent solutions for recurring service disruptions.</li><li>Hands-on experience with CI/CD pipelines, automation, system performance monitoring, and infrastructure as code (IaC).</li><li>Strong background in collaborating with cross-functional teams (Development, Operations, Engineering, etc.) to improve operational processes and service delivery.</li><li>Experience managing deployments, conducting risk assessments, and optimizing event and problem management processes.</li><li>Familiarity with cloud technologies, containerization, and scalable architectures, including zero-downtime deployment strategies.<br><br></li></ul><strong>Technical Skills (Must-to-Have)<br><br></strong><ul><li>Strong AKS &amp; On prem K8s skills and experience.</li><li>Scripting (Ansible &amp; Bash, Python - combination of anything would be great),</li><li>Automation,</li><li>CI/CD pipeline,</li><li>Terraform exposure,</li><li>Azure (or) AWS skill. </li><li>Basic DB skills.</li><li>Strong problem-solving skills &amp; quick learner.</li><li>SRE mindset.<br><br></li></ul><strong>Qualifications<br><br></strong>WHAT WE OFFER<br><br>We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.<br><br>🏡 <strong>Flex Week:</strong> Work from home up to 2 days/week (depending on your team's needs)<br><br>⏰ <strong>Flex Day:</strong> Make your workday suit your life and plans.<br><br>🌎 <strong>Flex-Location:</strong> Take up to 30 days a year to work from any location in the world.<br><br>🌿 <strong>Employee Wellbeing:</strong> We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.<br><br>🚀 <strong>Professional Development:</strong> At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From <strong> LinkedIn Learning, Microsoft's Enterprise Skills Initiative, </strong> and <strong>Airport Council International </strong> -available to all employees-to specialized solutions like <strong> Pluralsight </strong> for technology upskilling, <strong> Harvard Business Publishing </strong>for people leadership, <strong> Stanford </strong> for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.<br><br>🙌 <strong>Competitive Benefits:</strong> Competitive benefits that make sense with both your local market and employment status.<br><br><em>SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.</em>","Overview
+
+WELCOME TO SITA
+
+At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.
+
+You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a Great Place to Work® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.
+
+Are you ready to love your job?
+
+The adventure begins right here, with you, at SITA.
+
+About The Role &amp; Team
+
+ 
+
+Site Reliability Engineer/ Expert/ Specialist you will be responsible for the proactive support of products so that there is high product performance that is continuously improved. Responsible for identifying and resolving the root causes of operational incidents, implementing solutions to improve stability and prevent recurrence. Manages the creation and maintenance of the event catalog to trigger events and develop both manual remediation approaches and automated workflows to resolve alerts. Oversee the deployment of IT services and solutions ensuring successful integration with minimal disruption. Focuses on operational automation and integration to enhance efficiency and collaboration between development and operations within service operations.
+
+ 
+
+What You Will Do
+
+
+
+- Define, build, and maintain support systems to ensure high availability and performance.
+- Handle complex cases for the PSO.
+- Implement automation for system provisioning, self-healing, auto-recovery, deployment, and monitoring.
+- Perform incident response and root cause analysis (RCA) for critical system failures.
+- Monitor system performance and establish Service-Level Indicators (SLIs) and Service-Level Objectives (SLOs).
+- Collaborate with Development and Operations to integrate reliability best practices, including zero-downtime architecture.
+- Proactively identify and remediate performance issues.
+- Work closely with Product T&amp;E, ICE, and Service Architects for new product productization as SGS technical expert.
+- Coordinate with internal and external stakeholders to improve service performance and ensure high availability.
+- Ensure Operations readiness to support new products.
+- Accountable within SGS for in-scope product availability and performance.
+- Problem Management
+- Conduct thorough problem investigations and root cause analyses to diagnose recurring incidents and service disruptions.
+- Coordinate with Incident Management teams and collaborate with PSOs and Engineering/Product teams to implement permanent solutions.
+- Monitor effectiveness of problem resolution activities and provide regular reporting to ensure continuous improvement.
+- Event Management
+- Define, build, and maintain an event catalog specifying active events, thresholds, and remediation actions; optimize it for efficiency.
+- Develop event response protocols, provide training, and ensure efficient incident handling.
+- Customer &amp; Operational Support
+- Collaborate with Customer Success Managers to implement initiatives that enhance customer satisfaction and retention.
+- Prepare reports, documentation, and communication materials covering customer metrics, updates, and product changes.
+- Identify and implement improvements in internal processes and workflows.
+- Contribute to knowledge management resources such as FAQs and training materials.
+- Data Steward Responsibilities
+- Implement data governance policies defined by the Data Owner and ensure adherence to standards.
+- Monitor data quality, consistency, and compliance on an ongoing basis.
+- Act as a Subject Matter Expert (SME) for data within the assigned area, providing guidance and answering queries.
+
+ 
+
+Who You Are
+
+
+
+- Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field.
+- 5+ years of experience in IT operations, service management, or infrastructure management, including roles such as Site Reliability Engineer, Problem Manager, or DevOps Manager.
+- Proven experience managing high-availability systems and ensuring operational reliability.
+- Extensive experience in root cause analysis (RCA), incident management, and developing permanent solutions for recurring service disruptions.
+- Hands-on experience with CI/CD pipelines, automation, system performance monitoring, and infrastructure as code (IaC).
+- Strong background in collaborating with cross-functional teams (Development, Operations, Engineering, etc.) to improve operational processes and service delivery.
+- Experience managing deployments, conducting risk assessments, and optimizing event and problem management processes.
+- Familiarity with cloud technologies, containerization, and scalable architectures, including zero-downtime deployment strategies.
+
+Technical Skills (Must-to-Have)
+
+
+
+- Strong AKS &amp; On prem K8s skills and experience.
+- Scripting (Ansible &amp; Bash, Python - combination of anything would be great),
+- Automation,
+- CI/CD pipeline,
+- Terraform exposure,
+- Azure (or) AWS skill. 
+- Basic DB skills.
+- Strong problem-solving skills &amp; quick learner.
+- SRE mindset.
+
+Qualifications
+
+WHAT WE OFFER
+
+We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.
+
+🏡 Flex Week: Work from home up to 2 days/week (depending on your team's needs)
+
+⏰ Flex Day: Make your workday suit your life and plans.
+
+🌎 Flex-Location: Take up to 30 days a year to work from any location in the world.
+
+🌿 Employee Wellbeing: We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.
+
+🚀 Professional Development: At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From  LinkedIn Learning, Microsoft's Enterprise Skills Initiative,  and Airport Council International  -available to all employees-to specialized solutions like  Pluralsight  for technology upskilling,  Harvard Business Publishing for people leadership,  Stanford  for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.
+
+🙌 Competitive Benefits: Competitive benefits that make sense with both your local market and employment status.
+
+SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.",Full-time,4442347922,IT Services and IT Consulting,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Machine+Learning+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/site-reliability-engineer-expert-specialist-devops-eng-at-sita-4442347922?position=26&pageNum=0&refId=4%2BAZvrelBRkhuQrO%2B%2FBz3g%3D%3D&trackingId=anFIyNM714dLAmRlChG12w%3D%3D,"Amman, Amman, Jordan",2026-07-26,4+AZvrelBRkhuQrO+/Bz3g==,,Not Applicable,Site Reliability Engineer/ Expert/ Specialist (DevOps Eng),anFIyNM714dLAmRlChG12w==
+53,,https://ae.linkedin.com/company/technology-strategies-middle-east-tsme?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/C4D0BAQEj7neMCiAS3w/company-logo_100_100/company-logo_100_100/0/1661257181689/technology_strategies_middle_east_tsme_logo?e=2147483647&v=beta&t=K8O35Tf3T_Pqjrf4Q6nlA2bjSh_5S-PSiN94tgebAJE,Technology Strategies Middle East - TSME,"<p><strong>About TSME Solutions:</strong></p><p>TSME Solutions is a digital transformation and business process management company that helps organizations improve operations through innovative technologies and solutions.</p><p><br></p><p><strong>Job Summary:</strong></p><p>We are looking for an experienced and hands-on DevOps Lead to establish and improve DevOps practices across multiple projects, platforms, and environments.</p><p>The successful candidate will be responsible for CI/CD automation, Kubernetes deployments, infrastructure management, monitoring, and improving software delivery processes while collaborating with Development, QA, Infrastructure, Network, and Security teams.</p><p><br></p><p><strong>Key Responsibilities:</strong></p><ol><li>Design, implement, and maintain CI/CD pipelines.</li><li>Lead Kubernetes deployments, configurations, and lifecycle management.</li><li>Develop reusable automation using Terraform and Helm.</li><li>Manage container images and environment-specific configurations.</li><li>Implement monitoring, logging, and observability solutions.</li><li>Improve DevOps standards and deployment practices across projects.</li><li>Troubleshoot infrastructure and deployment issues.</li><li>Provide technical guidance and support to team members.</li><li>Coordinate delivery activities with cross-functional teams.</li></ol><p><br></p><p><strong>Required Qualifications:</strong></p><ol><li>8+ years of experience in DevOps or a related role.</li><li>Strong hands-on experience with Kubernetes, including AKS, EKS, or self-managed environments.</li><li>Production experience with Terraform and Helm.</li><li>Experience with CI/CD tools such as Azure DevOps, GitHub Actions, GitLab CI/CD, or Jenkins.</li><li>Strong knowledge of networking, infrastructure, and security fundamentals.</li><li>Scripting and system administration experience across Linux and Windows.</li><li>Experience with monitoring tools such as Prometheus, Grafana, Elasticsearch, OpenSearch, or similar technologies.</li><li>Strong troubleshooting, communication, and problem-solving skills.</li><li>Ability to lead, guide, and mentor technical team members.</li></ol><p><br></p><p><strong>Preferred Qualifications</strong></p><ol><li>Experience with GitOps practices and tools.</li><li>Experience with Red Hat OpenShift.</li><li>Experience with IBM technologies.</li><li>Customer-facing experience.</li><li>CKA, CKAD, Azure Solutions Architect, AWS Solutions Architect, or similar certifications.</li><li>Qualified candidates are encouraged to apply directly through LinkedIn.</li></ol>","
+About TSME Solutions:
+TSME Solutions is a digital transformation and business process management company that helps organizations improve operations through innovative technologies and solutions.
+
+
+Job Summary:
+We are looking for an experienced and hands-on DevOps Lead to establish and improve DevOps practices across multiple projects, platforms, and environments.
+The successful candidate will be responsible for CI/CD automation, Kubernetes deployments, infrastructure management, monitoring, and improving software delivery processes while collaborating with Development, QA, Infrastructure, Network, and Security teams.
+
+
+Key Responsibilities:
+
+- Design, implement, and maintain CI/CD pipelines.
+- Lead Kubernetes deployments, configurations, and lifecycle management.
+- Develop reusable automation using Terraform and Helm.
+- Manage container images and environment-specific configurations.
+- Implement monitoring, logging, and observability solutions.
+- Improve DevOps standards and deployment practices across projects.
+- Troubleshoot infrastructure and deployment issues.
+- Provide technical guidance and support to team members.
+- Coordinate delivery activities with cross-functional teams.
+
+
+Required Qualifications:
+
+- 8+ years of experience in DevOps or a related role.
+- Strong hands-on experience with Kubernetes, including AKS, EKS, or self-managed environments.
+- Production experience with Terraform and Helm.
+- Experience with CI/CD tools such as Azure DevOps, GitHub Actions, GitLab CI/CD, or Jenkins.
+- Strong knowledge of networking, infrastructure, and security fundamentals.
+- Scripting and system administration experience across Linux and Windows.
+- Experience with monitoring tools such as Prometheus, Grafana, Elasticsearch, OpenSearch, or similar technologies.
+- Strong troubleshooting, communication, and problem-solving skills.
+- Ability to lead, guide, and mentor technical team members.
+
+
+Preferred Qualifications
+
+- Experience with GitOps practices and tools.
+- Experience with Red Hat OpenShift.
+- Experience with IBM technologies.
+- Customer-facing experience.
+- CKA, CKAD, Azure Solutions Architect, AWS Solutions Architect, or similar certifications.
+- Qualified candidates are encouraged to apply directly through LinkedIn.",Full-time,4442848860,IT Services and IT Consulting,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=MLOps+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Management and Manufacturing,,,,,https://jo.linkedin.com/jobs/view/devops-lead-at-technology-strategies-middle-east-tsme-4442848860?position=22&pageNum=0&refId=dxd8eKinQT7EVT1h9RKBOQ%3D%3D&trackingId=4mN%2F0IaPtlqZrFE75VA1eQ%3D%3D,"Amman, Amman, Jordan",2026-08-09,dxd8eKinQT7EVT1h9RKBOQ==,,Mid-Senior level,DevOps Lead,4mN/0IaPtlqZrFE75VA1eQ==
+38,,https://ae.linkedin.com/company/aramex?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQFWAeB3NMIzkw/company-logo_100_100/company-logo_100_100/0/1738847714042?e=2147483647&v=beta&t=fczifix1M9gB17ZV8dH2OUBrHmYWOFGyQUGM-OueXYM,Aramex,"Job description:<br><br>   Purpose of the Job   <p>As a key member of DevOps team, the Senior Analyst, Change and Release Management will play a critical role focuses on streamlining software development processes by integrating development and operations, implementing automation tools, and fostering collaboration. Responsibilities include infrastructure management, automation of deployment pipelines, tool selection and integration, and ensuring efficient, reliable, and secure delivery of software products throughout the development lifecycle.</p> <p>Additionally, the incumbent will optimize resource utilization and ultimately, the role contributes to quicker release cycles, reduced downtime, improved system performance, and increased innovation, driving overall business agility and success.</p>     Job Description   <p><strong>Customer:</strong></p> <p>•Ensure continuous delivery of new features and updates to improve product offerings.</p> <p>•Quickly respond to and resolve production issues to minimize customer impact.</p> <p>•Collect and analyze customer feedback to guide development and operations improvements.</p> <p>•Maintain and improve system reliability, uptime, and overall performance.</p> <p><strong>People:</strong></p> <p>•Foster a collaborative culture between development, product team, and other cross-functional teams.</p> <p>•Facilitate regular communication and collaboration through meetings, tools, and processes.</p> <p>•Provide training and resources to team members to improve their skills in DevOps practices and tools.</p> <p>•Encourage continuous learning and professional development within the team.</p> <p>•Promote best practices and standards across the team.</p> <p><strong>Operations:</strong></p> <p>•Develop and maintain CI/CD pipelines to automate the build, test, and deployment processes.</p> <p>•Automate repetitive tasks to increase efficiency and reduce human error.</p> <p>•Manage cloud and on-premises infrastructure to support development and production environments.</p> <p>•Ensure infrastructure is scalable, secure, and cost-effective.</p> <p>•Implement incident management processes to quickly address and resolve production issues.</p> <p>•Conduct post-incident reviews and implement improvements to prevent future occurrences.</p> <p>•Manage and maintain configuration settings for applications and infrastructure.</p> <p>•Use configuration management tools to ensure consistency across environments.</p> <p>•Participate in strategic planning and roadmap development for DevOps initiatives.</p> <p>•Lead the planning, coordination, and execution of software releases across multiple environments, ensuring timely and high-quality delivery.</p> <p>•Design, build, and maintain scalable infrastructure.</p> <p><strong>Financial Results:</strong></p> <p>•Monitor and optimize cloud and infrastructure costs to ensure efficient use of resources.</p> <p>•Implement cost-saving measures without compromising on performance and reliability.</p> <p>•Allocate resources effectively to meet operational and project needs.</p> <p>•Balance resource allocation to support both ongoing operations and new initiatives.</p> <p>•Assist in planning and managing budgets for DevOps tools, infrastructure, and team resources</p>     Job Requirements - Experience and Education   <ul> <li>Bachelor’s degree in computer science or engineering.</li> <li>Candidates working for this position should possess at least 3 years of work experience as a DevOps Engineer, release management.</li> <li>Candidates must possess ample knowledge and experience in system automation, deployment, and implementation.</li> <li>Strong ability to work with remote teams.</li> <li>Candidates must possess experience in using Linux, Windows, CI/CD, Azure DevOps, GitHub, AWS Code Deploy.</li> <li>The candidates should also possess experience in the software development process and tools and languages like SaaS, Python, Shell scripting and Git. </li> <li>Candidates should demonstrate knowledge in handling distributed data systems. Examples: Elasticsearch, Cassandra, and others.</li> <li>Candidates must possess in configuring and automating the monitoring tools. Examples: Elastic APM, DebugDiag, etc</li> </ul>     Leadership Behaviors   Building Outstanding Teams Setting a clear direction Simplification Collaborate &amp; break silos Execution &amp; Accountability Growth mindset Innovation Inclusion External focus     Skills    <br><br>Profile description:<br><br><p>Aramex International L. L. C.</p>","Job description:
+
+   Purpose of the Job   
+As a key member of DevOps team, the Senior Analyst, Change and Release Management will play a critical role focuses on streamlining software development processes by integrating development and operations, implementing automation tools, and fostering collaboration. Responsibilities include infrastructure management, automation of deployment pipelines, tool selection and integration, and ensuring efficient, reliable, and secure delivery of software products throughout the development lifecycle. 
+Additionally, the incumbent will optimize resource utilization and ultimately, the role contributes to quicker release cycles, reduced downtime, improved system performance, and increased innovation, driving overall business agility and success.     Job Description   
+Customer: 
+•Ensure continuous delivery of new features and updates to improve product offerings. 
+•Quickly respond to and resolve production issues to minimize customer impact. 
+•Collect and analyze customer feedback to guide development and operations improvements. 
+•Maintain and improve system reliability, uptime, and overall performance. 
+People: 
+•Foster a collaborative culture between development, product team, and other cross-functional teams. 
+•Facilitate regular communication and collaboration through meetings, tools, and processes. 
+•Provide training and resources to team members to improve their skills in DevOps practices and tools. 
+•Encourage continuous learning and professional development within the team. 
+•Promote best practices and standards across the team. 
+Operations: 
+•Develop and maintain CI/CD pipelines to automate the build, test, and deployment processes. 
+•Automate repetitive tasks to increase efficiency and reduce human error. 
+•Manage cloud and on-premises infrastructure to support development and production environments. 
+•Ensure infrastructure is scalable, secure, and cost-effective. 
+•Implement incident management processes to quickly address and resolve production issues. 
+•Conduct post-incident reviews and implement improvements to prevent future occurrences. 
+•Manage and maintain configuration settings for applications and infrastructure. 
+•Use configuration management tools to ensure consistency across environments. 
+•Participate in strategic planning and roadmap development for DevOps initiatives. 
+•Lead the planning, coordination, and execution of software releases across multiple environments, ensuring timely and high-quality delivery. 
+•Design, build, and maintain scalable infrastructure. 
+Financial Results: 
+•Monitor and optimize cloud and infrastructure costs to ensure efficient use of resources. 
+•Implement cost-saving measures without compromising on performance and reliability. 
+•Allocate resources effectively to meet operational and project needs. 
+•Balance resource allocation to support both ongoing operations and new initiatives. 
+•Assist in planning and managing budgets for DevOps tools, infrastructure, and team resources     Job Requirements - Experience and Education   
+ 
+- Bachelor’s degree in computer science or engineering. 
+- Candidates working for this position should possess at least 3 years of work experience as a DevOps Engineer, release management. 
+- Candidates must possess ample knowledge and experience in system automation, deployment, and implementation. 
+- Strong ability to work with remote teams. 
+- Candidates must possess experience in using Linux, Windows, CI/CD, Azure DevOps, GitHub, AWS Code Deploy. 
+- The candidates should also possess experience in the software development process and tools and languages like SaaS, Python, Shell scripting and Git.  
+- Candidates should demonstrate knowledge in handling distributed data systems. Examples: Elasticsearch, Cassandra, and others. 
+- Candidates must possess in configuring and automating the monitoring tools. Examples: Elastic APM, DebugDiag, etc      Leadership Behaviors   Building Outstanding Teams Setting a clear direction Simplification Collaborate &amp; break silos Execution &amp; Accountability Growth mindset Innovation Inclusion External focus     Skills    
+
+Profile description:
+
+
+Aramex International L. L. C.",Full-time,4449484190,"Transportation, Logistics, Supply Chain and Storage",https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=MLOps+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Business Development and Sales,,,,,https://jo.linkedin.com/jobs/view/d-t-sr-analyst-devops-release-management-at-aramex-4449484190?position=20&pageNum=0&refId=dxd8eKinQT7EVT1h9RKBOQ%3D%3D&trackingId=UYDkx4HVlVkaKp9ToxFS%2BQ%3D%3D,"Amman, Amman, Jordan",2026-08-05,dxd8eKinQT7EVT1h9RKBOQ==,,Not Applicable,D&T Sr Analyst - DevOps Release Management,UYDkx4HVlVkaKp9ToxFS+Q==
+89,,https://jo.linkedin.com/company/3-clouds?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQHlGeEb8ZI3Iw/company-logo_100_100/B4DZ88YwbuIIAI-/0/1783424550850/3_clouds_logo?e=2147483647&v=beta&t=qXktTpAeNQqmGz3cmSJofWdW_s5n4sF9SfguOKcba0w,3 Clouds,"Infrastructure<br><br>DevOps Engineer (Junior/Associate)<br><br>Full Time<br><br>Experience Level: 1–2 Years<br><br>Amman, Jordan<br><br>May 2025<br><br>On-site<br><br>Role Summary<br><br>We are looking for a motivated DevOps Engineer to help us bridge the gap between development and operations. In this role, you’ll focus on automating deployment pipelines, maintaining cloud infrastructure, and ensuring our systems are scalable and secure. You’ll be the “glue” that keeps our code moving smoothly from a developer’s laptop to production.<br><br>Key Responsibilities<br><br><ul><li></li><li>CI/CD Management: Build and maintain automated pipelines that take code from commit to production safely and quickly.</li><li></li><li>Infrastructure as Code (IaC): Define and provision infrastructure using tools like Terraform to keep environments consistent and repeatable.</li><li></li><li>Cloud Operations: Maintain and optimize our cloud infrastructure for reliability, performance, and cost.</li><li></li><li>Containerization: Package and orchestrate applications using Docker and Kubernetes.</li><li></li><li>Monitoring &amp; Alerting: Set up observability so we catch issues before our users do.</li><li></li><li>Collaboration: Work closely with developers to streamline workflows and remove friction.<br><br></li></ul><strong>Required Skills &amp; Qualifications<br><br></strong><ul><li></li><li>Experience: 1–2 years in a DevOps, SRE, or SysAdmin role.</li><li></li><li>Scripting: Comfortable writing automation scripts in Python or Bash.</li><li></li><li>Linux: Solid working knowledge of Linux systems administration.</li><li></li><li>Version Control: Proficient with Git and branch-based workflows.</li><li></li><li>Networking: Understanding of core networking concepts (TCP/IP, DNS, SSL/TLS).</li><li></li><li>Mindset: A “fix it once” attitude — you automate the things you do twice.<br><br></li></ul>Bonus Points<br><br><ul><li></li><li>Relevant certifications (AWS Certified Cloud Practitioner, CKA).</li><li></li><li>Experience with configuration management tools like Ansible.<br><br></li></ul>Apply Now","Infrastructure
+
+DevOps Engineer (Junior/Associate)
+
+Full Time
+
+Experience Level: 1–2 Years
+
+Amman, Jordan
+
+May 2025
+
+On-site
+
+Role Summary
+
+We are looking for a motivated DevOps Engineer to help us bridge the gap between development and operations. In this role, you’ll focus on automating deployment pipelines, maintaining cloud infrastructure, and ensuring our systems are scalable and secure. You’ll be the “glue” that keeps our code moving smoothly from a developer’s laptop to production.
+
+Key Responsibilities
+
+
+
+- 
+- CI/CD Management: Build and maintain automated pipelines that take code from commit to production safely and quickly.
+- 
+- Infrastructure as Code (IaC): Define and provision infrastructure using tools like Terraform to keep environments consistent and repeatable.
+- 
+- Cloud Operations: Maintain and optimize our cloud infrastructure for reliability, performance, and cost.
+- 
+- Containerization: Package and orchestrate applications using Docker and Kubernetes.
+- 
+- Monitoring &amp; Alerting: Set up observability so we catch issues before our users do.
+- 
+- Collaboration: Work closely with developers to streamline workflows and remove friction.
+
+Required Skills &amp; Qualifications
+
+
+
+- 
+- Experience: 1–2 years in a DevOps, SRE, or SysAdmin role.
+- 
+- Scripting: Comfortable writing automation scripts in Python or Bash.
+- 
+- Linux: Solid working knowledge of Linux systems administration.
+- 
+- Version Control: Proficient with Git and branch-based workflows.
+- 
+- Networking: Understanding of core networking concepts (TCP/IP, DNS, SSL/TLS).
+- 
+- Mindset: A “fix it once” attitude — you automate the things you do twice.
+
+Bonus Points
+
+
+
+- 
+- Relevant certifications (AWS Certified Cloud Practitioner, CKA).
+- 
+- Experience with configuration management tools like Ansible.
+
+Apply Now",Full-time,4449424268,Software Development,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=MLOps+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/devops-engineer-at-3-clouds-4449424268?position=15&pageNum=0&refId=dxd8eKinQT7EVT1h9RKBOQ%3D%3D&trackingId=5bWedIgHhvhdsz2ZSKThHA%3D%3D,"Amman, Amman, Jordan",2026-08-05,dxd8eKinQT7EVT1h9RKBOQ==,,Not Applicable,DevOps Engineer,5bWedIgHhvhdsz2ZSKThHA==
+35,,https://sa.linkedin.com/company/unifonic?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4D0BAQHrF2dBTt4WWw/company-logo_100_100/B4DZ0BL_z3J4AQ-/0/1773841416037/unifonic_logo?e=2147483647&v=beta&t=PJ7KKAz2UVSw1y-_YNkRfTcm6nNI7Pjk1ypWSocWJbY,Unifonic,"<strong>Job Description<br><br></strong>Proudly voted a Great Place to Work®, we are a dynamic startup in the CPaaS (Communication Platform as a Service) space that is revolutionizing the way businesses communicate. Our team is made up of 500 energetic and passionate Unifones who are dedicated to delivering the best possible experience to 5000+ customer-centric companies.<br><br>We pride ourselves on our fun and collaborative work environment, where creativity and new ideas are constantly encouraged. As shareholders in the business, we’re so much more than a group of passionate communicators. We are Unifones. Join our team and be a part of something big!<br><br><strong>Meet the team!<br><br></strong>Our Engineering team is responsible for designing, developing, and maintaining the systems and technologies that drive Unifonic’s solutions. We work closely with other departments to ensure our products and services meet the needs of our customers. If you are passionate about technology and are excited about working on cutting-edge communication and engagement solutions, we want you on our team.<br><br>As a Senior Infrastructure Engineer in the Developer Experience (DevX) team, you will be working to cross and merge the barriers that exist between software development, testing, and operations teams, and keep existing networks in mind as they design, plan, and test.<br><br><strong>Help Us Shape The Future Of Communications By<br><br></strong><ul><li> Setting up and enhancing CI (Continuous Integration) and CD (Continuous Deployment). </li><li> Configuring the company's products to meet the functional requirements, including the configuration of functional areas and technical areas (e.g. integration interfaces, integration maps, web services, transport protocols, etc). </li><li> Troubleshooting and remediating issues impacting the integration and operations of the infrastructure and systems. </li><li> Ensuring high availability of the company’s products and platforms [24x7x365], including but not limited to messaging, voice, and e-mail gateways, in addition to assessing emergencies, providing analysis, and recommending solutions. </li><li> Writing and deploying scripts in different environments to automate day-to-day operations. </li><li> Maintaining servers’ configuration, monitoring jobs, and infrastructure documentation across the cloud environment (Oracle Cloud Infrastructure, etc). </li><li> Working extensively with the offshore teams and network of partners on a daily basis. <br><br></li></ul><strong>Job Requirements<br><br></strong><strong>What you will bring:<br><br></strong><ul><li> Hands-on 5+ years of recent technical experience in a Professional Services/Enterprise DevOps role. </li><li> Strong technical skills and proficiency in multiple functional areas are required, such as infrastructure as Code (Terraform), containerize orchestration (Docker, Kubernetes), configuration management (Ansible), programming language (Python), logging system (Elastic Stack), CI/CD (DroneCI, Argo CD) and network protocols and standards. </li><li> Bachelor's degree in computer engineering, Software Engineering, or other IT-related fields. </li><li> The ability to spend substantial time interfacing with the offshore teams on a daily basis. </li><li> Fluent in English with excellent writing/editing and verbal communication skills. <br><br></li></ul><strong>As a Unifone you will receive a range of benefits:<br><br></strong><ul><li> Competitive salary and bonus. </li><li> Unifonic share scheme (we are all owners!). </li><li> 30 holiday days after your first anniversary. </li><li> Flexible working arrangements. </li><li> Spend up to 25 days per year working from anywhere in the world! </li><li> Paid leave for new parents.</li></ul>","Job Description
+
+Proudly voted a Great Place to Work®, we are a dynamic startup in the CPaaS (Communication Platform as a Service) space that is revolutionizing the way businesses communicate. Our team is made up of 500 energetic and passionate Unifones who are dedicated to delivering the best possible experience to 5000+ customer-centric companies.
+
+We pride ourselves on our fun and collaborative work environment, where creativity and new ideas are constantly encouraged. As shareholders in the business, we’re so much more than a group of passionate communicators. We are Unifones. Join our team and be a part of something big!
+
+Meet the team!
+
+Our Engineering team is responsible for designing, developing, and maintaining the systems and technologies that drive Unifonic’s solutions. We work closely with other departments to ensure our products and services meet the needs of our customers. If you are passionate about technology and are excited about working on cutting-edge communication and engagement solutions, we want you on our team.
+
+As a Senior Infrastructure Engineer in the Developer Experience (DevX) team, you will be working to cross and merge the barriers that exist between software development, testing, and operations teams, and keep existing networks in mind as they design, plan, and test.
+
+Help Us Shape The Future Of Communications By
+
+
+
+-  Setting up and enhancing CI (Continuous Integration) and CD (Continuous Deployment). 
+-  Configuring the company's products to meet the functional requirements, including the configuration of functional areas and technical areas (e.g. integration interfaces, integration maps, web services, transport protocols, etc). 
+-  Troubleshooting and remediating issues impacting the integration and operations of the infrastructure and systems. 
+-  Ensuring high availability of the company’s products and platforms [24x7x365], including but not limited to messaging, voice, and e-mail gateways, in addition to assessing emergencies, providing analysis, and recommending solutions. 
+-  Writing and deploying scripts in different environments to automate day-to-day operations. 
+-  Maintaining servers’ configuration, monitoring jobs, and infrastructure documentation across the cloud environment (Oracle Cloud Infrastructure, etc). 
+-  Working extensively with the offshore teams and network of partners on a daily basis. 
+
+Job Requirements
+
+What you will bring:
+
+
+
+-  Hands-on 5+ years of recent technical experience in a Professional Services/Enterprise DevOps role. 
+-  Strong technical skills and proficiency in multiple functional areas are required, such as infrastructure as Code (Terraform), containerize orchestration (Docker, Kubernetes), configuration management (Ansible), programming language (Python), logging system (Elastic Stack), CI/CD (DroneCI, Argo CD) and network protocols and standards. 
+-  Bachelor's degree in computer engineering, Software Engineering, or other IT-related fields. 
+-  The ability to spend substantial time interfacing with the offshore teams on a daily basis. 
+-  Fluent in English with excellent writing/editing and verbal communication skills. 
+
+As a Unifone you will receive a range of benefits:
+
+
+
+-  Competitive salary and bonus. 
+-  Unifonic share scheme (we are all owners!). 
+-  30 holiday days after your first anniversary. 
+-  Flexible working arrangements. 
+-  Spend up to 25 days per year working from anywhere in the world! 
+-  Paid leave for new parents.",Full-time,4449438601,Information Technology & Services,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=MLOps+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Information Technology,,,,,https://jo.linkedin.com/jobs/view/senior-infrastructure-engineer-at-unifonic-4449438601?position=16&pageNum=0&refId=dxd8eKinQT7EVT1h9RKBOQ%3D%3D&trackingId=RPO%2BgS1GpBoJUUsatAlCUQ%3D%3D,"Amman, Amman, Jordan",2026-08-05,dxd8eKinQT7EVT1h9RKBOQ==,,Not Applicable,Senior Infrastructure Engineer,RPO+gS1GpBoJUUsatAlCUQ==
+60,,https://ch.linkedin.com/company/sita?trk=public_jobs_jserp-result_job-search-card-subtitle,https://media.licdn.com/dms/image/v2/D4E0BAQEct2bplOS3Uw/company-logo_100_100/company-logo_100_100/0/1713242143215/sita_logo?e=2147483647&v=beta&t=-LX3bXxbUr6yY93vt-_FgHfTZvIJ4FCWggo6WjTR1Yg,SITA,"<strong>Overview<br><br></strong>WELCOME TO SITA<br><br>At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.<br><br>You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a <strong>Great Place to Work</strong>® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.<br><br>Are you ready to love your job?<br><br>The adventure begins right here, with you, at SITA.<br><br><strong>About The Role &amp; Team<br><br></strong>The Site Reliability Engineer is responsible for the proactive support of products to ensure high product performance, with a continuous focus on improvement. The role involves identifying and resolving the root causes of operational incidents, implementing solutions to enhance stability, and preventing recurrence.<br><br>The Site Reliability Engineer manages the creation and maintenance of the event catalogue to trigger events and develops both manual remediation approaches and automated workflows to address alerts. Additionally, they oversee the deployment of IT services and solutions, ensuring seamless integration with minimal disruption.<br><br><strong>What You’ll Do<br><br></strong><ul><li>Design, build, and maintain support systems to ensure high availability, scalability, and performance of critical infrastructure.</li><li>Lead incident response and root cause analysis for system failures, including problem investigations and coordination with relevant teams.</li><li>Implement and manage automation for system provisioning, deployment, self-healing, and performance monitoring to increase operational efficiency.</li><li>Establish and monitor SLIs/SLOs, proactively identify performance issues, and drive continuous improvements in service reliability.</li><li>Collaborate with development and operations teams to embed reliability best practices and evolve toward zero-downtime architecture.</li><li>Manage and optimize an event catalog, including event definitions, thresholds, remediation actions, and relevance across products.</li><li>Develop event response protocols, provide training, and ensure efficient handling of incidents across teams.</li><li>Drive post-incident reviews and feedback loops to enhance event definitions and service reliability.</li><li>Oversee quality and readiness of deployments, ensuring clear processes, assigned responsibilities, and minimal disruption.</li><li>Maintain deployment schedules and conduct risk assessments to ensure operational stability and deployment readiness.</li><li>Coordinate and execute deployment plans, manage resources, and incorporate feedback for continuous process improvement.</li><li>Manage CI/CD pipelines and infrastructure as code, ensuring seamless integration between development and operations.</li><li>Support and evolve DevOps practices, automating operational tasks and maintaining tools to drive ongoing efficiency.<br><br></li></ul><strong>Qualifications<br><br></strong>Who You Are:<br><br><ul><li>Bachelor’s degree in computer science, Information Technology, Engineering, or a related field.</li><li>Several years of experience in IT operations, service management, or infrastructure management, including roles such as Site Reliability Engineer, Problem Manager, or DevOps Manager.</li><li>Proven experience in managing high-availability systems and ensuring operational reliability.</li><li>Extensive experience in root cause analysis (RCA), incident management, and developing permanent solutions for recurring service disruptions.</li><li>Hands-on experience with CI/CD pipelines, automation, system performance monitoring, and the implementation of infrastructure as code.</li><li>Strong background in collaborating with cross-functional teams (development, operations, engineering, etc.) to improve operational processes and service delivery.</li><li>Experience in managing deployments, risk assessments, and optimizing event and problem management processes.</li><li>Familiarity with cloud technologies, containerization, and scalable architecture, including experience with zero-downtime deployment strategies. </li><li>CompTIA Security+ or Certified Kubernetes Administrator (CKA).<br><br></li></ul><strong>Functional Skills<br><br></strong><ul><li>Collaboration</li><li>Stakeholder Management</li><li>Service Design </li><li>Communication</li><li>Problem Solving</li><li>Incident Management</li><li>Change Management</li><li>Innovation ;<br><br></li></ul><strong>Technical Skills<br><br></strong><ul><li>Cloud Infrastructure</li><li>Automation &amp; AI</li><li>Operations Monitoring &amp; Diagnostics</li><li>Deployment</li><li>Programming &amp; Scripting Languages<br><br></li></ul><strong>What We Offer<br><br></strong>We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.<br><br>🏡 <strong>Flex Week:</strong> Work from home up to 2 days/week (depending on your team's needs)<br><br>⏰ <strong>Flex Day:</strong> Make your workday suit your life and plans.<br><br>🌎 <strong>Flex-Location:</strong> Take up to 30 days a year to work from any location in the world.<br><br>🌿 <strong>Employee Wellbeing:</strong> We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.<br><br>🚀 <strong>Professional Development:</strong> At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From <strong> LinkedIn Learning, Microsoft's Enterprise Skills Initiative, </strong> and <strong>Airport Council International </strong> -available to all employees-to specialized solutions like <strong> Pluralsight </strong> for technology upskilling, <strong> Harvard Business Publishing </strong>for people leadership, <strong> Stanford </strong> for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.<br><br>🙌 <strong>Competitive Benefits:</strong> Competitive benefits that make sense with both your local market and employment status.<br><br><em>SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.<br><br></em><strong>Salary / Compensation Note<br><br></strong>Hidden (-999)","Overview
+
+WELCOME TO SITA
+
+At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.
+
+You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a Great Place to Work® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.
+
+Are you ready to love your job?
+
+The adventure begins right here, with you, at SITA.
+
+About The Role &amp; Team
+
+The Site Reliability Engineer is responsible for the proactive support of products to ensure high product performance, with a continuous focus on improvement. The role involves identifying and resolving the root causes of operational incidents, implementing solutions to enhance stability, and preventing recurrence.
+
+The Site Reliability Engineer manages the creation and maintenance of the event catalogue to trigger events and develops both manual remediation approaches and automated workflows to address alerts. Additionally, they oversee the deployment of IT services and solutions, ensuring seamless integration with minimal disruption.
+
+What You’ll Do
+
+
+
+- Design, build, and maintain support systems to ensure high availability, scalability, and performance of critical infrastructure.
+- Lead incident response and root cause analysis for system failures, including problem investigations and coordination with relevant teams.
+- Implement and manage automation for system provisioning, deployment, self-healing, and performance monitoring to increase operational efficiency.
+- Establish and monitor SLIs/SLOs, proactively identify performance issues, and drive continuous improvements in service reliability.
+- Collaborate with development and operations teams to embed reliability best practices and evolve toward zero-downtime architecture.
+- Manage and optimize an event catalog, including event definitions, thresholds, remediation actions, and relevance across products.
+- Develop event response protocols, provide training, and ensure efficient handling of incidents across teams.
+- Drive post-incident reviews and feedback loops to enhance event definitions and service reliability.
+- Oversee quality and readiness of deployments, ensuring clear processes, assigned responsibilities, and minimal disruption.
+- Maintain deployment schedules and conduct risk assessments to ensure operational stability and deployment readiness.
+- Coordinate and execute deployment plans, manage resources, and incorporate feedback for continuous process improvement.
+- Manage CI/CD pipelines and infrastructure as code, ensuring seamless integration between development and operations.
+- Support and evolve DevOps practices, automating operational tasks and maintaining tools to drive ongoing efficiency.
+
+Qualifications
+
+Who You Are:
+
+
+
+- Bachelor’s degree in computer science, Information Technology, Engineering, or a related field.
+- Several years of experience in IT operations, service management, or infrastructure management, including roles such as Site Reliability Engineer, Problem Manager, or DevOps Manager.
+- Proven experience in managing high-availability systems and ensuring operational reliability.
+- Extensive experience in root cause analysis (RCA), incident management, and developing permanent solutions for recurring service disruptions.
+- Hands-on experience with CI/CD pipelines, automation, system performance monitoring, and the implementation of infrastructure as code.
+- Strong background in collaborating with cross-functional teams (development, operations, engineering, etc.) to improve operational processes and service delivery.
+- Experience in managing deployments, risk assessments, and optimizing event and problem management processes.
+- Familiarity with cloud technologies, containerization, and scalable architecture, including experience with zero-downtime deployment strategies. 
+- CompTIA Security+ or Certified Kubernetes Administrator (CKA).
+
+Functional Skills
+
+
+
+- Collaboration
+- Stakeholder Management
+- Service Design 
+- Communication
+- Problem Solving
+- Incident Management
+- Change Management
+- Innovation ;
+
+Technical Skills
+
+
+
+- Cloud Infrastructure
+- Automation &amp; AI
+- Operations Monitoring &amp; Diagnostics
+- Deployment
+- Programming &amp; Scripting Languages
+
+What We Offer
+
+We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.
+
+🏡 Flex Week: Work from home up to 2 days/week (depending on your team's needs)
+
+⏰ Flex Day: Make your workday suit your life and plans.
+
+🌎 Flex-Location: Take up to 30 days a year to work from any location in the world.
+
+🌿 Employee Wellbeing: We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.
+
+🚀 Professional Development: At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From  LinkedIn Learning, Microsoft's Enterprise Skills Initiative,  and Airport Council International  -available to all employees-to specialized solutions like  Pluralsight  for technology upskilling,  Harvard Business Publishing for people leadership,  Stanford  for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.
+
+🙌 Competitive Benefits: Competitive benefits that make sense with both your local market and employment status.
+
+SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.
+
+Salary / Compensation Note
+
+Hidden (-999)",Full-time,4449503841,IT Services and IT Consulting,https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=MLOps+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000,Engineering and Information Technology,,,,,https://jo.linkedin.com/jobs/view/site-reliability-engineer-expert-specialist-devops-at-sita-4449503841?position=9&pageNum=0&refId=dxd8eKinQT7EVT1h9RKBOQ%3D%3D&trackingId=DWSmXya4BfysDPbk7OGn3Q%3D%3D,"Amman, Amman, Jordan",2026-08-09,dxd8eKinQT7EVT1h9RKBOQ==,,Not Applicable,Site Reliability Engineer/ Expert/  Specialist (DevOps),DWSmXya4BfysDPbk7OGn3Q==

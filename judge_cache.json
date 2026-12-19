@@ -1,0 +1,490 @@
+{
+ "add6644adca2fddf9c8a0e996025fbae": {
+  "matched": true,
+  "node_id": "DE::NoSQL Databsases"
+ },
+ "27c2b3d902d20a9b68b59d470998e7b9": {
+  "matched": true,
+  "node_id": "DE::CAP Theorem"
+ },
+ "2db3f4aff6224d10d22339035c109b57": {
+  "matched": false,
+  "node_id": null
+ },
+ "a84532571fb912cf2908dd19752e4426": {
+  "matched": false,
+  "node_id": null
+ },
+ "1bfb0bb34ad5e191084dfdf648008026": {
+  "matched": false,
+  "node_id": null
+ },
+ "a65a00ab379d9401f97d0ddf2faf2764": {
+  "matched": false,
+  "node_id": null
+ },
+ "bb65a949520f726df49fe88f3cb17a19": {
+  "matched": false,
+  "node_id": null
+ },
+ "5ddf01d86d93d7064e44c38e26ff6c9c": {
+  "matched": true,
+  "node_id": "DE::Horizontal vs Vertical Scaling"
+ },
+ "8222636b0883f09c3d8dc135290d74be": {
+  "matched": true,
+  "node_id": "DE::Key-Value"
+ },
+ "d0084e54f35ebf443d8333a4f5fe7b89": {
+  "matched": false,
+  "node_id": null
+ },
+ "cf6d0ec507bceddb64c675877021a52a": {
+  "matched": true,
+  "node_id": "DE::Memcached"
+ },
+ "8a4a7049761a3e728abddcbc997724b6": {
+  "matched": false,
+  "node_id": null
+ },
+ "0fbbd64957d7e399d899f8c1992f1934": {
+  "matched": false,
+  "node_id": null
+ },
+ "641cedab3a4dae873f4c3b73ab6eb21e": {
+  "matched": false,
+  "node_id": null
+ },
+ "305c1792270a1a71cd30ff2e6be3976f": {
+  "matched": true,
+  "node_id": "DE::What is Cluster Computing"
+ },
+ "29a99a704efd7ca6c7bcbe5ca72ff872": {
+  "matched": true,
+  "node_id": "SQL"
+ },
+ "cbe0e9d32255eb7e479d720504994045": {
+  "matched": false,
+  "node_id": null
+ },
+ "de4dca4ffe6fa2dcd52e482f08da169d": {
+  "matched": false,
+  "node_id": null
+ },
+ "6d9c3afed00de270a58da3f0e3c40f90": {
+  "matched": false,
+  "node_id": null
+ },
+ "a30046bf89967b267a48ad5a797f6caa": {
+  "matched": true,
+  "node_id": "SQL"
+ },
+ "5019a3f2eddd9b94750d2d8d1a48aac3": {
+  "matched": false,
+  "node_id": null
+ },
+ "1831c2ebc5858d8cfad7fa68c02fbbb2": {
+  "matched": true,
+  "node_id": "APID::Cookies"
+ },
+ "3967893e24b7252526d0c49eeea1c821": {
+  "matched": false,
+  "node_id": null
+ },
+ "a2c9f73bccd427ebeecf7ce6cabea502": {
+  "matched": true,
+  "node_id": "APID::Authentication Methods"
+ },
+ "1dfeaae6c61f364ec1db982696d95d64": {
+  "matched": true,
+  "node_id": "SQL::Stored Procedures & Functions"
+ },
+ "83f019d00db474b9824a17cc229ae71c": {
+  "matched": true,
+  "node_id": "SQL::String Functions"
+ },
+ "60eaeadd3c11a79c4d2f51b59a8493ad": {
+  "matched": true,
+  "node_id": "SQL::Operators"
+ },
+ "25594d21c13812de5c8a8e58624a90f7": {
+  "matched": true,
+  "node_id": "SQL::Data Types"
+ },
+ "75d73281c0d13b81790b78d8eb6357de": {
+  "matched": true,
+  "node_id": "DE::CosmosDB"
+ },
+ "811e986b71220c3be9448629d245ff18": {
+  "matched": false,
+  "node_id": null
+ },
+ "3a9e2f7e36c57d0b02c685355044e021": {
+  "matched": true,
+  "node_id": "DE::Cassandra"
+ },
+ "08cd78a94d7d81ec2a509e22c886bf4e": {
+  "matched": true,
+  "node_id": "DE::BigTable"
+ },
+ "497c9164d0e37efacc63abfc0fb1a9e2": {
+  "matched": true,
+  "node_id": "DE::Column"
+ },
+ "bb5de561ec9c1544a0f77914329d8480": {
+  "matched": true,
+  "node_id": "DE::HBase"
+ },
+ "e3bab0855bc55f2287cec110fd0222bf": {
+  "matched": true,
+  "node_id": "DE::Cassandra"
+ },
+ "8fafbd6757e5f1e7ba82430656b60e9d": {
+  "matched": true,
+  "node_id": "DE::Star vs Snowflake Schema"
+ },
+ "77ae41274914259cff533e8d1efd1827": {
+  "matched": false,
+  "node_id": null
+ },
+ "800b6659d8ffa9622ab012eea7cc8905": {
+  "matched": true,
+  "node_id": "DE::Transactions"
+ },
+ "68dac869370fbdde743074ff3103db3a": {
+  "matched": true,
+  "node_id": "Machine Learning"
+ },
+ "8b748fbd6ba3fa5083b0c3b0851b839a": {
+  "matched": true,
+  "node_id": "DE::MongoDB"
+ },
+ "67828e40bfec785b82015879c470b615": {
+  "matched": true,
+  "node_id": "DE::MongoDB"
+ },
+ "f457c0c0fa726f617c90d0e1997732a1": {
+  "matched": true,
+  "node_id": "DE::CouchDB"
+ },
+ "c5799abbc4360185ec0a3fd7619d494e": {
+  "matched": true,
+  "node_id": "DE::MongoDB"
+ },
+ "ae91c38de4440459a7e9f4e6b1bf9a6c": {
+  "matched": true,
+  "node_id": "DE::Document"
+ },
+ "3786dfd26759851f8b8b51adb507e840": {
+  "matched": true,
+  "node_id": "DE::Document"
+ },
+ "d3d0f7b577530454f8cd5e6d57c503d5": {
+  "matched": true,
+  "node_id": "DE::Document"
+ },
+ "191e09a8876b3bf0826d8500990919ea": {
+  "matched": false,
+  "node_id": null
+ },
+ "eecaa96cd007e6b8140bdbd3cc9cd2c5": {
+  "matched": true,
+  "node_id": "DE::Graph"
+ },
+ "8aab724998bb9e0a20553fa217e622a0": {
+  "matched": true,
+  "node_id": "DE::Graph"
+ },
+ "3e156449bf566e36e389485d53b0c939": {
+  "matched": true,
+  "node_id": "DE::Graph"
+ },
+ "928618be55b39cd7311a7da52c001a5f": {
+  "matched": false,
+  "node_id": null
+ },
+ "e2c20fa571cc679b6cde59d5ea3016f6": {
+  "matched": true,
+  "node_id": "LINUX::Swap"
+ },
+ "cbf502a08eeae01326c029ac44cf0c15": {
+  "matched": false,
+  "node_id": null
+ },
+ "a7e3716f81a6a2815f592950788df1f7": {
+  "matched": true,
+  "node_id": "LINUX::Mounts"
+ },
+ "8935b8bdaac81b2fdb51e9c32e5fc0cd": {
+  "matched": false,
+  "node_id": null
+ },
+ "6589339c7bf31e969b2b5ef5b1396b25": {
+  "matched": true,
+  "node_id": "LINUX::Process Management"
+ },
+ "82957e398063a41693cbb16d305d1dbc": {
+  "matched": true,
+  "node_id": "LINUX::Swap"
+ },
+ "dcc5c178e205ca9715e1aea7187ffb86": {
+  "matched": true,
+  "node_id": "DOCKER::Bare Metal vs VMs vs Containers"
+ },
+ "41949b2da5be8eab6bd8131df7e126f5": {
+  "matched": true,
+  "node_id": "DOCKER::Users / Groups Permissions"
+ },
+ "ec2841763d487f77927d3f078650eef6": {
+  "matched": false,
+  "node_id": null
+ },
+ "728d2153e203bcba8ddb6609c3383687": {
+  "matched": true,
+  "node_id": "ML::Feature Engineering"
+ },
+ "7c8f89a0d23fca3f54a7e3da8c511ac5": {
+  "matched": true,
+  "node_id": "ML::Feature Selection"
+ },
+ "622c789d28ae7fe8d6d3a00d1253b033": {
+  "matched": true,
+  "node_id": "ML::K-Nearest Neighbors (KNN)"
+ },
+ "5c3dc9d9080b2d7639e7ba857d8ae311": {
+  "matched": true,
+  "node_id": "ML::Logistic Regression"
+ },
+ "e46743a4661055f6d1a384fc4f669bad": {
+  "matched": true,
+  "node_id": "AIENG::Inference"
+ },
+ "ee6644a3bc36401bb7fcc757c353c8fd": {
+  "matched": true,
+  "node_id": "ML::Model Evaluation"
+ },
+ "166ad385c0aad6493e24e2817ca062f1": {
+  "matched": true,
+  "node_id": "ML::K-Fold Cross Validation"
+ },
+ "b9b34cdb8e77b14047a57e8877bc0b04": {
+  "matched": true,
+  "node_id": "ML::Gradient Boosting Machines"
+ },
+ "a7675caf6e80c7463429ea695556b945": {
+  "matched": true,
+  "node_id": "ML::K-Nearest Neighbors (KNN)"
+ },
+ "59378522e4f9272fe277893d6640b99b": {
+  "matched": true,
+  "node_id": "ML::Advanced Concepts in ML"
+ },
+ "f057f9c235c532b4375621f00bee14aa": {
+  "matched": true,
+  "node_id": "ML::Preprocessing Techniques"
+ },
+ "51419bbad4b396acb949ce1b5c110d9e": {
+  "matched": true,
+  "node_id": "AIENG::Embedding"
+ },
+ "e6138f0f0360a286cc6637e25422f90f": {
+  "matched": true,
+  "node_id": "Python"
+ },
+ "d7eb08d2be301e87659a363395121028": {
+  "matched": true,
+  "node_id": "ML::Deep Learning Libraries"
+ },
+ "13ac2cd79bd4dd607d46c2c66c8db81e": {
+  "matched": false,
+  "node_id": null
+ },
+ "6e51cfc2bd6f5f57008d0e86fba29291": {
+  "matched": true,
+  "node_id": "MLOPS::CI/CD"
+ },
+ "26574b2c2f84d8b11b99203398fff45f": {
+  "matched": false,
+  "node_id": null
+ },
+ "de3af5302a820b7dcd00852e3feb8cc8": {
+  "matched": false,
+  "node_id": null
+ },
+ "beecb8653c68193113637138b7cbfead": {
+  "matched": true,
+  "node_id": "GIT::Usecases"
+ },
+ "f3b3776ed0ecf620fd59b06e3d503064": {
+  "matched": false,
+  "node_id": null
+ },
+ "177483f7efa82cac03d8d213201d76fb": {
+  "matched": true,
+  "node_id": "GIT::Usecases"
+ },
+ "d1041c5b77b590941b0f4c43168d0352": {
+  "matched": false,
+  "node_id": null
+ },
+ "4522aa4e5d86710266dadc64ed322cd0": {
+  "matched": false,
+  "node_id": null
+ },
+ "52a12ac99536851fb45cbbc8c498451c": {
+  "matched": true,
+  "node_id": "GIT::Project Planning"
+ },
+ "b90acf4935344605132739774e848a16": {
+  "matched": true,
+  "node_id": "GIT::Code Reviews"
+ },
+ "b864fa3eba3531e909845388d8e3395b": {
+  "matched": true,
+  "node_id": "APID::Performance Metrics"
+ },
+ "c2a6215978f29825e51a23156d737cc5": {
+  "matched": true,
+  "node_id": "APID::Microservices Architecture"
+ },
+ "a6155fe0dc18c50992ceb882d7753995": {
+  "matched": true,
+  "node_id": "APID::Unit Testing"
+ },
+ "d9545f5a71508ac6baeb214ae3359d9c": {
+  "matched": true,
+  "node_id": "MLOPS::CI/CD"
+ },
+ "ab8c88d1a9a0e2a1a499c34d0bc9d0d2": {
+  "matched": true,
+  "node_id": "MLOPS::Git"
+ },
+ "8ba6a063beb2ed8bc95759485efe60aa": {
+  "matched": false,
+  "node_id": null
+ },
+ "cacf6d0a8558e832754b74ed62156e8d": {
+  "matched": false,
+  "node_id": null
+ },
+ "5a352c72ff714b4c989443631aa6eeaa": {
+  "matched": true,
+  "node_id": "PY::Sorting Algorithms"
+ },
+ "31fcdbb26ed55d314a74dcd86c22d2b1": {
+  "matched": true,
+  "node_id": "PY::Sorting Algorithms"
+ },
+ "48a8f20d8543e77da8bee8b6cf1f3bfd": {
+  "matched": true,
+  "node_id": "PY::Sorting Algorithms"
+ },
+ "5f8dca51ac344e248293d57515573816": {
+  "matched": true,
+  "node_id": "PY::Sorting Algorithms"
+ },
+ "39a9d4196f83517413864dc8edf2f4cd": {
+  "matched": true,
+  "node_id": "PY::Sorting Algorithms"
+ },
+ "5a3ebd10c80ebccb011b7366cb475221": {
+  "matched": true,
+  "node_id": "PY::Data Structures & Algorithms"
+ },
+ "4d6080abccdfb83a5150979302b0f426": {
+  "matched": true,
+  "node_id": "PY::Data Structures & Algorithms"
+ },
+ "bd13f954d473bd79aafe84ccda6887f9": {
+  "matched": true,
+  "node_id": "AIDS::Linear Algebra, Calculus, Mathematical Analysis"
+ },
+ "3d4206e25c49669904fba5a9cb2c3ece": {
+  "matched": true,
+  "node_id": "PY::Data Structures & Algorithms"
+ },
+ "83399d73fa1e4455caa8d159e7e43cc6": {
+  "matched": true,
+  "node_id": "PY::Data Structures & Algorithms"
+ },
+ "e81401a7997f9b1bccdf81766e414b75": {
+  "matched": true,
+  "node_id": "R Programming"
+ },
+ "3772a789d54658e344a3836810ec338f": {
+  "matched": true,
+  "node_id": "PBI::Bar & Column Charts"
+ },
+ "43ae0c4a2a0ee8192be1aa70946703c3": {
+  "matched": true,
+  "node_id": "DA::Visualizing Distributions"
+ },
+ "9cee66fbbe51c687214c2e77078f904a": {
+  "matched": true,
+  "node_id": "DA::Stacked Charts"
+ },
+ "6717f31455d2528eb0deab8ec16e29ca": {
+  "matched": true,
+  "node_id": "PBI::Scatter & Bubble Charts"
+ },
+ "0d103dfe549dbcf6a4fe6bad65c2aca9": {
+  "matched": true,
+  "node_id": "PBI::Line & Area Charts"
+ },
+ "fd0d17510bd205e6583c4c690ded07b3": {
+  "matched": true,
+  "node_id": "PBI::Maps"
+ },
+ "2b314e522d4b4ff62d8ced0abc295b8b": {
+  "matched": true,
+  "node_id": "DA::Visualizing Distributions"
+ },
+ "3765bf93cd2cd00aa502ae9f15ed3945": {
+  "matched": true,
+  "node_id": "DA::Pie Charts"
+ },
+ "2390ca90e8b2f0c75b156ecbac0ff012": {
+  "matched": true,
+  "node_id": "PBI::Design Principles"
+ },
+ "9e5afc555ce3de005fd347c058114262": {
+  "matched": true,
+  "node_id": "PBI::Small Multiples"
+ },
+ "70bf053053fc7ec8f8f51d9d3991c5e6": {
+  "matched": true,
+  "node_id": "RLANG::Aesthetic Mappings"
+ },
+ "0954f287ada0667f6fd4586fce5d0b87": {
+  "matched": true,
+  "node_id": "LINUX::IP Routing"
+ },
+ "bc9b2339539ab165f08f25b7e2d94869": {
+  "matched": false,
+  "node_id": null
+ },
+ "0fa409bfe5e9208da0059ec38b7a92fb": {
+  "matched": false,
+  "node_id": null
+ },
+ "40b54fe54161a74918d93355194c4ceb": {
+  "matched": true,
+  "node_id": "LINUX::TCP/IP Stack"
+ },
+ "db2d0dfd7ec2b85014fd75b93e126ef4": {
+  "matched": false,
+  "node_id": null
+ },
+ "15f8e19a0a7f1ecca39618949e4361ba": {
+  "matched": true,
+  "node_id": "ML::Discrete Mathematics"
+ },
+ "9f07e21dd4cdfb2b7c8f2be637e4bb8d": {
+  "matched": false,
+  "node_id": null
+ },
+ "4c2fd8778b8cf555b95958abf2a16f90": {
+  "matched": true,
+  "node_id": "ML::Matrix & Matrix Operations"
+ }
+}
