@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مُخطِّط المسار المهني الذكي | Career Roadmap & Skill Gap</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"IBM Plex Sans Arabic"', '"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+  <script src="https://unpkg.com/dagre@0.8.5/dist/dagre.min.js"></script>
+  <script src="https://unpkg.com/cytoscape-dagre@2.5.0/cytoscape-dagre.js"></script>
+
+  <style>
+    body {
+      font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif;
+      background-color: #f8fafc;
+    }
+    .canvas-grid {
+      background-color: #f8fafc;
+      background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+      background-size: 22px 22px;
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- ========================================================= -->
+  <!-- الشاشة 1: اختيار المسار وشطب المواد الجامعية المنجزة       -->
+  <!-- ========================================================= -->
+  <div id="setup-view" class="min-h-screen pb-28">
+    <header class="bg-white/85 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-20">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-bold text-lg shadow-sm">
+            KG
+          </div>
+          <div>
+            <h1 class="text-lg font-bold text-slate-900 leading-tight">مُخطِّط المسار المهني الذكي</h1>
+            <p class="text-xs text-slate-500">تحليل فجوات المهارات ومواءمة الخطة الجامعية مع سوق العمل</p>
+          </div>
+        </div>
+        <span class="hidden sm:inline-flex items-center gap-2 text-xs font-semibold px-3.5 py-1.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-100">
+          <span class="w-2 h-2 rounded-full bg-indigo-600"></span>
+          Neo4j Knowledge Graph
+        </span>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pt-8 space-y-8">
+      <!-- اختيار المسار -->
+      <section class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm">
+        <div class="flex items-center gap-2.5 mb-4">
+          <span class="w-7 h-7 rounded-lg bg-indigo-600 text-white text-sm font-bold flex items-center justify-center">1</span>
+          <div>
+            <h2 class="text-base font-bold text-slate-900">اختر المسار المهني المستهدف</h2>
+            <p class="text-xs text-slate-500">يحدّد تسلسل المراحل ومتطلبات سوق العمل المقارنة مع خطتك</p>
+          </div>
+        </div>
+        <div id="roles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </section>
+
+      <!-- تشطيب المواد -->
+      <section class="bg-white rounded-2xl border border-slate-200/90 p-6 shadow-sm">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-5">
+          <div class="flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-lg bg-indigo-600 text-white text-sm font-bold flex items-center justify-center">2</span>
+            <div>
+              <h2 class="text-base font-bold text-slate-900">حدّد المواد الجامعية التي أنهيتها</h2>
+              <p class="text-xs text-slate-500">اضغط على المادة لتعليمها كمنجزة (يمكنك لاحقاً تصفية مهاراتك الذاتية مباشرة على الخارطة)</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="relative">
+              <input id="course-search" type="text" placeholder="ابحث عن اسم المادة..."
+                class="w-56 sm:w-64 pl-3 pr-9 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500/30 focus:border-indigo-500 transition" />
+              <svg class="w-4 h-4 text-slate-400 absolute right-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M16.65 10.5a6.15 6.15 0 11-12.3 0 6.15 6.15 0 0112.3 0z"/>
+              </svg>
+            </div>
+            <button onclick="selectVisibleCourses(true)" class="px-3 py-2 text-xs font-medium rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+              تحديد الظاهر
+            </button>
+            <button onclick="selectVisibleCourses(false)" class="px-3 py-2 text-xs font-medium rounded-xl bg-slate-100 hover:bg-rose-50 hover:text-rose-700 text-slate-600 transition">
+              مسح الكل
+            </button>
+          </div>
+        </div>
+
+        <div id="courses-container" class="space-y-6">
+          <div class="text-center py-12 text-slate-400 text-sm">جاري تحميل قائمة المواد من Neo4j...</div>
+        </div>
+      </section>
+    </main>
+
+    <div class="fixed bottom-0 inset-x-0 bg-white/90 backdrop-blur-md border-t border-slate-200 py-3.5 px-6 z-30">
+      <div class="max-w-6xl mx-auto flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center justify-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            <span id="selected-count">0</span>&nbsp;مادة منجزة
+          </span>
+          <span class="text-xs text-slate-500 hidden sm:inline">المسار: <strong id="selected-role-label" class="text-slate-800">AI & Data Scientist</strong></span>
+        </div>
+
+        <button id="launch-btn" onclick="openWorkspace()"
+          class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-gradient-to-l from-indigo-600 to-violet-600 hover:from-indigo-700 hover:to-violet-700 text-white font-semibold text-sm shadow-md shadow-indigo-500/20 transition">
+          <span>فتح مساحة العمل التفاعلية</span>
+          <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- الشاشة 2: مساحة العمل الموحّدة (Unified Split-Canvas)      -->
+  <!-- ========================================================= -->
+  <div id="workspace-view" class="hidden h-screen flex flex-col overflow-hidden">
+    <!-- Top Readiness & Controls Header -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-slate-200 px-5 py-2.5 flex flex-wrap items-center justify-between gap-3 z-20 shrink-0">
+      <div class="flex items-center gap-2.5">
+        <button onclick="backToSetup()"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">
+          <span>→ المواد (<span id="ws-courses-count">0</span>)</span>
+        </button>
+
+        <select id="ws-role-select" onchange="switchRole(this.value)"
+          class="text-xs font-bold bg-indigo-50 text-indigo-800 border border-indigo-200 rounded-xl px-3 py-1.5 focus:outline-none cursor-pointer">
+          <option value="ds">AI & Data Scientist</option>
+          <option value="ai_eng">AI Engineer</option>
+          <option value="da">Data Analyst</option>
+          <option value="de">Data Engineer</option>
+        </select>
+
+        <!-- زر وضع التحديد السريع (Pruning Mode) مباشرة داخل مساحة العمل -->
+        <button id="prune-mode-btn" onclick="togglePruneMode()"
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-emerald-50 hover:border-emerald-300 text-slate-700 text-xs font-semibold transition">
+          <span id="prune-mode-dot" class="w-2 h-2 rounded-full bg-slate-400"></span>
+          <span>وضع التحديد السريع (<span id="ws-pruned-count">0</span>)</span>
+        </button>
+      </div>
+
+      <!-- Live Readiness Bar & Status Counters -->
+      <div class="flex items-center gap-3 flex-wrap">
+        <div class="flex items-center gap-2.5 bg-slate-50 border border-slate-200/80 px-3.5 py-1.5 rounded-xl">
+          <span class="text-xs text-slate-500 font-medium">الجاهزية:</span>
+          <div class="w-24 h-2 bg-slate-200 rounded-full overflow-hidden">
+            <div id="readiness-bar" class="h-full bg-gradient-to-l from-emerald-500 to-indigo-600 rounded-full transition-all duration-500" style="width: 0%"></div>
+          </div>
+          <span id="readiness-pct" class="text-xs font-bold text-slate-900">0%</span>
+        </div>
+
+        <div class="hidden xl:flex items-center gap-1.5 text-xs font-medium">
+          <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200">مغطى: <strong id="stat-covered">0</strong></span>
+          <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 border border-blue-200">إجباري: <strong id="stat-upcoming">0</strong></span>
+          <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 border border-amber-200">اختياري: <strong id="stat-elective">0</strong></span>
+          <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 border border-rose-200">فجوات: <strong id="stat-gaps">0</strong></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Split Canvas Body -->
+    <div class="flex-1 flex flex-col lg:flex-row overflow-hidden">
+      <!-- Left/Center: Dot-Grid Interactive Vertical Stages Graph -->
+      <div class="relative flex-1 canvas-grid overflow-hidden border-b lg:border-b-0 lg:border-l border-slate-200">
+        <div id="cy" dir="ltr" class="w-full h-full"></div>
+
+        <!-- Floating Canvas Toolbar -->
+        <div class="absolute top-4 left-4 flex items-center gap-1.5 bg-white/95 backdrop-blur-md p-1.5 rounded-xl border border-slate-200/90 shadow-sm z-10">
+          <button onclick="cyZoom(1.2)" title="تكبير" class="w-8 h-8 rounded-lg hover:bg-slate-100 text-slate-700 font-bold text-base flex items-center justify-center transition">+</button>
+          <button onclick="cyZoom(0.8)" title="تصغير" class="w-8 h-8 rounded-lg hover:bg-slate-100 text-slate-700 font-bold text-base flex items-center justify-center transition">−</button>
+          <div class="w-px h-5 bg-slate-200"></div>
+          <button onclick="cyFit()" class="px-2.5 h-8 rounded-lg hover:bg-slate-100 text-slate-700 text-xs font-semibold transition">ملاءمة</button>
+          <button onclick="collapseAllStages()" class="px-2.5 h-8 rounded-lg hover:bg-indigo-50 text-indigo-700 text-xs font-semibold transition">طيّ المراحل</button>
+        </div>
+
+        <!-- Context Banner / Hint -->
+        <div id="canvas-hint" class="absolute top-4 right-4 bg-white/95 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-200/90 shadow-sm text-xs text-slate-600 pointer-events-none hidden sm:flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-indigo-500"></span>
+          <span>اضغط على أي مرحلة <strong>(+)</strong> لتوسيع مهاراتها، أو حدّد عقدة لتصفيتها من اللوحة الجانبية</span>
+        </div>
+
+        <!-- Bottom-Left Floating Color Legend -->
+        <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl border border-slate-200/90 shadow-sm z-10 text-xs space-y-2">
+          <div class="font-bold text-slate-800">دليل ألوان الخارطة</div>
+          <div class="grid grid-cols-2 gap-x-4 gap-y-1.5">
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-emerald-100 border-2 border-emerald-500"></span>
+              <span class="text-slate-700">مغطى (جامعة / ذاتي)</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-blue-100 border-2 border-blue-500"></span>
+              <span class="text-slate-700">مادة إجبارية قادمة</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-amber-100 border-2 border-amber-500"></span>
+              <span class="text-slate-700">مقترح كمادة اختيارية</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3.5 h-3.5 rounded bg-rose-100 border-2 border-rose-500"></span>
+              <span class="text-slate-700">فجوة تعلّم ذاتي</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Persistent Sidebar: Inspector (Top) + Market Radar (Bottom) -->
+      <aside class="w-full lg:w-[410px] xl:w-[440px] bg-white flex flex-col h-[46vh] lg:h-full overflow-hidden shrink-0">
+        <!-- 1. Node Inspector & Inline Pruning -->
+        <div class="p-4 border-b border-slate-200 bg-slate-50/70 shrink-0">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-600">تفاصيل المهارة والتحديد الفوري</span>
+          </div>
+          <div id="inspector-content" class="text-xs text-slate-500 py-2">
+            اضغط على أي مرحلة أو مهارة في الخارطة لعرض تفاصيلها وتحديث حالتها (Pruning) مباشرة.
+          </div>
+        </div>
+
+        <!-- 2. Persistent Market Skill Radar -->
+        <div class="flex-1 flex flex-col overflow-hidden p-4">
+          <div class="flex items-center justify-between mb-2.5 shrink-0">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+                <span>رادار مهارات وأدوات السوق</span>
+                <span id="market-count" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700">0</span>
+              </h3>
+              <p class="text-[11px] text-slate-500">انقر على أي أداة لتعليمها كمتقنة وتحديث جاهزيتك فوراً</p>
+            </div>
+            <label class="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-600 cursor-pointer select-none">
+              <input id="market-gaps-only" type="checkbox" onchange="renderMarketRadar()" class="rounded border-slate-300 text-indigo-600">
+              <span>الفجوات فقط</span>
+            </label>
+          </div>
+          <div id="market-list" class="flex-1 overflow-y-auto space-y-2.5 pl-1"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script>
+    const ROLES_META = [
+      { id: "ds", title: "AI & Data Scientist", ar: "عالم بيانات وذكاء اصطناعي", desc: "التعلم الآلي، الإحصاء، النمذجة التنبؤية، وتحليل البيانات المتقدم" },
+      { id: "ai_eng", title: "AI Engineer", ar: "مهندس ذكاء اصطناعي", desc: "بناء أنظمة LLMs، وكلاء الذكاء الاصطناعي، RAG، ونشر النماذج" },
+      { id: "da", title: "Data Analyst", ar: "محلل بيانات", desc: "تحليل الأعمال، SQL، لوحات البيانات التفاعلية، والاستدلال الإحصائي" },
+      { id: "de", title: "Data Engineer", ar: "مهندس بيانات", desc: "بناء خطوط البيانات، مستودعات البيانات، الحوسبة السحابية، والبيانات الضخمة" }
+    ];
+
+    const STATUS_CONFIG = {
+      covered: { label: "مغطى", badgeClass: "bg-emerald-50 text-emerald-700 border-emerald-200", bg: "#ecfdf5", border: "#10b981", text: "#065f46" },
+      upcoming_mandatory: { label: "إجباري قادم", badgeClass: "bg-blue-50 text-blue-700 border-blue-200", bg: "#eff6ff", border: "#3b82f6", text: "#1e40af" },
+      elective_candidate: { label: "مقترح اختياري", badgeClass: "bg-amber-50 text-amber-700 border-amber-200", bg: "#fffbeb", border: "#f59e0b", text: "#92400e" },
+      gap: { label: "فجوة تعلّم ذاتي", badgeClass: "bg-rose-50 text-rose-700 border-rose-200", bg: "#fff1f2", border: "#f43f5e", text: "#9f1239" }
+    };
+
+    let selectedRole = "ds";
+    let allCourses = [];
+    let selectedCourses = new Set();
+    let knownSkills = new Set();
+    let excludedSkills = new Set();
+
+    let currentPillars = [];
+    let currentMarketSkills = [];
+    let currentStats = {};
+    let selectedNodeId = null;
+    let pruneMode = false;
+
+    let cy = null;
+    const expandedNodes = new Set();
+    const childrenMap = new Map();
+
+    function escHtml(str) {
+      return String(str ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      renderRoles();
+      await loadCourses();
+      document.getElementById("course-search").addEventListener("input", renderCourses);
+    });
+
+    // ================= Screen 1: Setup =================
+    function renderRoles() {
+      const grid = document.getElementById("roles-grid");
+      grid.innerHTML = ROLES_META.map(r => {
+        const active = r.id === selectedRole;
+        return `
+          <div onclick="selectRole('${r.id}')"
+            class="cursor-pointer rounded-2xl p-4 border-2 transition-all ${
+              active ? "border-indigo-600 bg-indigo-50/50 shadow-sm" : "border-slate-200/80 bg-white hover:border-indigo-300"
+            }">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-md ${active ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-600"}">
+                ${r.id.toUpperCase()}
+              </span>
+              <span class="w-5 h-5 rounded-full flex items-center justify-center text-xs ${
+                active ? "bg-indigo-600 text-white" : "border border-slate-300 text-transparent"
+              }">✓</span>
+            </div>
+            <div dir="ltr" class="font-bold text-sm text-slate-900 text-right">${r.title}</div>
+            <div class="text-xs font-semibold text-indigo-700 mt-0.5">${r.ar}</div>
+            <p class="text-[11px] text-slate-500 mt-2 leading-relaxed">${r.desc}</p>
+          </div>
+        `;
+      }).join("");
+      const meta = ROLES_META.find(r => r.id === selectedRole);
+      document.getElementById("selected-role-label").textContent = meta ? meta.title : selectedRole;
+    }
+
+    function selectRole(roleId) {
+      selectedRole = roleId;
+      renderRoles();
+    }
+
+    async function loadCourses() {
+      try {
+        const res = await fetch("/api/courses");
+        const data = await res.json();
+        allCourses = data.courses || [];
+        renderCourses();
+      } catch (err) {
+        document.getElementById("courses-container").innerHTML =
+          `<div class="text-center py-8 text-rose-600 text-sm">تعذّر الاتصال بالسيرفر. تأكد من تشغيل خلية FastAPI.</div>`;
+      }
+    }
+
+    function getFilteredCourses() {
+      const q = document.getElementById("course-search").value.trim().toLowerCase();
+      return q ? allCourses.filter(c => c.name.toLowerCase().includes(q)) : allCourses;
+    }
+
+    function renderCourses() {
+      const container = document.getElementById("courses-container");
+      const filtered = getFilteredCourses();
+      if (!filtered.length) {
+        container.innerHTML = `<div class="text-center py-8 text-slate-400 text-sm">لا توجد مواد مطابقة للبحث.</div>`;
+        return;
+      }
+      const groups = {};
+      filtered.forEach(c => {
+        const t = c.type || "مواد الخطة الدراسية";
+        if (!groups[t]) groups[t] = [];
+        groups[t].push(c);
+      });
+
+      container.innerHTML = Object.entries(groups).map(([type, list]) => `
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <span class="text-xs font-bold text-slate-700 bg-slate-100 px-3 py-1 rounded-lg">${escHtml(type)}</span>
+            <span class="text-[11px] text-slate-400">(${list.length} مادة)</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+            ${list.map(c => {
+              const checked = selectedCourses.has(c.name);
+              return `
+                <div data-course="${escHtml(c.name)}" onclick="toggleCourse(this.dataset.course)"
+                  class="cursor-pointer select-none flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl border transition-all ${
+                    checked ? "bg-emerald-50/80 border-emerald-500 text-emerald-950" : "bg-white border-slate-200/90 hover:border-indigo-300 text-slate-700"
+                  }">
+                  <span dir="ltr" class="text-xs font-medium text-right leading-snug ${checked ? "line-through decoration-emerald-600/60 font-semibold" : ""}">
+                    ${escHtml(c.name)}
+                  </span>
+                  <span class="w-5 h-5 rounded-md shrink-0 flex items-center justify-center text-xs font-bold ${
+                    checked ? "bg-emerald-600 text-white" : "border border-slate-300 bg-slate-50 text-transparent"
+                  }">✓</span>
+                </div>
+              `;
+            }).join("")}
+          </div>
+        </div>
+      `).join("");
+      document.getElementById("selected-count").textContent = selectedCourses.size;
+    }
+
+    function toggleCourse(name) {
+      if (selectedCourses.has(name)) selectedCourses.delete(name);
+      else selectedCourses.add(name);
+      renderCourses();
+    }
+
+    function selectVisibleCourses(select) {
+      getFilteredCourses().forEach(c => select ? selectedCourses.add(c.name) : selectedCourses.delete(c.name));
+      renderCourses();
+    }
+
+    function backToSetup() {
+      document.getElementById("workspace-view").classList.add("hidden");
+      document.getElementById("setup-view").classList.remove("hidden");
+    }
+
+    // ================= Screen 2: Unified Split-Canvas Workspace =================
+    async function openWorkspace() {
+      const btn = document.getElementById("launch-btn");
+      btn.disabled = true;
+      btn.innerHTML = `<span>جاري بناء مساحة العمل...</span>`;
+      try {
+        await syncWorkspace(true);
+        document.getElementById("setup-view").classList.add("hidden");
+        document.getElementById("workspace-view").classList.remove("hidden");
+      } catch (e) {
+        alert("حدث خطأ أثناء تحميل الخارطة. راجع الـ Notebook.");
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = `<span>فتح مساحة العمل التفاعلية</span>
+          <svg class="w-4 h-4 rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+          </svg>`;
+      }
+    }
+
+    async function switchRole(newRole) {
+      selectedRole = newRole;
+      renderRoles();
+      await syncWorkspace(true);
+    }
+
+    function togglePruneMode() {
+      pruneMode = !pruneMode;
+      const btn = document.getElementById("prune-mode-btn");
+      const dot = document.getElementById("prune-mode-dot");
+      const hint = document.getElementById("canvas-hint");
+
+      if (pruneMode) {
+        btn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-emerald-500 bg-emerald-50 text-emerald-800 text-xs font-bold transition shadow-2xs";
+        dot.className = "w-2 h-2 rounded-full bg-emerald-500 animate-ping";
+        hint.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-500"></span><span><strong>وضع التحديد نشط:</strong> انقر على أي عقدة في الخارطة لتعليمها كمتقنة (Prune) فوراً</span>`;
+      } else {
+        btn.className = "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-emerald-50 hover:border-emerald-300 text-slate-700 text-xs font-semibold transition";
+        dot.className = "w-2 h-2 rounded-full bg-slate-400";
+        hint.innerHTML = `<span class="w-2 h-2 rounded-full bg-indigo-500"></span><span>اضغط على أي مرحلة <strong>(+)</strong> لتوسيع مهاراتها، أو حدّد عقدة لتصفيتها من اللوحة الجانبية</span>`;
+      }
+    }
+
+    // تحديث البيانات مع الحفاظ على المراحل المفتوحة حالياً
+    async function syncWorkspace(resetExpansion = false) {
+      const prevExpanded = resetExpansion ? [] : Array.from(expandedNodes);
+
+      const res = await fetch("/api/roadmap", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          role: selectedRole,
+          courses: Array.from(selectedCourses),
+          known_skills: Array.from(knownSkills),
+          excluded_skills: Array.from(excludedSkills)
+        })
+      });
+      if (!res.ok) throw new Error("API error");
+      const data = await res.json();
+
+      currentPillars = data.pillars || [];
+      currentMarketSkills = data.market_skills || [];
+      currentStats = data.stats || {};
+
+      updateHeaderStats();
+      renderMarketRadar();
+
+      if (resetExpansion || !cy) {
+        buildVerticalStagesGraph(currentPillars);
+      } else {
+        await refreshGraphInPlace(prevExpanded);
+      }
+    }
+
+    function updateHeaderStats() {
+      const s = currentStats;
+      const gapsCount = Math.max(0, (s.total || 0) - (s.covered || 0) - (s.upcoming || 0) - (s.elective || 0));
+      document.getElementById("ws-courses-count").textContent = selectedCourses.size;
+      document.getElementById("ws-pruned-count").textContent = knownSkills.size;
+      document.getElementById("ws-role-select").value = selectedRole;
+      document.getElementById("readiness-bar").style.width = `${s.readiness_pct || 0}%`;
+      document.getElementById("readiness-pct").textContent = `${s.readiness_pct || 0}%`;
+      document.getElementById("stat-covered").textContent = s.covered || 0;
+      document.getElementById("stat-upcoming").textContent = s.upcoming || 0;
+      document.getElementById("stat-elective").textContent = s.elective || 0;
+      document.getElementById("stat-gaps").textContent = gapsCount;
+    }
+
+    // ================= Vertical Timeline of Collapsible Stages =================
+    function getEffectiveStatus(node) {
+      return node.status || (node.covered ? "covered" : "gap");
+    }
+
+    function formatStageOrSkillLabel(node, isExpanded = false, stageNum = null) {
+      if (stageNum !== null) {
+        const numStr = String(stageNum).padStart(2, "0");
+        let meta = [`STAGE ${numStr}`];
+        if (node.has_children) meta.push(`${node.covered}/${node.total}`);
+        if (node.market_pct) meta.push(`🔥 ${node.market_pct}%`);
+        if (node.has_children) meta.push(isExpanded ? "−" : "+");
+        return `${meta.join("  •  ")}\n${node.name}`;
+      }
+      let lines = [node.name];
+      let meta = [];
+      if (node.has_children) meta.push(`${node.covered}/${node.total}`);
+      if (node.market_pct) meta.push(`🔥 ${node.market_pct}%`);
+      if (node.has_children) meta.push(isExpanded ? "−" : "+");
+      if (meta.length) lines.push(meta.join("  •  "));
+      return lines.join("\n");
+    }
+
+    function makeCyNode(node, isStage = false, stageNum = null) {
+      const st = getEffectiveStatus(node);
+      const cfg = STATUS_CONFIG[st] || STATUS_CONFIG.gap;
+      return {
+        group: "nodes",
+        data: {
+          id: node.id,
+          label: formatStageOrSkillLabel(node, false, stageNum),
+          raw: node,
+          isStage,
+          stageNum,
+          bg: cfg.bg,
+          border: cfg.border,
+          text: cfg.text
+        }
+      };
+    }
+
+    function buildVerticalStagesGraph(pillars) {
+      expandedNodes.clear();
+      childrenMap.clear();
+
+      const elements = [];
+      pillars.forEach((p, idx) => {
+        elements.push(makeCyNode(p, true, idx + 1));
+        if (idx > 0) {
+          elements.push({
+            group: "edges",
+            data: { id: `timeline__${pillars[idx - 1].id}__${p.id}`, source: pillars[idx - 1].id, target: p.id },
+            classes: "timeline-edge"
+          });
+        }
+      });
+
+      if (cy) cy.destroy();
+
+      cy = cytoscape({
+        container: document.getElementById("cy"),
+        elements,
+        minZoom: 0.25,
+        maxZoom: 2.2,
+        wheelSensitivity: 0.25,
+        style: [
+          {
+            selector: "node",
+            style: {
+              "shape": "round-rectangle",
+              "width": "label",
+              "height": "label",
+              "padding": "13px 16px",
+              "label": "data(label)",
+              "text-wrap": "wrap",
+              "text-max-width": "210px",
+              "text-valign": "center",
+              "text-halign": "center",
+              "font-family": "'Inter', 'IBM Plex Sans Arabic', sans-serif",
+              "font-size": "12px",
+              "font-weight": "600",
+              "line-height": 1.4,
+              "background-color": "data(bg)",
+              "border-width": 2,
+              "border-color": "data(border)",
+              "color": "data(text)"
+            }
+          },
+          {
+            selector: "node[?isStage]",
+            style: {
+              "font-size": "13px",
+              "font-weight": "700",
+              "padding": "16px 22px",
+              "border-width": 2.5,
+              "text-max-width": "240px"
+            }
+          },
+          {
+            selector: "node:selected",
+            style: {
+              "border-width": 4,
+              "border-color": "#4f46e5"
+            }
+          },
+          {
+            selector: "edge.timeline-edge",
+            style: {
+              "width": 2.5,
+              "line-style": "dashed",
+              "line-dash-pattern": [6, 4],
+              "line-color": "#94a3b8",
+              "target-arrow-color": "#94a3b8",
+              "target-arrow-shape": "triangle",
+              "curve-style": "bezier"
+            }
+          },
+          {
+            selector: "edge.skill-edge",
+            style: {
+              "width": 2,
+              "line-color": "#6366f1",
+              "target-arrow-color": "#6366f1",
+              "target-arrow-shape": "triangle",
+              "curve-style": "taxi",
+              "taxi-direction": "downward",
+              "taxi-turn": "18px"
+            }
+          }
+        ]
+      });
+
+      runVerticalTimelineLayout(false);
+
+      cy.on("tap", "node", async (evt) => {
+        const nodeEle = evt.target;
+        const nodeData = nodeEle.data("raw");
+        selectedNodeId = nodeData.id;
+
+        if (pruneMode) {
+          await togglePruneSkill(nodeData.id);
+          return;
+        }
+
+        inspectNode(nodeData);
+        if (nodeData.has_children) {
+          await toggleExpandStage(nodeEle, nodeData);
+        }
+      });
+    }
+
+    async function refreshGraphInPlace(prevExpanded) {
+      // تحديث بيانات المراحل الرئيسية
+      currentPillars.forEach((p, idx) => {
+        const ele = cy.getElementById(p.id);
+        if (!ele.empty()) {
+          const st = getEffectiveStatus(p);
+          const cfg = STATUS_CONFIG[st] || STATUS_CONFIG.gap;
+          ele.data({
+            raw: p,
+            label: formatStageOrSkillLabel(p, expandedNodes.has(p.id), idx + 1),
+            bg: cfg.bg,
+            border: cfg.border,
+            text: cfg.text
+          });
+          if (selectedNodeId === p.id) inspectNode(p);
+        }
+      });
+
+      // تحديث بيانات الأبناء المفتوحين
+      for (const parentId of prevExpanded) {
+        const res = await fetch(`/api/children?node_id=${encodeURIComponent(parentId)}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            role: selectedRole,
+            courses: Array.from(selectedCourses),
+            known_skills: Array.from(knownSkills),
+            excluded_skills: Array.from(excludedSkills)
+          })
+        });
+        const data = await res.json();
+        (data.children || []).forEach(ch => {
+          const ele = cy.getElementById(ch.id);
+          if (!ele.empty()) {
+            const st = getEffectiveStatus(ch);
+            const cfg = STATUS_CONFIG[st] || STATUS_CONFIG.gap;
+            ele.data({
+              raw: ch,
+              label: formatStageOrSkillLabel(ch, expandedNodes.has(ch.id), null),
+              bg: cfg.bg,
+              border: cfg.border,
+              text: cfg.text
+            });
+            if (selectedNodeId === ch.id) inspectNode(ch);
+          }
+        });
+      }
+    }
+
+    function runVerticalTimelineLayout(animate = true) {
+      if (!cy) return;
+      cy.layout({
+        name: "dagre",
+        rankDir: "TB",
+        nodeSep: 38,
+        rankSep: 62,
+        edgeSep: 16,
+        animate,
+        animationDuration: 280,
+        fit: true,
+        padding: 45
+      }).run();
+    }
+
+    async function toggleExpandStage(nodeEle, nodeData) {
+      const nodeId = nodeData.id;
+      const stageNum = nodeEle.data("stageNum");
+
+      if (expandedNodes.has(nodeId)) {
+        collapseRecursive(nodeId);
+        nodeEle.data("label", formatStageOrSkillLabel(nodeData, false, stageNum));
+        runVerticalTimelineLayout(true);
+        return;
+      }
+
+      try {
+        const res = await fetch(`/api/children?node_id=${encodeURIComponent(nodeId)}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            role: selectedRole,
+            courses: Array.from(selectedCourses),
+            known_skills: Array.from(knownSkills),
+            excluded_skills: Array.from(excludedSkills)
+          })
+        });
+        const data = await res.json();
+        const children = data.children || [];
+        if (!children.length) return;
+
+        const addedIds = [];
+        const toAdd = [];
+
+        children.forEach(ch => {
+          addedIds.push(ch.id);
+          if (cy.getElementById(ch.id).empty()) {
+            toAdd.push(makeCyNode(ch, false, null));
+          }
+          const edgeId = `skill__${nodeId}__${ch.id}`;
+          if (cy.getElementById(edgeId).empty()) {
+            toAdd.push({ group: "edges", data: { id: edgeId, source: nodeId, target: ch.id }, classes: "skill-edge" });
+          }
+        });
+
+        cy.add(toAdd);
+        expandedNodes.add(nodeId);
+        childrenMap.set(nodeId, addedIds);
+        nodeEle.data("label", formatStageOrSkillLabel(nodeData, true, stageNum));
+        runVerticalTimelineLayout(true);
+      } catch (err) {
+        console.error("Expand failed:", err);
+      }
+    }
+
+    function collapseRecursive(parentId) {
+      const kids = childrenMap.get(parentId) || [];
+      kids.forEach(kidId => {
+        if (expandedNodes.has(kidId)) collapseRecursive(kidId);
+        const edgeEle = cy.getElementById(`skill__${parentId}__${kidId}`);
+        if (!edgeEle.empty()) cy.remove(edgeEle);
+        const kidEle = cy.getElementById(kidId);
+        if (!kidEle.empty() && kidEle.indegree() === 0) cy.remove(kidEle);
+      });
+      expandedNodes.delete(parentId);
+      childrenMap.delete(parentId);
+    }
+
+    function collapseAllStages() { buildVerticalStagesGraph(currentPillars); }
+    function cyZoom(factor) { if (cy) cy.zoom({ level: cy.zoom() * factor, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } }); }
+    function cyFit() { if (cy) cy.fit(undefined, 45); }
+
+    // ================= Inline Pruning & Node Inspector =================
+    async function togglePruneSkill(skillId) {
+      if (knownSkills.has(skillId)) {
+        knownSkills.delete(skillId);
+      } else {
+        knownSkills.add(skillId);
+        excludedSkills.delete(skillId);
+      }
+      await syncWorkspace(false);
+    }
+
+    function inspectNode(node) {
+      const st = getEffectiveStatus(node);
+      const cfg = STATUS_CONFIG[st] || STATUS_CONFIG.gap;
+      const box = document.getElementById("inspector-content");
+      const isPruned = knownSkills.has(node.id);
+
+      let coursesHtml = "";
+      if (node.covered_by && node.covered_by.length) {
+        coursesHtml += `<div class="mt-2"><span class="text-[11px] font-semibold text-slate-600 block mb-1">مُغطّاة بواسطة:</span>
+          <div class="flex flex-wrap gap-1">${node.covered_by.map(c => `<span dir="ltr" class="text-[11px] px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-200 font-medium">${escHtml(c)}</span>`).join("")}</div></div>`;
+      }
+      if (node.mandatory_courses && node.mandatory_courses.length) {
+        coursesHtml += `<div class="mt-2"><span class="text-[11px] font-semibold text-slate-600 block mb-1">مادة إجبارية قادمة:</span>
+          <div class="flex flex-wrap gap-1">${node.mandatory_courses.map(c => `<span dir="ltr" class="text-[11px] px-2 py-0.5 rounded bg-blue-50 text-blue-800 border border-blue-200 font-medium">${escHtml(c)}</span>`).join("")}</div></div>`;
+      }
+      if (node.elective_courses && node.elective_courses.length) {
+        coursesHtml += `<div class="mt-2"><span class="text-[11px] font-semibold text-slate-600 block mb-1">مادة اختيارية مقترحة:</span>
+          <div class="flex flex-wrap gap-1">${node.elective_courses.map(c => `<span dir="ltr" class="text-[11px] px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 font-medium">${escHtml(c)}</span>`).join("")}</div></div>`;
+      }
+
+      box.innerHTML = `
+        <div class="bg-white rounded-xl border border-slate-200/90 p-3.5 shadow-2xs space-y-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <h4 dir="ltr" class="text-sm font-bold text-slate-900 text-right">${escHtml(node.name)}</h4>
+            ${node.market_pct ? `<span class="shrink-0 text-[11px] font-bold px-2 py-0.5 rounded-full bg-orange-50 text-orange-700 border border-orange-200">🔥 ${node.market_pct}%</span>` : ""}
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-md border ${cfg.badgeClass}">${cfg.label}</span>
+              ${node.has_children ? `<span class="text-[11px] text-slate-500"><strong>${node.covered}/${node.total}</strong> (${node.pct}%)</span>` : ""}
+            </div>
+
+            <button data-sid="${escHtml(node.id)}" onclick="togglePruneSkill(this.dataset.sid)"
+              class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold border transition ${
+                isPruned
+                  ? "bg-emerald-600 text-white border-emerald-600 hover:bg-emerald-700"
+                  : "bg-slate-50 text-slate-700 border-slate-300 hover:border-emerald-500 hover:text-emerald-700"
+              }">
+              <span>${isPruned ? "✓ مُحدَّدة كمتقنة" : "+ أتقنها مسبقاً (Prune)"}</span>
+            </button>
+          </div>
+
+          ${coursesHtml}
+        </div>
+      `;
+    }
+
+    // ================= Persistent Market Skill Radar =================
+    function renderMarketRadar() {
+      const container = document.getElementById("market-list");
+      const gapsOnly = document.getElementById("market-gaps-only").checked;
+      let list = currentMarketSkills;
+      if (gapsOnly) {
+        list = list.filter(item => item.elements.some(el => el.uni_status === "gap" || el.uni_status === "elective_candidate"));
+      }
+      document.getElementById("market-count").textContent = list.length;
+      if (!list.length) {
+        container.innerHTML = `<div class="text-center py-8 text-xs text-slate-400">لا توجد عناصر مطابقة للفلتر الحالي.</div>`;
+        return;
+      }
+      const relBadge = { choose_one: "اختر أداة واحدة", concept_plus_tool: "مفهوم + أداة", stack: "حزمة متكاملة" };
+      container.innerHTML = list.map(item => {
+        const badgeText = item.kind !== "skill" ? (relBadge[item.relation] || item.relation) : null;
+        return `
+          <div class="rounded-xl border border-slate-200/90 bg-white p-3 hover:border-indigo-200 transition">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span dir="ltr" class="text-xs font-bold text-slate-800 text-right">${escHtml(item.name)}</span>
+              <span class="text-[11px] font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-md shrink-0">${item.pct}%</span>
+            </div>
+            <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden mb-2">
+              <div class="h-full bg-indigo-500 rounded-full" style="width: ${Math.min(100, item.pct)}%"></div>
+            </div>
+            ${badgeText ? `<div class="text-[10px] font-semibold text-slate-500 mb-1.5">${badgeText}${item.lead ? ` — ${escHtml(item.lead)}` : ""}</div>` : ""}
+            <div class="flex flex-wrap gap-1.5">
+              ${item.elements.map(el => {
+                const st = el.uni_status || "gap";
+                const cfg = STATUS_CONFIG[st] || STATUS_CONFIG.gap;
+                const isPruned = knownSkills.has(el.id);
+                return `<button data-sid="${escHtml(el.id)}" onclick="togglePruneSkill(this.dataset.sid)"
+                  title="اضغط لتعليم الأداة كمتقنة أو إلغائها"
+                  class="inline-flex items-center gap-1 text-[11px] font-medium px-2 py-0.5 rounded-md border transition hover:opacity-85 ${cfg.badgeClass}">
+                  <span>${isPruned ? "✓" : ""}</span>
+                  <span dir="ltr">${escHtml(el.name)}</span>
+                  ${el.pct ? `<span class="opacity-75 text-[10px]">(${el.pct}%)</span>` : ""}
+                </button>`;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,2165 @@
+[
+ {
+  "skill": "python",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Python",
+   "MLOPS::Python",
+   "Python",
+   "ML::Python",
+   "AIDS::Learn Python Programming Language",
+   "PY::Learn the Basics"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Python",
+    "name": "Python"
+   },
+   {
+    "node_id": "MLOPS::Python",
+    "name": "Python"
+   },
+   {
+    "node_id": "Python",
+    "name": "Python"
+   },
+   {
+    "node_id": "ML::Python",
+    "name": "Python"
+   },
+   {
+    "node_id": "AIDS::Learn Python Programming Language",
+    "name": "Learn Python Programming Language"
+   },
+   {
+    "node_id": "PY::Learn the Basics",
+    "name": "Learn the Basics"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "r",
+  "kind": "option",
+  "matched_node_ids": [
+   "R Programming"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "R Programming",
+    "name": "R Programming"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "agentic ai",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::AI Agents",
+   "AI Agents",
+   "AGENTS::What are AI Agents?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::AI Agents",
+    "name": "AI Agents"
+   },
+   {
+    "node_id": "AI Agents",
+    "name": "AI Agents"
+   },
+   {
+    "node_id": "AGENTS::What are AI Agents?",
+    "name": "What are AI Agents?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "ai agents",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::AI Agents",
+   "AI Agents",
+   "AGENTS::What are AI Agents?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::AI Agents",
+    "name": "AI Agents"
+   },
+   {
+    "node_id": "AI Agents",
+    "name": "AI Agents"
+   },
+   {
+    "node_id": "AGENTS::What are AI Agents?",
+    "name": "What are AI Agents?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "agentic workflows",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::AI Agents",
+   "AI Agents",
+   "AGENTS::What are AI Agents?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::AI Agents",
+    "name": "AI Agents"
+   },
+   {
+    "node_id": "AI Agents",
+    "name": "AI Agents"
+   },
+   {
+    "node_id": "AGENTS::What are AI Agents?",
+    "name": "What are AI Agents?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "multi-agent systems",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Multi-agents",
+   "AGENTS::Multi-Agents"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Multi-agents",
+    "name": "Multi-agents"
+   },
+   {
+    "node_id": "AGENTS::Multi-Agents",
+    "name": "Multi-Agents"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "tool calling",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Tools & Function Calling"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Tools & Function Calling",
+    "name": "Tools & Function Calling"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "model context protocol",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Model Context Protocol (MCP)",
+   "AGENTS::Model Context Protocol (MCP)"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Model Context Protocol (MCP)",
+    "name": "Model Context Protocol (MCP)"
+   },
+   {
+    "node_id": "AGENTS::Model Context Protocol (MCP)",
+    "name": "Model Context Protocol (MCP)"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "LangChain/LangGraph",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::Langchain",
+   "AGENTS::LangChain",
+   "AGENTS::LangGraph"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Langchain",
+    "name": "Langchain"
+   },
+   {
+    "node_id": "AGENTS::LangChain",
+    "name": "LangChain"
+   },
+   {
+    "node_id": "AGENTS::LangGraph",
+    "name": "LangGraph"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "LlamaIndex",
+  "kind": "option",
+  "matched_node_ids": [
+   "AGENTS::LlamaIndex",
+   "AIENG::Llama Index"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AGENTS::LlamaIndex",
+    "name": "LlamaIndex"
+   },
+   {
+    "node_id": "AIENG::Llama Index",
+    "name": "Llama Index"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "CrewAI",
+  "kind": "option",
+  "matched_node_ids": [
+   "AGENTS::CrewAI"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AGENTS::CrewAI",
+    "name": "CrewAI"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Semantic Kernel",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "AutoGen",
+  "kind": "option",
+  "matched_node_ids": [
+   "AGENTS::AutoGen"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AGENTS::AutoGen",
+    "name": "AutoGen"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "large language models",
+  "kind": "solo",
+  "matched_node_ids": [
+   "AIENG::Large Language Model (LLM)",
+   "AGENTS::LLM Fundamentals"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Large Language Model (LLM)",
+    "name": "Large Language Model (LLM)"
+   },
+   {
+    "node_id": "AGENTS::LLM Fundamentals",
+    "name": "LLM Fundamentals"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Azure",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Azure",
+   "MLOPS::AWS / Azure / GCP"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Azure",
+    "name": "Azure"
+   },
+   {
+    "node_id": "MLOPS::AWS / Azure / GCP",
+    "name": "AWS / Azure / GCP"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "AWS",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::AWS",
+   "MLOPS::AWS / Azure / GCP"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::AWS",
+    "name": "AWS"
+   },
+   {
+    "node_id": "MLOPS::AWS / Azure / GCP",
+    "name": "AWS / Azure / GCP"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "GCP",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Google Cloud",
+   "MLOPS::AWS / Azure / GCP"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Google Cloud",
+    "name": "Google Cloud"
+   },
+   {
+    "node_id": "MLOPS::AWS / Azure / GCP",
+    "name": "AWS / Azure / GCP"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "retrieval-augmented generation",
+  "kind": "solo",
+  "matched_node_ids": [
+   "AIENG::RAG",
+   "AIENG::RAGs",
+   "AIENG::What are RAGs?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::RAG",
+    "name": "RAG"
+   },
+   {
+    "node_id": "AIENG::RAGs",
+    "name": "RAGs"
+   },
+   {
+    "node_id": "AIENG::What are RAGs?",
+    "name": "What are RAGs?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "deep learning",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIDS::Deep Learning",
+   "MLOPS::Deep Learning",
+   "ML::Deep Learning"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIDS::Deep Learning",
+    "name": "Deep Learning"
+   },
+   {
+    "node_id": "MLOPS::Deep Learning",
+    "name": "Deep Learning"
+   },
+   {
+    "node_id": "ML::Deep Learning",
+    "name": "Deep Learning"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "PyTorch",
+  "kind": "option",
+  "matched_node_ids": [
+   "DA::Pytorch",
+   "MLOPS::PyTorch",
+   "ML::PyTorch"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Pytorch",
+    "name": "Pytorch"
+   },
+   {
+    "node_id": "MLOPS::PyTorch",
+    "name": "PyTorch"
+   },
+   {
+    "node_id": "ML::PyTorch",
+    "name": "PyTorch"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "TensorFlow/Keras",
+  "kind": "option",
+  "matched_node_ids": [
+   "DA::Tensorflow",
+   "MLOPS::TensorFlow",
+   "ML::TensorFlow",
+   "ML::Keras"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Tensorflow",
+    "name": "Tensorflow"
+   },
+   {
+    "node_id": "MLOPS::TensorFlow",
+    "name": "TensorFlow"
+   },
+   {
+    "node_id": "ML::TensorFlow",
+    "name": "TensorFlow"
+   },
+   {
+    "node_id": "ML::Keras",
+    "name": "Keras"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "ci/cd",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::CI/CD",
+   "MLOPS::CI/CD",
+   "AIDS::Deployment Models, CI/CD"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::CI/CD",
+    "name": "CI/CD"
+   },
+   {
+    "node_id": "MLOPS::CI/CD",
+    "name": "CI/CD"
+   },
+   {
+    "node_id": "AIDS::Deployment Models, CI/CD",
+    "name": "Deployment Models, CI/CD"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "docker",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::Docker",
+   "MLOPS::Docker",
+   "LINUX::Docker",
+   "Docker"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Docker",
+    "name": "Docker"
+   },
+   {
+    "node_id": "MLOPS::Docker",
+    "name": "Docker"
+   },
+   {
+    "node_id": "LINUX::Docker",
+    "name": "Docker"
+   },
+   {
+    "node_id": "Docker",
+    "name": "Docker"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "machine learning",
+  "kind": "solo",
+  "matched_node_ids": [
+   "AIDS::Machine Learning",
+   "DA::Machine Learning",
+   "MLOPS::Machine Learning",
+   "RLANG::Machine Learning",
+   "Machine Learning",
+   "ML::Machine Learning",
+   "ML::What is Machine Learning?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIDS::Machine Learning",
+    "name": "Machine Learning"
+   },
+   {
+    "node_id": "DA::Machine Learning",
+    "name": "Machine Learning"
+   },
+   {
+    "node_id": "MLOPS::Machine Learning",
+    "name": "Machine Learning"
+   },
+   {
+    "node_id": "RLANG::Machine Learning",
+    "name": "Machine Learning"
+   },
+   {
+    "node_id": "Machine Learning",
+    "name": "Machine Learning"
+   },
+   {
+    "node_id": "ML::Machine Learning",
+    "name": "Machine Learning"
+   },
+   {
+    "node_id": "ML::What is Machine Learning?",
+    "name": "What is Machine Learning?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "vector database",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Vector Database",
+   "AIENG::Vector Databases",
+   "AIENG::Embeddings & Vector Databases"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Vector Database",
+    "name": "Vector Database"
+   },
+   {
+    "node_id": "AIENG::Vector Databases",
+    "name": "Vector Databases"
+   },
+   {
+    "node_id": "AIENG::Embeddings & Vector Databases",
+    "name": "Embeddings & Vector Databases"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "embeddings",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Embeddings",
+   "ML::Embeddings",
+   "AIENG::What are Embeddings"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Embeddings",
+    "name": "Embeddings"
+   },
+   {
+    "node_id": "ML::Embeddings",
+    "name": "Embeddings"
+   },
+   {
+    "node_id": "AIENG::What are Embeddings",
+    "name": "What are Embeddings"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "vector search",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Implementing Vector Search",
+   "AGENTS::Embeddings and Vector Search"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Implementing Vector Search",
+    "name": "Implementing Vector Search"
+   },
+   {
+    "node_id": "AGENTS::Embeddings and Vector Search",
+    "name": "Embeddings and Vector Search"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "semantic search",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Semantic Search"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Semantic Search",
+    "name": "Semantic Search"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "retrieval",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::Retrieval Process"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Retrieval Process",
+    "name": "Retrieval Process"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Pinecone",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::Pinecone"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Pinecone",
+    "name": "Pinecone"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Weaviate",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::Weaviate"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Weaviate",
+    "name": "Weaviate"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "pgvector",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Milvus",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "FAISS",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::FAISS"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::FAISS",
+    "name": "FAISS"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "rest apis",
+  "kind": "concept",
+  "matched_node_ids": [
+   "APID::RESTful APIs",
+   "APID::Building JSON / RESTful APIs"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "APID::RESTful APIs",
+    "name": "RESTful APIs"
+   },
+   {
+    "node_id": "APID::Building JSON / RESTful APIs",
+    "name": "Building JSON / RESTful APIs"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "FastAPI",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Flask",
+  "kind": "option",
+  "matched_node_ids": [
+   "PY::Flask"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PY::Flask",
+    "name": "Flask"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "sql",
+  "kind": "solo",
+  "matched_node_ids": [
+   "SQL",
+   "MLOPS::SQL",
+   "AIDS::Learn SQL",
+   "DE::Learn SQL"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "SQL",
+    "name": "SQL"
+   },
+   {
+    "node_id": "MLOPS::SQL",
+    "name": "SQL"
+   },
+   {
+    "node_id": "AIDS::Learn SQL",
+    "name": "Learn SQL"
+   },
+   {
+    "node_id": "DE::Learn SQL",
+    "name": "Learn SQL"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "prompt engineering",
+  "kind": "solo",
+  "matched_node_ids": [
+   "AIENG::Prompt Engineering",
+   "AGENTS::Prompt Engineering",
+   "AGENTS::What is Prompt Engineering"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Prompt Engineering",
+    "name": "Prompt Engineering"
+   },
+   {
+    "node_id": "AGENTS::Prompt Engineering",
+    "name": "Prompt Engineering"
+   },
+   {
+    "node_id": "AGENTS::What is Prompt Engineering",
+    "name": "What is Prompt Engineering"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "mlops",
+  "kind": "solo",
+  "matched_node_ids": [
+   "AIDS::MLOps",
+   "MLOps",
+   "MLOPS::What is MLOps?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIDS::MLOps",
+    "name": "MLOps"
+   },
+   {
+    "node_id": "MLOps",
+    "name": "MLOps"
+   },
+   {
+    "node_id": "MLOPS::What is MLOps?",
+    "name": "What is MLOps?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "kubernetes",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::Kubernetes",
+   "MLOPS::Kubernetes",
+   "Kubernetes",
+   "DOCKER::Kubernetes"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Kubernetes",
+    "name": "Kubernetes"
+   },
+   {
+    "node_id": "MLOPS::Kubernetes",
+    "name": "Kubernetes"
+   },
+   {
+    "node_id": "Kubernetes",
+    "name": "Kubernetes"
+   },
+   {
+    "node_id": "DOCKER::Kubernetes",
+    "name": "Kubernetes"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "llm apis",
+  "kind": "concept",
+  "matched_node_ids": [
+   "AIENG::APIs & SDKs"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::APIs & SDKs",
+    "name": "APIs & SDKs"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "OpenAI",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::OpenAI (GPT, o-series)"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::OpenAI (GPT, o-series)",
+    "name": "OpenAI (GPT, o-series)"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Claude",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::Anthropic Claude"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Anthropic Claude",
+    "name": "Anthropic Claude"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Gemini",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::Google Gemini"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Google Gemini",
+    "name": "Google Gemini"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "git",
+  "kind": "solo",
+  "matched_node_ids": [
+   "MLOPS::Git",
+   "DE::Git and GitHub",
+   "Git and GitHub"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "MLOPS::Git",
+    "name": "Git"
+   },
+   {
+    "node_id": "DE::Git and GitHub",
+    "name": "Git and GitHub"
+   },
+   {
+    "node_id": "Git and GitHub",
+    "name": "Git and GitHub"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "apis",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DA::APIs",
+   "DE::APIs",
+   "PBI::APIs",
+   "RLANG::APIs",
+   "ML::APIs"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::APIs",
+    "name": "APIs"
+   },
+   {
+    "node_id": "DE::APIs",
+    "name": "APIs"
+   },
+   {
+    "node_id": "PBI::APIs",
+    "name": "APIs"
+   },
+   {
+    "node_id": "RLANG::APIs",
+    "name": "APIs"
+   },
+   {
+    "node_id": "ML::APIs",
+    "name": "APIs"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "api integration",
+  "kind": "stack",
+  "matched_node_ids": [
+   "APID::API Integration Patterns"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "APID::API Integration Patterns",
+    "name": "API Integration Patterns"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "webhooks",
+  "kind": "stack",
+  "matched_node_ids": [
+   "APID::Webhooks vs Polling"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "APID::Webhooks vs Polling",
+    "name": "Webhooks vs Polling"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "scikit-learn",
+  "kind": "solo",
+  "matched_node_ids": [
+   "MLOPS::Scikit-learn",
+   "ML::Scikit-learn"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "MLOPS::Scikit-learn",
+    "name": "Scikit-learn"
+   },
+   {
+    "node_id": "ML::Scikit-learn",
+    "name": "Scikit-learn"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "computer vision",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "natural language processing",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DA::Natural Language Processing",
+   "ML::Natural Language Processing"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Natural Language Processing",
+    "name": "Natural Language Processing"
+   },
+   {
+    "node_id": "ML::Natural Language Processing",
+    "name": "Natural Language Processing"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "postgresql",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::PostgreSQL"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::PostgreSQL",
+    "name": "PostgreSQL"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "hugging face",
+  "kind": "stack",
+  "matched_node_ids": [
+   "AIENG::Hugging Face"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Hugging Face",
+    "name": "Hugging Face"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "transformers",
+  "kind": "stack",
+  "matched_node_ids": [
+   "ML::Transformers"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "ML::Transformers",
+    "name": "Transformers"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "vllm",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "ollama",
+  "kind": "option",
+  "matched_node_ids": [
+   "AIENG::Ollama"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIENG::Ollama",
+    "name": "Ollama"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "tensorrt",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data visualization",
+  "kind": "concept",
+  "matched_node_ids": [
+   "PBI::Data Visualization",
+   "RLANG::Data Visualization"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Data Visualization",
+    "name": "Data Visualization"
+   },
+   {
+    "node_id": "RLANG::Data Visualization",
+    "name": "Data Visualization"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "business intelligence",
+  "kind": "concept",
+  "matched_node_ids": [
+   "DE::Business Intelligence"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Business Intelligence",
+    "name": "Business Intelligence"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "bi tools",
+  "kind": "concept",
+  "matched_node_ids": [
+   "DE::BI Tools"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::BI Tools",
+    "name": "BI Tools"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "dashboard creation",
+  "kind": "concept",
+  "matched_node_ids": [
+   "PBI::Dashboards vs Reports"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Dashboards vs Reports",
+    "name": "Dashboards vs Reports"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "dashboard development",
+  "kind": "concept",
+  "matched_node_ids": [
+   "PBI::Dashboards vs Reports"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Dashboards vs Reports",
+    "name": "Dashboards vs Reports"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Power BI",
+  "kind": "option",
+  "matched_node_ids": [
+   "Power BI",
+   "DE::Microsoft Power BI",
+   "PBI::Power BI Ecosystem"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "Power BI",
+    "name": "Power BI"
+   },
+   {
+    "node_id": "DE::Microsoft Power BI",
+    "name": "Microsoft Power BI"
+   },
+   {
+    "node_id": "PBI::Power BI Ecosystem",
+    "name": "Power BI Ecosystem"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Tableau",
+  "kind": "option",
+  "matched_node_ids": [
+   "DA::Tableau"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Tableau",
+    "name": "Tableau"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Looker",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Looker"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Looker",
+    "name": "Looker"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Metabase",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Superset",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Excel",
+  "kind": "option",
+  "matched_node_ids": [
+   "DA::Analysis / Reporting with Excel"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Analysis / Reporting with Excel",
+    "name": "Analysis / Reporting with Excel"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Google Sheets",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data modeling",
+  "kind": "stack",
+  "matched_node_ids": [
+   "PBI::Data Modeling",
+   "PBI::Schema Design"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Data Modeling",
+    "name": "Data Modeling"
+   },
+   {
+    "node_id": "PBI::Schema Design",
+    "name": "Schema Design"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "dimensional modeling",
+  "kind": "stack",
+  "matched_node_ids": [
+   "PBI::Facts & Dimensions",
+   "DE::Star vs Snowflake Schema",
+   "PBI::Star vs Snowflake Schema",
+   "DE::Slowly Changing Dimension - SCD"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Facts & Dimensions",
+    "name": "Facts & Dimensions"
+   },
+   {
+    "node_id": "DE::Star vs Snowflake Schema",
+    "name": "Star vs Snowflake Schema"
+   },
+   {
+    "node_id": "PBI::Star vs Snowflake Schema",
+    "name": "Star vs Snowflake Schema"
+   },
+   {
+    "node_id": "DE::Slowly Changing Dimension - SCD",
+    "name": "Slowly Changing Dimension - SCD"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "data architecture",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::Data Warehousing Architectures",
+   "DE::Other Data Architectures"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Warehousing Architectures",
+    "name": "Data Warehousing Architectures"
+   },
+   {
+    "node_id": "DE::Other Data Architectures",
+    "name": "Other Data Architectures"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "etl",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::ETL Process"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::ETL Process",
+    "name": "ETL Process"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "elt",
+  "kind": "stack",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data integration",
+  "kind": "stack",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data pipeline",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::Data Pipelines",
+   "MLOPS::Data Pipelines",
+   "DE::Data Pipeline Tools"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Pipelines",
+    "name": "Data Pipelines"
+   },
+   {
+    "node_id": "MLOPS::Data Pipelines",
+    "name": "Data Pipelines"
+   },
+   {
+    "node_id": "DE::Data Pipeline Tools",
+    "name": "Data Pipeline Tools"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "powerpoint",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data warehouse",
+  "kind": "concept",
+  "matched_node_ids": [
+   "DE::Data Warehouse",
+   "DE::What is Data Warehouse?"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Warehouse",
+    "name": "Data Warehouse"
+   },
+   {
+    "node_id": "DE::What is Data Warehouse?",
+    "name": "What is Data Warehouse?"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "data governance",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::Data Governance"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Governance",
+    "name": "Data Governance"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "alteryx",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "power automate",
+  "kind": "solo",
+  "matched_node_ids": [
+   "PBI::Power Automate"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Power Automate",
+    "name": "Power Automate"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "statistical analysis",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DA::Statistical Analysis",
+   "RLANG::Statistical Analysis"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Statistical Analysis",
+    "name": "Statistical Analysis"
+   },
+   {
+    "node_id": "RLANG::Statistical Analysis",
+    "name": "Statistical Analysis"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "a/b testing",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::A/B Testing",
+   "AIDS::AB Testing"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::A/B Testing",
+    "name": "A/B Testing"
+   },
+   {
+    "node_id": "AIDS::AB Testing",
+    "name": "AB Testing"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "sql server",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data quality",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::Data Quality"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Quality",
+    "name": "Data Quality"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "generative ai",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Databricks",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Databricks Delta Lake"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Databricks Delta Lake",
+    "name": "Databricks Delta Lake"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "copilot",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "chatgpt",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "big data",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DA::Big Data Concepts",
+   "DA::Big Data Technologies"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Big Data Concepts",
+    "name": "Big Data Concepts"
+   },
+   {
+    "node_id": "DA::Big Data Technologies",
+    "name": "Big Data Technologies"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "data lake",
+  "kind": "concept",
+  "matched_node_ids": [
+   "DE::Data Lake"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Lake",
+    "name": "Data Lake"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "lakehouse",
+  "kind": "concept",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Microsoft Fabric",
+  "kind": "option",
+  "matched_node_ids": [
+   "PBI::Microsoft Fabric"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "PBI::Microsoft Fabric",
+    "name": "Microsoft Fabric"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "BigQuery",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Google BigQuery"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Google BigQuery",
+    "name": "Google BigQuery"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Snowflake",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Snowflake"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Snowflake",
+    "name": "Snowflake"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Redshift",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Amazon Redshift"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Amazon Redshift",
+    "name": "Amazon Redshift"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Azure Synapse",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Airflow",
+  "kind": "option",
+  "matched_node_ids": [
+   "MLOPS::Airflow",
+   "DE::Apache Airflow"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "MLOPS::Airflow",
+    "name": "Airflow"
+   },
+   {
+    "node_id": "DE::Apache Airflow",
+    "name": "Apache Airflow"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Azure Data Factory",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Data Factory (ETL)"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Factory (ETL)",
+    "name": "Data Factory (ETL)"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "AWS Glue",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Glue (ETL)"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Glue (ETL)",
+    "name": "Glue (ETL)"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Dagster",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "Prefect",
+  "kind": "option",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data lineage",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::Data Lineage",
+   "MLOPS::Data Lineage"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Data Lineage",
+    "name": "Data Lineage"
+   },
+   {
+    "node_id": "MLOPS::Data Lineage",
+    "name": "Data Lineage"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "metadata management",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DE::Metadata Management"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Metadata Management",
+    "name": "Metadata Management"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "master data management",
+  "kind": "stack",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "data anonymization",
+  "kind": "stack",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "database administration",
+  "kind": "concept",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "database optimization",
+  "kind": "concept",
+  "matched_node_ids": [
+   "SQL::Performance Optimization"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "SQL::Performance Optimization",
+    "name": "Performance Optimization"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "database security best practices",
+  "kind": "concept",
+  "matched_node_ids": [
+   "SQL::DB Security Best Practices"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "SQL::DB Security Best Practices",
+    "name": "DB Security Best Practices"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "Oracle",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::Oracle"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Oracle",
+    "name": "Oracle"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "MySQL",
+  "kind": "option",
+  "matched_node_ids": [
+   "DE::MySQL"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::MySQL",
+    "name": "MySQL"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "spark",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DA::Spark",
+   "MLOPS::Spark",
+   "DE::Apache Spark"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Spark",
+    "name": "Spark"
+   },
+   {
+    "node_id": "MLOPS::Spark",
+    "name": "Spark"
+   },
+   {
+    "node_id": "DE::Apache Spark",
+    "name": "Apache Spark"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "kafka",
+  "kind": "solo",
+  "matched_node_ids": [
+   "MLOPS::Kafka",
+   "APID::Kafka",
+   "DE::Apache Kafka"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "MLOPS::Kafka",
+    "name": "Kafka"
+   },
+   {
+    "node_id": "APID::Kafka",
+    "name": "Kafka"
+   },
+   {
+    "node_id": "DE::Apache Kafka",
+    "name": "Apache Kafka"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "dbt",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::dbt"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::dbt",
+    "name": "dbt"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "hadoop",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DA::Hadoop",
+   "DE::Hadoop Ecosystem"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Hadoop",
+    "name": "Hadoop"
+   },
+   {
+    "node_id": "DE::Hadoop Ecosystem",
+    "name": "Hadoop Ecosystem"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "terraform",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::Terraform",
+   "MLOPS::Terraform"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Terraform",
+    "name": "Terraform"
+   },
+   {
+    "node_id": "MLOPS::Terraform",
+    "name": "Terraform"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "informatica",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "java",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::Java"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Java",
+    "name": "Java"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "scala",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::Scala"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::Scala",
+    "name": "Scala"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "hive",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "azure devops",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "azure data lake storage",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "nosql",
+  "kind": "solo",
+  "matched_node_ids": [
+   "DE::NoSQL Databsases"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DE::NoSQL Databsases",
+    "name": "NoSQL Databsases"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "statistical modeling",
+  "kind": "stack",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "statistics",
+  "kind": "stack",
+  "matched_node_ids": [
+   "AIDS::Statistics",
+   "ML::Statistics"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIDS::Statistics",
+    "name": "Statistics"
+   },
+   {
+    "node_id": "ML::Statistics",
+    "name": "Statistics"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "causal inference",
+  "kind": "stack",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "regression",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DA::Regression",
+   "ML::Regression"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Regression",
+    "name": "Regression"
+   },
+   {
+    "node_id": "ML::Regression",
+    "name": "Regression"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "statistical significance testing",
+  "kind": "stack",
+  "matched_node_ids": [
+   "AIDS::Hypothesis Testing",
+   "DA::Hypothesis Testing",
+   "RLANG::Hypothesis Testing"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "AIDS::Hypothesis Testing",
+    "name": "Hypothesis Testing"
+   },
+   {
+    "node_id": "DA::Hypothesis Testing",
+    "name": "Hypothesis Testing"
+   },
+   {
+    "node_id": "RLANG::Hypothesis Testing",
+    "name": "Hypothesis Testing"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "bayesian inference",
+  "kind": "stack",
+  "matched_node_ids": [
+   "ML::Bayes Theorem"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "ML::Bayes Theorem",
+    "name": "Bayes Theorem"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "predictive modeling",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DA::Predictive Analytics"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Predictive Analytics",
+    "name": "Predictive Analytics"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "predictive analytics",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DA::Predictive Analytics"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Predictive Analytics",
+    "name": "Predictive Analytics"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "forecasting",
+  "kind": "stack",
+  "matched_node_ids": [
+   "RLANG::Time Series Analysis"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "RLANG::Time Series Analysis",
+    "name": "Time Series Analysis"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "pandas",
+  "kind": "stack",
+  "matched_node_ids": [
+   "DA::Pandas",
+   "ML::Pandas"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "DA::Pandas",
+    "name": "Pandas"
+   },
+   {
+    "node_id": "ML::Pandas",
+    "name": "Pandas"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "numpy",
+  "kind": "stack",
+  "matched_node_ids": [
+   "ML::Numpy"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "ML::Numpy",
+    "name": "Numpy"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "data mining",
+  "kind": "solo",
+  "matched_node_ids": [],
+  "matched_nodes": [],
+  "status": "none"
+ },
+ {
+  "skill": "model validation",
+  "kind": "solo",
+  "matched_node_ids": [
+   "ML::Validation Techniques"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "ML::Validation Techniques",
+    "name": "Validation Techniques"
+   }
+  ],
+  "status": "mapped"
+ },
+ {
+  "skill": "classification",
+  "kind": "solo",
+  "matched_node_ids": [
+   "ML::Classification"
+  ],
+  "matched_nodes": [
+   {
+    "node_id": "ML::Classification",
+    "name": "Classification"
+   }
+  ],
+  "status": "mapped"
+ }
+]

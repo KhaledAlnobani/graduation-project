@@ -1,0 +1,613 @@
+role,name,kind,relation,jobs,pct,head_pct,concept_pct,lead,margin_pp,tier,concept,children,llm_note,track
+DATA_SCIENCE,Data Programming (Python / R),group,choose_one,118,69.8,67.5,,Python,34.9,clear,,Python (67.5%) | R (32.5%),Category demand (union): 69.8% of jobs. Pick one option to start. Python is the clear market leader (+34.9 pp over #2). Direct individual coverage: [Python (67.5%) | R (32.5%)]. Do not claim a single tool covers the full union percentage.,core
+DATA_SCIENCE,sql,skill,solo,79,46.7,46.7,,,,,,,Standalone skill requested directly in 46.7% of jobs.,core
+DATA_SCIENCE,Statistics & Inference,group,stack,68,40.2,12.4,,,,,,a/b testing (12.4%) | statistical analysis (9.5%) | statistical modeling (8.9%) | regression (8.3%) | statistics (5.3%) | causal inference (4.1%) | bayesian inference (2.4%) | statistical significance testing (1.8%),"Category demand (union): 40.2% of jobs. These are complementary components, not alternatives. Direct individual coverage: [a/b testing (12.4%) | statistical analysis (9.5%) | statistical modeling (8.9%) | regression (8.3%) | statistics (5.3%) | causal inference (4.1%) | bayesian inference (2.4%) | statistical significance testing (1.8%)]. Do not claim a single tool covers the full union percentage.",core
+DATA_SCIENCE,machine learning,skill,solo,65,38.5,38.5,,,,,,,Standalone skill requested directly in 38.5% of jobs.,core
+DATA_SCIENCE,BI & Visualization,group,concept_plus_tool,50,29.6,18.3,8.3,Power BI,1.8,close,data visualization (7.7%) | bi tools (0.6%) | business intelligence (0.6%),Power BI (18.3%) | Tableau (16.6%) | Superset (1.8%) | Looker (1.2%) | Metabase (0.0%),Category demand (union): 29.6% of jobs. Learn the core concept and pick one tool. Top options are close (margin 1.8 pp); choose based on preference. Core concepts: [data visualization (7.7%) | bi tools (0.6%) | business intelligence (0.6%)]. Direct individual coverage: [Power BI (18.3%) | Tableau (16.6%) | Superset (1.8%) | Looker (1.2%) | Metabase (0.0%)]. Do not claim a single tool covers the full union percentage.,core
+DATA_SCIENCE,Predictive Modeling,group,stack,46,27.2,12.4,,,,,,predictive modeling (12.4%) | forecasting (11.2%) | predictive analytics (8.3%),"Category demand (union): 27.2% of jobs. These are complementary components, not alternatives. Direct individual coverage: [predictive modeling (12.4%) | forecasting (11.2%) | predictive analytics (8.3%)]. Do not claim a single tool covers the full union percentage.",core
+DATA_SCIENCE,Cloud Platforms (Data),group,choose_one,24,14.2,9.5,,AWS,1.2,close,,AWS (9.5%) | GCP (8.3%) | Azure (7.1%),Category demand (union): 14.2% of jobs. Pick one option to start. Top options are close (margin 1.2 pp); choose based on preference. Direct individual coverage: [AWS (9.5%) | GCP (8.3%) | Azure (7.1%)]. Do not claim a single tool covers the full union percentage.,core
+DATA_SCIENCE,Python Data Libraries,group,stack,23,13.6,11.2,,,,,,scikit-learn (11.2%) | pandas (10.7%) | numpy (8.9%),"Category demand (union): 13.6% of jobs. These are complementary components, not alternatives. Direct individual coverage: [scikit-learn (11.2%) | pandas (10.7%) | numpy (8.9%)]. Do not claim a single tool covers the full union percentage.",core
+DATA_SCIENCE,Deep Learning & Frameworks,group,concept_plus_tool,20,11.8,6.5,6.5,TensorFlow/Keras,0.6,close,deep learning (6.5%),TensorFlow/Keras (5.9%) | PyTorch (5.3%),Category demand (union): 11.8% of jobs. Learn the core concept and pick one tool. Top options are close (margin 0.6 pp); choose based on preference. Core concepts: [deep learning (6.5%)]. Direct individual coverage: [TensorFlow/Keras (5.9%) | PyTorch (5.3%)]. Do not claim a single tool covers the full union percentage.,core
+DATA_SCIENCE,sas,skill,solo,15,8.9,8.9,,,,,,,Standalone skill requested directly in 8.9% of jobs.,legacy_stats_tools
+DATA_SCIENCE,large language models,skill,solo,14,8.3,8.3,,,,,,,Standalone skill requested directly in 8.3% of jobs.,core
+DATA_SCIENCE,excel,skill,solo,12,7.1,7.1,,,,,,,Standalone skill requested directly in 7.1% of jobs.,core
+DATA_SCIENCE,natural language processing,skill,solo,11,6.5,6.5,,,,,,,Standalone skill requested directly in 6.5% of jobs.,core
+DATA_SCIENCE,model validation,skill,solo,11,6.5,6.5,,,,,,,Standalone skill requested directly in 6.5% of jobs.,core
+DATA_SCIENCE,spark,skill,solo,10,5.9,5.9,,,,,,,Standalone skill requested directly in 5.9% of jobs.,core
+DATA_SCIENCE,classification,skill,solo,10,5.9,5.9,,,,,,,Standalone skill requested directly in 5.9% of jobs.,core
+DATA_SCIENCE,data mining,skill,solo,10,5.9,5.9,,,,,,,Standalone skill requested directly in 5.9% of jobs.,core
+DATA_SCIENCE,model evaluation,skill,solo,9,5.3,5.3,,,,,,,Standalone skill requested directly in 5.3% of jobs.,core
+DATA_SCIENCE,hypothesis testing,skill,solo,9,5.3,5.3,,,,,,,Standalone skill requested directly in 5.3% of jobs.,core
+DATA_SCIENCE,c++,skill,solo,8,4.7,4.7,,,,,,,Standalone skill requested directly in 4.7% of jobs.,jvm_languages
+DATA_SCIENCE,databricks,skill,solo,8,4.7,4.7,,,,,,,Standalone skill requested directly in 4.7% of jobs.,core
+DATA_SCIENCE,data modeling,skill,solo,8,4.7,4.7,,,,,,,Standalone skill requested directly in 4.7% of jobs.,core
+DATA_SCIENCE,clustering,skill,solo,8,4.7,4.7,,,,,,,Standalone skill requested directly in 4.7% of jobs.,core
+DATA_SCIENCE,git,skill,solo,7,4.1,4.1,,,,,,,Standalone skill requested directly in 4.1% of jobs.,core
+DATA_SCIENCE,data pipeline,skill,solo,7,4.1,4.1,,,,,,,Standalone skill requested directly in 4.1% of jobs.,core
+DATA_SCIENCE,stress testing,skill,solo,7,4.1,4.1,,,,,,,Standalone skill requested directly in 4.1% of jobs.,core
+DATA_SCIENCE,optimization,skill,solo,7,4.1,4.1,,,,,,,Standalone skill requested directly in 4.1% of jobs.,core
+DATA_SCIENCE,spss,skill,solo,6,3.6,3.6,,,,,,,Standalone skill requested directly in 3.6% of jobs.,legacy_stats_tools
+DATA_SCIENCE,matplotlib,skill,solo,6,3.6,3.6,,,,,,,Standalone skill requested directly in 3.6% of jobs.,core
+DATA_SCIENCE,data quality,skill,solo,6,3.6,3.6,,,,,,,Standalone skill requested directly in 3.6% of jobs.,core
+DATA_SCIENCE,stata,skill,solo,6,3.6,3.6,,,,,,,Standalone skill requested directly in 3.6% of jobs.,legacy_stats_tools
+DATA_SCIENCE,feature engineering,skill,solo,6,3.6,3.6,,,,,,,Standalone skill requested directly in 3.6% of jobs.,core
+DATA_SCIENCE,mlops,skill,solo,5,3.0,3.0,,,,,,,Standalone skill requested directly in 3.0% of jobs.,core
+DATA_SCIENCE,apis,skill,solo,5,3.0,3.0,,,,,,,Standalone skill requested directly in 3.0% of jobs.,core
+DATA_SCIENCE,xgboost,skill,solo,5,3.0,3.0,,,,,,,Standalone skill requested directly in 3.0% of jobs.,core
+DATA_SCIENCE,data lake,skill,solo,5,3.0,3.0,,,,,,,Standalone skill requested directly in 3.0% of jobs.,core
+DATA_SCIENCE,snowflake,skill,solo,5,3.0,3.0,,,,,,,Standalone skill requested directly in 3.0% of jobs.,core
+DATA_SCIENCE,jupyter,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,anomaly detection,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,experimental design,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,propensity modeling,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,statistical methods,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,data-driven decision making,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,scenario analysis,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,qgis,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,complex data analysis,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,vba,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,data analysis,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,quantitative modeling,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,hadoop,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,high-performance computing,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,data engineering,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,redshift,skill,solo,4,2.4,2.4,,,,,,,Standalone skill requested directly in 2.4% of jobs.,core
+DATA_SCIENCE,uplift modeling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,data science troubleshooting,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,jira,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,confidence intervals,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,image processing,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,gis,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,credit risk modeling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,portfolio analytics,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,agentic ai,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,github,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,probability,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,lightgbm,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,data science workflows,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,retrieval-augmented generation,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,data governance,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,backtesting,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,risk modeling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,disc profiling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,financial modeling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,sampling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,matlab,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,time-series analysis,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,feature selection,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,data science algorithms,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,customer lifetime value modeling,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,streamlit,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,colab,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,computer vision,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,segmentation,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,geospatial analysis,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,quantitative analysis,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,customer segmentation,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,fraud detection,skill,solo,3,1.8,1.8,,,,,,,Standalone skill requested directly in 1.8% of jobs.,core
+DATA_SCIENCE,gradient boosting,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,numerical methods,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,sequencing quality control,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,genotype-phenotype association,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,variant calling,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,data cleaning,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,azure devops,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,bioinformatics,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,llm-based tools,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,incrementality testing,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,time series analysis,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,simulation,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,factset,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,performance attribution,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,bloomberg,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,statistical modelling,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,linkedin,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,psychometric assessment,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,ai hiring tools,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,ai tools,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,responsible ai,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,drift detection,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,identity resolution,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,sap,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,entity resolution,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,calibration,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,geospatial analytics,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,sensitivity analysis,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,oracle,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,test & learn®,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,arcgis,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,survey design,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,kobotoolbox,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,data lineage,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,next-best-action,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,game theory,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,scipy,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,statistical forecasting,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,liquidity risk,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,tree-based methods,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,humind,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,network analysis,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,java,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,jvm_languages
+DATA_SCIENCE,r package development,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,indesign,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,gpu computing,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,hugging face,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,networkx,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,data management,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,statistical techniques,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,mathematical modeling,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,recommendation systems,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,mt5,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,performance tracking,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,vs code,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,pycharm,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,mysql,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,dbt,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,neural networks,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,ks,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,correlation analysis,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,experiment design,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,optuna,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,sagemaker,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,random forest,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,docker,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,demand forecasting,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,data wrangling,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,gwas,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,alignment,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,model deployment,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,decision trees,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,performance monitoring,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,graph analysis,skill,solo,2,1.2,1.2,,,,,,,Standalone skill requested directly in 1.2% of jobs.,core
+DATA_SCIENCE,liquidity profiling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,scorecards,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,regulatory modeling frameworks,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,solvency,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,key risk indicators,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,capital adequacy,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk dashboards,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,quantitative risk assessment,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,hhi,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,entity linking,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,order flow analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,vpin,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,on-chain fund-flow tracing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,refinitiv,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,linear algebra,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,partial differential equations,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,conservation laws,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,semantic search,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,notebooks,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,text classification,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cloud data warehouses,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,summarization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,prompt engineering,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data leakage,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,out of time testing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,recall,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,underfitting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,shap,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,precision,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,confusion matrix,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,dataset splitting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,catboost,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,f1,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,javascript,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,html,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,exploratory data analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model development,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,fairness,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mt4,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model serving,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,azure ai services,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,human-in-the-loop assessment,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,clickhouse,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,benchmarking,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ranking models,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,embeddings,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,normalization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,standardization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,overfitting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,performance optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,agentic workflows,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,satellite remote sensing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,quantitative finance,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,etl pipelines,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,periscope,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data exploration,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,statistical mechanics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,portfolio optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,pattern recognition,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,explainable ai,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,error analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,bias identification,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,bash,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,large-scale data processing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,survey research,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,laboratory experiments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,online experiments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,computational image analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,computational text analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,computational modeling of collective behavior,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data collection,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,algorithm development,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,scientific analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data cleansing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,research design,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,amadeus,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sabre,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,pros,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,probability theory,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,large-scale data,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,computational social science,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,recommender systems,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,social network analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,survey experiments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,behavioral experiments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,machine learning evaluation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai agents,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,doubao seed 2.1,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,claude,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,panel data methods,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,natural experiments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,agent-based modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,quasi-experimental design,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,network science,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,field experiments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,functional mri,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,big data analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk assessment,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,operational risk,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,market risk,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,basel,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,credit risk,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,demand planning software,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,credit risk modelling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,economic capital,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ifrs 9,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,structural mri,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,multimodal mri,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,tractography,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,algorithmic auditing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,human-computer interaction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,master data management,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ga4,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,association studies,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,bcftools,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,rare variant analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,genotype-phenotype analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ancestry-aware analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,vcftools,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,variant discovery,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,population genetics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,fhir,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,plink,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,family-based genomic investigations,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,omop,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,regenie,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,online tool development,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,kinaxis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,erp,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sap ibp,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,hierarchical forecasting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mrp,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,six sigma,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,firco continuity,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,firco screen and keep,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,itil,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data stewardship,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,back testing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sanctions screening,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data warehouse,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ofac,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,qualitative analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,firco trust,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,kobo,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,corporate finance,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,islamic finance,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,country risk assessment,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,project finance,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,linkedin talent insights,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,psychometric assessments,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,confluence,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,statistical significance analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,fraud controls,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,gini,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,rule engines,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,psi,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,julia,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,anaplan,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,lean,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,focus groups,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,measurement frameworks,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,notion,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,google data studio,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,asana,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,business intelligence platforms,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,campaign analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,qualitative research,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,interviews,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,participatory research,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,indicator development,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mixed-methods research,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,focus group discussions,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sub-national economic analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,remote-sensing data,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,key informant interviews,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,deepar,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,vertex ai,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,n-beats,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,arima,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,step functions,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,s3,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,intelligent character recognition,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,generative artificial intelligence,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,regression analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,offer optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,log analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cyber incident response,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,text analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,dfir fundamentals,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,alteryx,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,link analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,nosql,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,version control,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,claude code,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,palantir foundry,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cloud platforms,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,s-plus,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,lambda,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,or-tools,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,linear programming,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mixed-integer programming,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ecs,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,heuristic methods,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,tft,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,prophet,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,pulp,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,redash,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,churn prediction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mlflow,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,agentic applications,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,lifecycle management,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,operationalization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,scalability,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,human oversight,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,governance controls,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,explainability,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,entity matching,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,record linkage,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,quasi-experimental methods,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk scoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,uplift modelling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,copilot,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai tooling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,stratification,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model scoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,drift monitoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,lifetime value modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,production pipelines,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,leakage detection,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,llm apis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data profiling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,out-of-time testing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,churn modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,class imbalance handling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,rstudio,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,feature construction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,shiny,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,stability monitoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,statistical inference,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,microsoft dynamics 365,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,workday hcm,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,power apps,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,azure foundry,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,agile,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,safe,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,probabilities,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,databricks ml,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,azure machine learning studio,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,matching,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sample size calculation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cuped,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,difference-in-differences,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,power analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,variance reduction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,dataflows,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,electronic health records,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,clinical databases,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,interoperability,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,longitudinal health data analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,health data integration,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,health information systems,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,multimodal data integration,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,spatial epidemiology,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,geographic information systems,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,public health databases,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mixed-methods analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,qualitative coding,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,computational genomics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,test & learn,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,validation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,m,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,documentation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data preparation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,bias awareness,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai workflow design,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data product thinking,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,decision intelligence,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,transparency,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,reusable analytical assets,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,process automation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,forecasting methodologies,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,computational modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,software development,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,statsmodels,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,azure ml,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,supervised learning,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,unsupervised learning,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,seaborn,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cloudera data science workbench,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,spatial analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,simulation modelling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,digital twin,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,arcgis pro,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,city information modelling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,smart cities,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,bim,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,arcgis enterprise,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,arcgis online,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,workflow automation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,etl/elt,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,web data extraction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,bayesian modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,segmentation modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,leakage control,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,out-of-sample testing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,etl,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sas enterprise guide,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sas enterprise miner,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sas fraud management,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,actimize,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,falcon,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,odbc,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,time-series,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,simulation platforms,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,economic modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,interactive dashboards,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,experimentation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,clevertap,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,salesforce,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,braze,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,hubspot,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cohort analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,rfm,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,back-testing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,time series,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,survival analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,significance testing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,regularisation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model fitting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,probabilistic matching,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,lookalike modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,multi-touch attribution,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,privacy-by-design,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,weighting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,factor analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,driver analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,subgroup comparisons,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,multivariate analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cross-tabulations,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,time-series modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,microsoft suite,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,market microstructure,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,trading flow analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,datawind,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,credit scoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,time-series forecasting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,graph theory,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,airflow,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,funnel modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cdp,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,behavior data analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,crm,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,tradingview,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk frameworks,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,market monitoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,hedging,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ctrader,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,semi-autonomous agents,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,perl,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,c#,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cloud computing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ml model deployment,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,mapreduce,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,distributed systems,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,significance tests,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,benchmark analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,msci barraone,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,dashboards,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,water demand forecasting,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,graphic design,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,population analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,database integration,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,visualization platforms,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,consumption studies,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,geopandas,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai governance,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data fusion,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,factor models,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai-enabled collections,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,user segmentation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ltv prediction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,software system integration,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai algorithms,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,sound processing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,plotly,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,next generation sequencing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,metagenomics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,big data analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,unix/linux,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,shell,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,decision-support tools,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,remote sensing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ros,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,drone technology,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,satellite imagery,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,robotics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ros2,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model predictive control,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,queueing theory,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,optimal control,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,convex optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,dynamical systems,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,reinforcement learning,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,combinatorial optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,uncertainty quantification,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,large-scale simulation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,stochastic processes,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,network flow optimization,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,estimation and filtering,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,summary statistics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,genomics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model monitoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,c,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,style drift analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,customer analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,optimization techniques,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk-adjusted return analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,dispersion modeling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,portfolio construction,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,population genomics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,nvivo,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,amos,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,forecast analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,language models,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,data analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,analytical modelling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,wholesale rating models,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ifrs9,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,roc auc,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,hyperparameter tuning,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cross validation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,text mining,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,digital experimentation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,social-network analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,topic modelling,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,image analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,genetic architecture analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,whole-genome sequencing,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,multi-omics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,ai-enabled decision-support systems,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,macro-economic analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cross-asset factor analytics,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,drawdown analysis,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,risk monitoring,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,nlg,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,cron jobs,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,apache flink,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,kubernetes,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,scala,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,jvm_languages
+DATA_SCIENCE,asset allocation,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
+DATA_SCIENCE,model risk management,skill,solo,1,0.6,0.6,,,,,,,Standalone skill requested directly in 0.6% of jobs.,core
