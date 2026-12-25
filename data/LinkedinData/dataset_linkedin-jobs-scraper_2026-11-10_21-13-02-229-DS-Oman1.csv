@@ -1,0 +1,800 @@
+﻿"applicantsCount","applyUrl","companyLinkedinUrl","companyLogo","companyName","descriptionHtml","descriptionText","employmentType","id","industries","inputUrl","jobPosterName","jobPosterPhoto","jobPosterProfileUrl","jobPosterTitle","link","location","postedAt","postedAtRelative","refId","salary","seniorityLevel","title","trackingId"
+"25","","https://www.linkedin.com/company/tat-it-technolgies?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHa0kzAdubNjw/company-logo_100_100/company-logo_100_100/0/1732866352545?e=2147483647&v=beta&t=lT4vUzElkVCZTwQFFyDB4ssvKF_yjNC0DoRFHqtC4RM","TAT IT Technolgies","<strong>We have an urgent requirement for AI Engineer in Banking Domain (Must) is required for our banking client in Oman<br><br></strong><ul><li> Design, develop, deploy, and maintain AI, Machine Learning, Deep Learning, and Generative AI solutions, including predictive models, NLP, recommendation engines, and intelligent automation applications.-Must</li><li>Build data pipelines, integrate AI models with enterprise applications, APIs, and cloud platforms (Azure, AWS, GCP), while supporting MLOps, CI/CD, and production deployment.--Must</li><li>Collaborate with business stakeholders to identify AI opportunities, translate business requirements into AI-driven solutions, and support the bank’s digital transformation, innovation, and customer experience initiatives.---Must</li><li>Ensure AI solutions comply with data governance, cybersecurity, regulatory, and Responsible AI standards, including model monitoring, bias detection, explainability, documentation, version control, and audit readiness.--Must</li><li>Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.--MustBanking Must <br><br></li></ul><strong>Summary<br><br></strong><ul><li>Responsible for designing, developing, implementing and maintaining Artificial Intelligence and Machine Learning solutions that support the bank’s digital transformation strategy. The role builds intelligent applications, develops predictive models, automates business processes and integrates AI capabilities into enterprise systems to enhance operational efficiency, customer experience and data-driven decision-making while ensuring compliance with governance, cybersecurity and regulatory requirements.ResponsibilitiesStrategic</li><li>Design and implement AI solutions aligned with the bank’s digital transformation and innovation strategy.</li><li>Identify opportunities to leverage AI, Generative AI, Machine Learning, and automation to improve business processes and customer experience.</li><li>Support the development of the bank’s AI roadmap, standards, and best practices.</li><li>Collaborate with business stakeholders to understand business challenges and translate them into AI-driven solutions.</li><li>Evaluate emerging AI technologies, frameworks, and industry trends to recommend innovative solutions.<br><br></li></ul><strong>Operational<br><br></strong><ul><li>Build and optimize predictive models, recommendation engines, natural language processing, computer vision, and Generative AI applications where applicable.</li><li>Design, develop, test, deploy, and maintain AI and Machine Learning models for business use cases.</li><li>Develop data pipelines and integrate AI models with enterprise applications, APIs and cloud platforms.</li><li>Monitor AI model performance, accuracy, and reliability, implementing improvements as needed.</li><li>Develop technical documentation, model documentation and user guides.</li><li>Work closely with Data Engineers, Business Analysts, Solution Architects and IT teams to deploy AI solutions into production.</li><li>Troubleshoot AI applications and provide technical support for deployed solutions.</li><li>Participate in proof-of-concepts, pilots, and innovation initiatives.<br><br></li></ul><strong>Compliance<br><br></strong><ul><li>Maintain proper documentation, version control, and audit trails for AI models and development activities.</li><li>Ensure AI solutions comply with the bank’s data governance policies, cybersecurity standards, responsible AI principles, and regulatory requirements.</li><li>Ensure secure handling of sensitive customer and business data during model development and deployment.</li><li>Monitor AI models for bias, fairness, accuracy, explainability, and ongoing performance.<br><br></li></ul><strong>Skills<br><br></strong><ul><li>Python, SQL, and AI programming frameworks</li><li>Machine Learning and Deep Learning</li><li>Generative AI and Large Language Models</li><li>API development and system integration</li><li>Natural Language Processing</li><li>Cloud platforms (Azure, AWS, or Google Cloud)</li><li>Data Engineering and model deployment (MLOps)</li><li>Git, CI/CD, and DevOps practices</li><li>Data Visualization and Reporting tools</li><li>Agile Development methodologies<br><br></li></ul><strong>Education<br><br></strong><ul><li>Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, Information Technology, or a related discipline.</li><li>A Master’s degree in Artificial Intelligence, Machine Learning, Data Science, or a related field is an advantage.</li><li>Professional certifications in Microsoft Azure AI, AWS Machine Learning, Google Professional Machine Learning Engineer, TensorFlow, or equivalent AI technologies are preferred.<br><br></li></ul><strong>Experiences<br><br></strong><ul><li>3-6 years of experience in Artificial Intelligence, Machine Learning, Data Science or Software Engineering.</li><li>Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.</li><li>Proficiency in Python and modern AI frameworks, with experience integrating AI solutions into enterprise applications.<br><br></li></ul>Skills: artificial intelligence,bank,machine learning","We have an urgent requirement for AI Engineer in Banking Domain (Must) is required for our banking client in Oman
+
+
+
+-  Design, develop, deploy, and maintain AI, Machine Learning, Deep Learning, and Generative AI solutions, including predictive models, NLP, recommendation engines, and intelligent automation applications.-Must
+- Build data pipelines, integrate AI models with enterprise applications, APIs, and cloud platforms (Azure, AWS, GCP), while supporting MLOps, CI/CD, and production deployment.--Must
+- Collaborate with business stakeholders to identify AI opportunities, translate business requirements into AI-driven solutions, and support the bank’s digital transformation, innovation, and customer experience initiatives.---Must
+- Ensure AI solutions comply with data governance, cybersecurity, regulatory, and Responsible AI standards, including model monitoring, bias detection, explainability, documentation, version control, and audit readiness.--Must
+- Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.--MustBanking Must 
+
+Summary
+
+
+
+- Responsible for designing, developing, implementing and maintaining Artificial Intelligence and Machine Learning solutions that support the bank’s digital transformation strategy. The role builds intelligent applications, develops predictive models, automates business processes and integrates AI capabilities into enterprise systems to enhance operational efficiency, customer experience and data-driven decision-making while ensuring compliance with governance, cybersecurity and regulatory requirements.ResponsibilitiesStrategic
+- Design and implement AI solutions aligned with the bank’s digital transformation and innovation strategy.
+- Identify opportunities to leverage AI, Generative AI, Machine Learning, and automation to improve business processes and customer experience.
+- Support the development of the bank’s AI roadmap, standards, and best practices.
+- Collaborate with business stakeholders to understand business challenges and translate them into AI-driven solutions.
+- Evaluate emerging AI technologies, frameworks, and industry trends to recommend innovative solutions.
+
+Operational
+
+
+
+- Build and optimize predictive models, recommendation engines, natural language processing, computer vision, and Generative AI applications where applicable.
+- Design, develop, test, deploy, and maintain AI and Machine Learning models for business use cases.
+- Develop data pipelines and integrate AI models with enterprise applications, APIs and cloud platforms.
+- Monitor AI model performance, accuracy, and reliability, implementing improvements as needed.
+- Develop technical documentation, model documentation and user guides.
+- Work closely with Data Engineers, Business Analysts, Solution Architects and IT teams to deploy AI solutions into production.
+- Troubleshoot AI applications and provide technical support for deployed solutions.
+- Participate in proof-of-concepts, pilots, and innovation initiatives.
+
+Compliance
+
+
+
+- Maintain proper documentation, version control, and audit trails for AI models and development activities.
+- Ensure AI solutions comply with the bank’s data governance policies, cybersecurity standards, responsible AI principles, and regulatory requirements.
+- Ensure secure handling of sensitive customer and business data during model development and deployment.
+- Monitor AI models for bias, fairness, accuracy, explainability, and ongoing performance.
+
+Skills
+
+
+
+- Python, SQL, and AI programming frameworks
+- Machine Learning and Deep Learning
+- Generative AI and Large Language Models
+- API development and system integration
+- Natural Language Processing
+- Cloud platforms (Azure, AWS, or Google Cloud)
+- Data Engineering and model deployment (MLOps)
+- Git, CI/CD, and DevOps practices
+- Data Visualization and Reporting tools
+- Agile Development methodologies
+
+Education
+
+
+
+- Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, Information Technology, or a related discipline.
+- A Master’s degree in Artificial Intelligence, Machine Learning, Data Science, or a related field is an advantage.
+- Professional certifications in Microsoft Azure AI, AWS Machine Learning, Google Professional Machine Learning Engineer, TensorFlow, or equivalent AI technologies are preferred.
+
+Experiences
+
+
+
+- 3-6 years of experience in Artificial Intelligence, Machine Learning, Data Science or Software Engineering.
+- Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.
+- Proficiency in Python and modern AI frameworks, with experience integrating AI solutions into enterprise applications.
+
+Skills: artificial intelligence,bank,machine learning","Contract","4483844425","Staffing and Recruiting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/ai-engineer-in-banking-domain-at-tat-it-technolgies-4483844425?position=7&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=X6ruRi35SMIsMYa4HXEZzA%3D%3D","Muscat, Masqaţ, Oman","2026-10-28","1 week ago","/pYBeuhpGeTxXrDzueHXEw==","","Associate","AI Engineer in Banking Domain","X6ruRi35SMIsMYa4HXEZzA=="
+"200","","https://qa.linkedin.com/company/snoonu-qatar?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQGVLIeYDuq0-w/company-logo_100_100/B4EZ.AU8K2JEAI-/0/1784564401080/snoonu_qatar_logo?e=2147483647&v=beta&t=Tblwv9AAjOc_RoYgt7mrw90naZ0eYlBKaY5deMa4T1I","Snoonu","<strong>🚀 Welcome to Your Next Adventure!<br><br></strong>Join our team as a detail-oriented Operations Analyst to help optimize our delivery operations. You will use your strong analytical skills, passion for improving processes, and comfort with both numbers and on-ground experience to drive data-driven decision-making and enhance overall operational performance.<br><br><strong>🛠 What You’ll Get Your Hands On<br><br></strong><ul><li>Analyze operational data to identify trends, inefficiencies, and opportunities for improvement.</li><li>Identify optimization opportunities and execute from start to finish.</li><li>Support the development and implementation of strategies to enhance operational performance.</li><li>Collaborate with Core Verticals teams to gather requirements, provide data-driven insights, and lead projects on operational performance improvement.</li><li>Create and maintain dashboards and reports to track KPIs and performance metrics.<br><br></li></ul><strong>🧙‍♂️ The Magic You Bring<br><br></strong><ul><li>Bachelor’s degree in Business, Economics, or a related field.</li><li>3+ years of experience in operations and data analysis.</li><li>Soft Skills: Strong problem-solving skills and attention to detail. Excellent communication and collaboration skills.</li><li>Technical Skills: Proficiency in data analysis tools such as Excel, BI tools, and Microsoft PowerPoint<br><br></li></ul><strong>✨ Bonus Points If You Have<br><br></strong><ul><li>Experience in similar operational environment<br><br></li></ul><strong>Inside Snoonu’s Universe<br><br></strong>Snoonu is Qatar’s homegrown Super App, reinventing daily life with blazing-fast delivery, shopping, and more – all in one place. Powered by tech, driven by a global team, and obsessed with making life easier.<br><br><strong>The Dream We’re Chasing<br><br></strong>To be the first Qatari Ultra App that propels the region and its community through innovation and technology. We have global ambitions where what we do surpasses norms and limitations every time.<br><br><strong>The Quest We’re On<br><br></strong>To radically transform how people live by leveraging technology to connect them with endless possibilities.<br><br><strong>Our Everyday Superpowers<br><br></strong><strong> Be Customer Obsessed</strong>: “Focus on the customer and all else will follow.”<br><br><strong> Act with Integrity:</strong> “We are honest, ethical, and trustworthy in everything we do.”<br><br><strong> Be Curious and Creative:</strong> “We constantly innovate and create solutions to bring a lasting positive impact.”<br><br><strong>Lead by Example and Take Ownership:</strong> “Be the change you want to see and take ownership.”<br><br><strong> Work Smart and Deliver Results</strong>: “You can do more by doing less, better, and faster.”<br><br><strong> It's All About People:</strong> “Be a team player; together we are stronger.”<br><br><strong>Real Builders Ship: </strong>“We turn ideas into products, plans into action, and challenges into opportunities.”<br><br><strong>Perks &amp; Worklife Magic At Snoonu<br><br></strong><strong>🌐 Global Vibes </strong>– Collaborate with a worldwide crew.<br><br><strong>🧠 Brain Boosters</strong> – Learning budgets, access to courses, and tools for your growth.<br><br>🚒<strong> Builder’s Playground</strong> – Own your tasks, own your path! We’re big on autonomy.<br><br>🏝️<strong> Flexible Time Off</strong> – We take recharging seriously. Generous leave and wellness policies.<br><br>🛠️<strong> Agile Everything</strong> – Scrum isn’t a buzzword here. It’s how we roll, from product to ops.<br><br><strong>Great Place to Work® Certified<br><br></strong>We’re certified as a Great Place to Work®, a recognition that celebrates a culture we’ve built together where people come first, always. This certification reflects our commitment to creating a workplace where everyone feels valued, empowered, and inspired to do their best work.<br><br><strong>Certified for Excellence<br><br></strong>Our ISO 9001:2015 and ISO 45001:2018 certifications demonstrate our dedication to world-class quality and a safe, supportive workplace, reinforcing our promise to deliver exceptional service while prioritizing the wellbeing of our people.<br><br><strong>Beyond the Code: Giving Back Matters<br><br></strong>We don’t just build apps. We’re committed to doing business sustainably and giving back to the community that fuels us. From eco-conscious practices to CSR projects, we’re always finding ways to do better—and we invite you to be a part of that mission.<br><br><strong>Diversity Isn’t Just a Buzzword<br><br></strong>At Snoonu, fairness and inclusion are the foundation of everything we do. We’re proud to be an equal opportunity workplace that welcomes people from every walk of life. Be bold. Be you. Thrive here.<br><br><strong>Let’s Build the Future Together<br><br></strong>Apply now to join a team where your contributions spark a change and your voice is heard. Let’s make some magic together.<br><br>Stay in the loop—connect with us on LinkedIn!","🚀 Welcome to Your Next Adventure!
+
+Join our team as a detail-oriented Operations Analyst to help optimize our delivery operations. You will use your strong analytical skills, passion for improving processes, and comfort with both numbers and on-ground experience to drive data-driven decision-making and enhance overall operational performance.
+
+🛠 What You’ll Get Your Hands On
+
+
+
+- Analyze operational data to identify trends, inefficiencies, and opportunities for improvement.
+- Identify optimization opportunities and execute from start to finish.
+- Support the development and implementation of strategies to enhance operational performance.
+- Collaborate with Core Verticals teams to gather requirements, provide data-driven insights, and lead projects on operational performance improvement.
+- Create and maintain dashboards and reports to track KPIs and performance metrics.
+
+🧙‍♂️ The Magic You Bring
+
+
+
+- Bachelor’s degree in Business, Economics, or a related field.
+- 3+ years of experience in operations and data analysis.
+- Soft Skills: Strong problem-solving skills and attention to detail. Excellent communication and collaboration skills.
+- Technical Skills: Proficiency in data analysis tools such as Excel, BI tools, and Microsoft PowerPoint
+
+✨ Bonus Points If You Have
+
+
+
+- Experience in similar operational environment
+
+Inside Snoonu’s Universe
+
+Snoonu is Qatar’s homegrown Super App, reinventing daily life with blazing-fast delivery, shopping, and more – all in one place. Powered by tech, driven by a global team, and obsessed with making life easier.
+
+The Dream We’re Chasing
+
+To be the first Qatari Ultra App that propels the region and its community through innovation and technology. We have global ambitions where what we do surpasses norms and limitations every time.
+
+The Quest We’re On
+
+To radically transform how people live by leveraging technology to connect them with endless possibilities.
+
+Our Everyday Superpowers
+
+ Be Customer Obsessed: “Focus on the customer and all else will follow.”
+
+ Act with Integrity: “We are honest, ethical, and trustworthy in everything we do.”
+
+ Be Curious and Creative: “We constantly innovate and create solutions to bring a lasting positive impact.”
+
+Lead by Example and Take Ownership: “Be the change you want to see and take ownership.”
+
+ Work Smart and Deliver Results: “You can do more by doing less, better, and faster.”
+
+ It's All About People: “Be a team player; together we are stronger.”
+
+Real Builders Ship: “We turn ideas into products, plans into action, and challenges into opportunities.”
+
+Perks &amp; Worklife Magic At Snoonu
+
+🌐 Global Vibes – Collaborate with a worldwide crew.
+
+🧠 Brain Boosters – Learning budgets, access to courses, and tools for your growth.
+
+🚒 Builder’s Playground – Own your tasks, own your path! We’re big on autonomy.
+
+🏝️ Flexible Time Off – We take recharging seriously. Generous leave and wellness policies.
+
+🛠️ Agile Everything – Scrum isn’t a buzzword here. It’s how we roll, from product to ops.
+
+Great Place to Work® Certified
+
+We’re certified as a Great Place to Work®, a recognition that celebrates a culture we’ve built together where people come first, always. This certification reflects our commitment to creating a workplace where everyone feels valued, empowered, and inspired to do their best work.
+
+Certified for Excellence
+
+Our ISO 9001:2015 and ISO 45001:2018 certifications demonstrate our dedication to world-class quality and a safe, supportive workplace, reinforcing our promise to deliver exceptional service while prioritizing the wellbeing of our people.
+
+Beyond the Code: Giving Back Matters
+
+We don’t just build apps. We’re committed to doing business sustainably and giving back to the community that fuels us. From eco-conscious practices to CSR projects, we’re always finding ways to do better—and we invite you to be a part of that mission.
+
+Diversity Isn’t Just a Buzzword
+
+At Snoonu, fairness and inclusion are the foundation of everything we do. We’re proud to be an equal opportunity workplace that welcomes people from every walk of life. Be bold. Be you. Thrive here.
+
+Let’s Build the Future Together
+
+Apply now to join a team where your contributions spark a change and your voice is heard. Let’s make some magic together.
+
+Stay in the loop—connect with us on LinkedIn!","Full-time","4451111565","Technology, Information and Internet","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/operations-performance-analyst-at-snoonu-4451111565?position=9&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=4zuMSZa370EkdGuPu8avwA%3D%3D","Ghala Industrial, Masqaţ, Oman","2026-11-04","6 days ago","/pYBeuhpGeTxXrDzueHXEw==","","Mid-Senior level","Operations Performance Analyst","4zuMSZa370EkdGuPu8avwA=="
+"200","","https://qa.linkedin.com/company/snoonu-qatar?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQGVLIeYDuq0-w/company-logo_100_100/B4EZ.AU8K2JEAI-/0/1784564401080/snoonu_qatar_logo?e=2147483647&v=beta&t=Tblwv9AAjOc_RoYgt7mrw90naZ0eYlBKaY5deMa4T1I","Snoonu","<strong>🚀 Welcome to Your Next Adventure!<br><br></strong>Do you turn commercial data into decisions that drive growth a business ? As a Commercial Performance Analyst, you’ll help the team improve listing conversion, invest promotional budgets effectively and uncover opportunities across Food, Groceries and Non-Food. Your role goes beyond reporting: you’ll translate insights into clear actions and track whether they deliver results.<br><br><strong>🛠 What You’ll Get Your Hands On<br><br></strong><ul><li>Analyze the customer journey from impressions and clicks to completed orders, recommending improvements to listing content, images, assortment, pricing and placement to increase conversion.</li><li>Recommend which brands and products receive promotional investment, balancing growth potential, incremental orders, profitability and available budget.</li><li>Evaluate campaign performance, including return on investment, cost per incremental order and customer repeat behavior, to identify which offers to scale, adjust or stop.</li><li>Investigate growth and declines by city, category, brand and branch, separating the effects of traffic, conversion, availability, pricing and promotions.</li><li>Translate findings into prioritized actions for Account Managers, Category Managers and Acquisition teams, with clear owners and follow-up on results.</li><li>Identify assortment and availability gaps, high cancellations and other merchant issues that limit sales, working with Commercial, Operations and Product teams to resolve them.<br><br></li></ul><strong>🧙‍♂️ The Magic You Bring<br><br></strong><ul><li>Experience in commercial analytics, business intelligence or performance analysis, ideally within e-commerce, food delivery, retail or a marketplace.</li><li>Advanced Excel or Google Sheets skills</li><li>A solid understanding of conversion funnels, promotional economics, customer retention and commercial performance metrics.</li><li>Strong analytical judgment: you can explain why performance changed and recommend what the business should do next.</li><li>Clear communication and stakeholder management skills, with the ability to turn complex analysis into practical recommendations.<br><br></li></ul><strong>✨ Bonus Points If You Have<br><br></strong><ul><li>Experience supporting a new market launch or working in Oman or other GCC markets.</li><li>Knowledge of restaurant, grocery or non-food marketplace operations.</li><li>Experience with experimentation, forecasting, and/or automated reporting.<br><br></li></ul><strong>Inside Snoonu’s Universe<br><br></strong>Snoonu is Qatar’s homegrown Super App, reinventing daily life with blazing-fast delivery, shopping, and more – all in one place. Powered by tech, driven by a global team, and obsessed with making life easier.<br><br><strong>The Dream We’re Chasing<br><br></strong>To be the first Qatari Ultra App that propels the region and its community through innovation and technology. We have global ambitions where what we do surpasses norms and limitations every time.<br><br><strong>The Quest We’re On<br><br></strong>To radically transform how people live by leveraging technology to connect them with endless possibilities.<br><br><strong>Our Everyday Superpowers<br><br></strong><strong> Be Customer Obsessed</strong>: “Focus on the customer and all else will follow.”<br><br><strong> Act with Integrity:</strong> “We are honest, ethical, and trustworthy in everything we do.”<br><br><strong> Be Curious and Creative:</strong> “We constantly innovate and create solutions to bring a lasting positive impact.”<br><br><strong>Lead by Example and Take Ownership:</strong> “Be the change you want to see and take ownership.”<br><br><strong> Work Smart and Deliver Results</strong>: “You can do more by doing less, better, and faster.”<br><br><strong> It's All About People:</strong> “Be a team player; together we are stronger.”<br><br><strong>Real Builders Ship: </strong>“We turn ideas into products, plans into action, and challenges into opportunities.”<br><br><strong>Perks &amp; Worklife Magic At Snoonu<br><br></strong><strong>🌐 Global Vibes </strong>– Collaborate with a worldwide crew.<br><br><strong>🧠 Brain Boosters</strong> – Learning budgets, access to courses, and tools for your growth.<br><br>🚒<strong> Builder’s Playground</strong> – Own your tasks, own your path! We’re big on autonomy.<br><br>🏝️<strong> Flexible Time Off</strong> – We take recharging seriously. Generous leave and wellness policies.<br><br>🛠️<strong> Agile Everything</strong> – Scrum isn’t a buzzword here. It’s how we roll, from product to ops.<br><br><strong>Great Place to Work® Certified<br><br></strong>We’re certified as a Great Place to Work®, a recognition that celebrates a culture we’ve built together where people come first, always. This certification reflects our commitment to creating a workplace where everyone feels valued, empowered, and inspired to do their best work.<br><br><strong>Certified for Excellence<br><br></strong>Our ISO 9001:2015 and ISO 45001:2018 certifications demonstrate our dedication to world-class quality and a safe, supportive workplace, reinforcing our promise to deliver exceptional service while prioritizing the wellbeing of our people.<br><br><strong>Beyond the Code: Giving Back Matters<br><br></strong>We don’t just build apps. We’re committed to doing business sustainably and giving back to the community that fuels us. From eco-conscious practices to CSR projects, we’re always finding ways to do better—and we invite you to be a part of that mission.<br><br><strong>Diversity Isn’t Just a Buzzword<br><br></strong>At Snoonu, fairness and inclusion are the foundation of everything we do. We’re proud to be an equal opportunity workplace that welcomes people from every walk of life. Be bold. Be you. Thrive here.<br><br><strong>Let’s Build the Future Together<br><br></strong>Apply now to join a team where your contributions spark a change and your voice is heard. Let’s make some magic together.<br><br>Stay in the loop—connect with us on LinkedIn!","🚀 Welcome to Your Next Adventure!
+
+Do you turn commercial data into decisions that drive growth a business ? As a Commercial Performance Analyst, you’ll help the team improve listing conversion, invest promotional budgets effectively and uncover opportunities across Food, Groceries and Non-Food. Your role goes beyond reporting: you’ll translate insights into clear actions and track whether they deliver results.
+
+🛠 What You’ll Get Your Hands On
+
+
+
+- Analyze the customer journey from impressions and clicks to completed orders, recommending improvements to listing content, images, assortment, pricing and placement to increase conversion.
+- Recommend which brands and products receive promotional investment, balancing growth potential, incremental orders, profitability and available budget.
+- Evaluate campaign performance, including return on investment, cost per incremental order and customer repeat behavior, to identify which offers to scale, adjust or stop.
+- Investigate growth and declines by city, category, brand and branch, separating the effects of traffic, conversion, availability, pricing and promotions.
+- Translate findings into prioritized actions for Account Managers, Category Managers and Acquisition teams, with clear owners and follow-up on results.
+- Identify assortment and availability gaps, high cancellations and other merchant issues that limit sales, working with Commercial, Operations and Product teams to resolve them.
+
+🧙‍♂️ The Magic You Bring
+
+
+
+- Experience in commercial analytics, business intelligence or performance analysis, ideally within e-commerce, food delivery, retail or a marketplace.
+- Advanced Excel or Google Sheets skills
+- A solid understanding of conversion funnels, promotional economics, customer retention and commercial performance metrics.
+- Strong analytical judgment: you can explain why performance changed and recommend what the business should do next.
+- Clear communication and stakeholder management skills, with the ability to turn complex analysis into practical recommendations.
+
+✨ Bonus Points If You Have
+
+
+
+- Experience supporting a new market launch or working in Oman or other GCC markets.
+- Knowledge of restaurant, grocery or non-food marketplace operations.
+- Experience with experimentation, forecasting, and/or automated reporting.
+
+Inside Snoonu’s Universe
+
+Snoonu is Qatar’s homegrown Super App, reinventing daily life with blazing-fast delivery, shopping, and more – all in one place. Powered by tech, driven by a global team, and obsessed with making life easier.
+
+The Dream We’re Chasing
+
+To be the first Qatari Ultra App that propels the region and its community through innovation and technology. We have global ambitions where what we do surpasses norms and limitations every time.
+
+The Quest We’re On
+
+To radically transform how people live by leveraging technology to connect them with endless possibilities.
+
+Our Everyday Superpowers
+
+ Be Customer Obsessed: “Focus on the customer and all else will follow.”
+
+ Act with Integrity: “We are honest, ethical, and trustworthy in everything we do.”
+
+ Be Curious and Creative: “We constantly innovate and create solutions to bring a lasting positive impact.”
+
+Lead by Example and Take Ownership: “Be the change you want to see and take ownership.”
+
+ Work Smart and Deliver Results: “You can do more by doing less, better, and faster.”
+
+ It's All About People: “Be a team player; together we are stronger.”
+
+Real Builders Ship: “We turn ideas into products, plans into action, and challenges into opportunities.”
+
+Perks &amp; Worklife Magic At Snoonu
+
+🌐 Global Vibes – Collaborate with a worldwide crew.
+
+🧠 Brain Boosters – Learning budgets, access to courses, and tools for your growth.
+
+🚒 Builder’s Playground – Own your tasks, own your path! We’re big on autonomy.
+
+🏝️ Flexible Time Off – We take recharging seriously. Generous leave and wellness policies.
+
+🛠️ Agile Everything – Scrum isn’t a buzzword here. It’s how we roll, from product to ops.
+
+Great Place to Work® Certified
+
+We’re certified as a Great Place to Work®, a recognition that celebrates a culture we’ve built together where people come first, always. This certification reflects our commitment to creating a workplace where everyone feels valued, empowered, and inspired to do their best work.
+
+Certified for Excellence
+
+Our ISO 9001:2015 and ISO 45001:2018 certifications demonstrate our dedication to world-class quality and a safe, supportive workplace, reinforcing our promise to deliver exceptional service while prioritizing the wellbeing of our people.
+
+Beyond the Code: Giving Back Matters
+
+We don’t just build apps. We’re committed to doing business sustainably and giving back to the community that fuels us. From eco-conscious practices to CSR projects, we’re always finding ways to do better—and we invite you to be a part of that mission.
+
+Diversity Isn’t Just a Buzzword
+
+At Snoonu, fairness and inclusion are the foundation of everything we do. We’re proud to be an equal opportunity workplace that welcomes people from every walk of life. Be bold. Be you. Thrive here.
+
+Let’s Build the Future Together
+
+Apply now to join a team where your contributions spark a change and your voice is heard. Let’s make some magic together.
+
+Stay in the loop—connect with us on LinkedIn!","Full-time","4480467296","Technology, Information and Internet","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/commercial-performance-analyst-at-snoonu-4480467296?position=6&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=5Q0tXYDCWs%2BZKZp8mW5img%3D%3D","Ghala Industrial, Masqaţ, Oman","2026-11-10","4 hours ago","/pYBeuhpGeTxXrDzueHXEw==","","Mid-Senior level","Commercial Performance Analyst","5Q0tXYDCWs+ZKZp8mW5img=="
+"200","","https://ae.linkedin.com/company/pipecaregroup?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C4D0BAQFElhaylfyHow/company-logo_100_100/company-logo_100_100/0/1630467261629/pipecaregroup_logo?e=2147483647&v=beta&t=iLF_olRyKIj5ejgQZljhWC9tSp_tOsgH6xSo2gHPjO4","PIPECARE Group","PIPECARE is seeking <strong>Data Analyst</strong> to join our team in Oman, specializing in the oil and gas industry.<br><br>PIPECARE provide complete Solutions to all aspects of all aspects of In Line- Solutions in the oil and gas industry and ensure pipeline integrity by providing highly accurate information for Maintenance and Repair Programs.<br><br><strong>Position Summary<br><br></strong>General role for the Data Analyst includes identification obstructions in the pipeline. It shall be noted that PIPECARE has Subsidiaries around the world and although Data Analyst reports to Data Analyst Team Leader of that Subsidiary and to the corporate Data Analyst Manager, the responsibility of the Data Analyst is to ensure that all tasks and projects related to local subsidiary are executed according to the plan, corporate standards and policy approved by the Corporate Office.<br><br><strong>Key Responsibilities &amp; Authorities<br><br></strong><ul><li></li><ul><li>Checking and approving the tool performance during the PTT</li><li>Checking the data quality of ILI runs</li><li>Caliper Data Analysis</li><li>MFL Data Analysis</li><li>TFI Data Analysis</li><li>Checking and implementing dig verification tasks at sites and preparing relevant reports</li><li>Reviewing the software inter phase</li><li>Reviewing software user manuals</li><li>Preparing/Reviewing DAD quality documentation</li><li>To ensure accurate tool sensitivity values are provided to TM in Tool Checklist</li><li>To prepare a specific Run assessment report</li><li>To identify obstructions in the pipeline; to produce technically valid Preliminary / Final report (if applicable)</li><li>To produce technically valid Preliminary / Final report</li><li>To inform HO-DAD about the results and/or to implement the results into the reports</li><li>To ensure that the coordinates are synchronized with the data</li><li>To alert the R&amp;D regarding the software problems</li><li>To update the documentation</li><li>To produce updated standard quality procedures</li><li>To alert the DA Team Leader / DA Manager regarding the software problems</li><li>Execute all other tasks as requested by DA Team Leader or DA Manager and/or Executive Team within the assigned job role<br></li></ul></ul><strong>Skills/Experience Required.<br><br></strong><ul><li></li><ul><li>Bachelor’s degree in engineering/technology, OR related degree (preferred but not limited to GIS Field, petrochemical background, pipeline integrity)</li><li>Prior certification as ILI ASNT-PQ L2, or L3 Data Analyst in one or more of the following in-line inspection technologies: UTWM, UTCD, EMAT; or the ability to become certified</li><li>Experience in contacts with clients (report presentations, software trainings etc.)</li><li>Ability to learn proprietary software platforms; proficiency in Microsoft based applications is a must</li><li>Database development and implementation experience</li><li>Process analysis, requirement / functional specification development experience</li><li>Quality assurance of databases, reporting experience</li><li>Experience of working on large, complex and multiple databases</li><li>Proficient in using analytical tools and instruments for instance Excel, Microsoft Access, Minitab and SPSS</li><li>High ability to work with numbers</li><li>Strong written and verbal communication skills</li><li>Analytical mind which is able to process information logically</li><li>Professional level of English language<br></li></ul></ul><strong>Physical and Mental Requirements:<br><br></strong><ul><li>Lifting and Carrying: Ability to lift and carry up to 50 pounds</li><li>Mobility: Must be able to walk and climb to perform duties, including maneuvering within a refinery or plant environment and accessing elevated platforms via ladders and stairwells</li><li>Communication: Sufficient clarity of speech and hearing, or other communication capabilities, to communicate effectively</li><li>Focus and Multitasking: Ability to maintain focus and multitask effectively</li><li>Safety Equipment: Must be able to wear safety equipment as required by the safety department for personal protection, if/where needed in manufacturing environments. </li><li>Personal Mobility and Reflexes: Sufficient personal mobility and physical reflexes, with or without reasonable accommodations, to perform office duties and travel to off-site locations when necessary<br><br></li></ul><strong>About PIPECARE Group:<br><br></strong>PIPECARE Group offers comprehensive In-Line Inspection Services to identify and size pipeline threats, Utilizing advanced technologies such as Magnetic Flux Leakage, Transverse Field Inspection, Ultrasound, and specialized tools, PIPECARE ensures precise detection and assessment of various pipeline anomalies.<br><br><strong>What we do:<br><br></strong><strong><em>In-Line Inspection Services<br><br></em></strong>PIPECARE provides In-Line Inspection Services to locate, identify, and size threats, supporting integrity management requirements.<br><br>Check out our AI Technology and other cutting-edge technologies by clicking the following YouTube Links:<br><br><strong>PIPECARE Group - YouTube<br><br></strong><strong>SMART AI CALIPER - Inspection Experience Like Never Before<br><br></strong><strong><em>Inspection Technologies<br><br></em></strong>Magnetic Flux Leakage (MFL): Detects and sizes general corrosion and metal loss anomalies, especially circumferentially oriented.<br><br>Transverse Field Inspection (TFI): Detects and sizes general corrosion and metal loss anomalies, primarily axially oriented.<br><br>Ultrasound (UT): Detects and sizes general and other metal loss anomalies with high depth sizing accuracy.<br><br>Ultrasonic Crack Detection: Detects and sizes cracks and colonies of cracks.<br><br>Caliper (Geometry): Detects and sizes deviations in the ideal circular shape of a pipeline (dents, ovalities, wrinkles, etc.).<br><br><strong>Specialized Tools and Technologies<br><br></strong>Combo Tools: Use multiple measurement systems in various combinations.<br><br>Specialized Tubing Technologies: Designed for Furnace and Downhole Operations.<br><br><em>Equal Opportunity Employer: We are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, disability status, genetic information, protected veteran status, or any other characteristic protected by law.<br><br></em>Powered by JazzHR<br><br>gfDp1RqcwA","PIPECARE is seeking Data Analyst to join our team in Oman, specializing in the oil and gas industry.
+
+PIPECARE provide complete Solutions to all aspects of all aspects of In Line- Solutions in the oil and gas industry and ensure pipeline integrity by providing highly accurate information for Maintenance and Repair Programs.
+
+Position Summary
+
+General role for the Data Analyst includes identification obstructions in the pipeline. It shall be noted that PIPECARE has Subsidiaries around the world and although Data Analyst reports to Data Analyst Team Leader of that Subsidiary and to the corporate Data Analyst Manager, the responsibility of the Data Analyst is to ensure that all tasks and projects related to local subsidiary are executed according to the plan, corporate standards and policy approved by the Corporate Office.
+
+Key Responsibilities &amp; Authorities
+
+
+
+- 
+
+- Checking and approving the tool performance during the PTT
+- Checking the data quality of ILI runs
+- Caliper Data Analysis
+- MFL Data Analysis
+- TFI Data Analysis
+- Checking and implementing dig verification tasks at sites and preparing relevant reports
+- Reviewing the software inter phase
+- Reviewing software user manuals
+- Preparing/Reviewing DAD quality documentation
+- To ensure accurate tool sensitivity values are provided to TM in Tool Checklist
+- To prepare a specific Run assessment report
+- To identify obstructions in the pipeline; to produce technically valid Preliminary / Final report (if applicable)
+- To produce technically valid Preliminary / Final report
+- To inform HO-DAD about the results and/or to implement the results into the reports
+- To ensure that the coordinates are synchronized with the data
+- To alert the R&amp;D regarding the software problems
+- To update the documentation
+- To produce updated standard quality procedures
+- To alert the DA Team Leader / DA Manager regarding the software problems
+- Execute all other tasks as requested by DA Team Leader or DA Manager and/or Executive Team within the assigned job role
+Skills/Experience Required.
+
+
+
+- 
+
+- Bachelor’s degree in engineering/technology, OR related degree (preferred but not limited to GIS Field, petrochemical background, pipeline integrity)
+- Prior certification as ILI ASNT-PQ L2, or L3 Data Analyst in one or more of the following in-line inspection technologies: UTWM, UTCD, EMAT; or the ability to become certified
+- Experience in contacts with clients (report presentations, software trainings etc.)
+- Ability to learn proprietary software platforms; proficiency in Microsoft based applications is a must
+- Database development and implementation experience
+- Process analysis, requirement / functional specification development experience
+- Quality assurance of databases, reporting experience
+- Experience of working on large, complex and multiple databases
+- Proficient in using analytical tools and instruments for instance Excel, Microsoft Access, Minitab and SPSS
+- High ability to work with numbers
+- Strong written and verbal communication skills
+- Analytical mind which is able to process information logically
+- Professional level of English language
+Physical and Mental Requirements:
+
+
+
+- Lifting and Carrying: Ability to lift and carry up to 50 pounds
+- Mobility: Must be able to walk and climb to perform duties, including maneuvering within a refinery or plant environment and accessing elevated platforms via ladders and stairwells
+- Communication: Sufficient clarity of speech and hearing, or other communication capabilities, to communicate effectively
+- Focus and Multitasking: Ability to maintain focus and multitask effectively
+- Safety Equipment: Must be able to wear safety equipment as required by the safety department for personal protection, if/where needed in manufacturing environments. 
+- Personal Mobility and Reflexes: Sufficient personal mobility and physical reflexes, with or without reasonable accommodations, to perform office duties and travel to off-site locations when necessary
+
+About PIPECARE Group:
+
+PIPECARE Group offers comprehensive In-Line Inspection Services to identify and size pipeline threats, Utilizing advanced technologies such as Magnetic Flux Leakage, Transverse Field Inspection, Ultrasound, and specialized tools, PIPECARE ensures precise detection and assessment of various pipeline anomalies.
+
+What we do:
+
+In-Line Inspection Services
+
+PIPECARE provides In-Line Inspection Services to locate, identify, and size threats, supporting integrity management requirements.
+
+Check out our AI Technology and other cutting-edge technologies by clicking the following YouTube Links:
+
+PIPECARE Group - YouTube
+
+SMART AI CALIPER - Inspection Experience Like Never Before
+
+Inspection Technologies
+
+Magnetic Flux Leakage (MFL): Detects and sizes general corrosion and metal loss anomalies, especially circumferentially oriented.
+
+Transverse Field Inspection (TFI): Detects and sizes general corrosion and metal loss anomalies, primarily axially oriented.
+
+Ultrasound (UT): Detects and sizes general and other metal loss anomalies with high depth sizing accuracy.
+
+Ultrasonic Crack Detection: Detects and sizes cracks and colonies of cracks.
+
+Caliper (Geometry): Detects and sizes deviations in the ideal circular shape of a pipeline (dents, ovalities, wrinkles, etc.).
+
+Specialized Tools and Technologies
+
+Combo Tools: Use multiple measurement systems in various combinations.
+
+Specialized Tubing Technologies: Designed for Furnace and Downhole Operations.
+
+Equal Opportunity Employer: We are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity or expression, pregnancy, age, national origin, disability status, genetic information, protected veteran status, or any other characteristic protected by law.
+
+Powered by JazzHR
+
+gfDp1RqcwA","Full-time","4435520779","Internet Publishing","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/data-analyst-oman-nationality-at-pipecare-group-4435520779?position=8&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=S%2FgNg0%2BH%2FwqPQ0r3kgFDfw%3D%3D","Oman","2026-07-01","4 months ago","/pYBeuhpGeTxXrDzueHXEw==","","Mid-Senior level","Data Analyst [Oman Nationality]","S/gNg0+H/wqPQ0r3kgFDfw=="
+"25","","https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_100_100/company-logo_100_100/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=17jhZvUOD-0vAJw3nIGnkBiYtBbXfEriIhIo6TfDmzc","Canonical","As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have created a hiring process that is totally unique empowering our business based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes are effective and that the business is able to make the best decisions to select exceptional talent. This is an exceptional opportunity to join a team that is changing the way an organisation hires.<br><br>Our Talent Science team has a mission to ensure that we follow objective, scientifically rigorous and efficient processes to select the very best new colleagues regardless of location, culture or background. We work closely with our key stakeholders to ensure that decisions are being made in the right way and that our hiring model supports the selection of world class talent, regardless of location, culture or background.<br><br>As a Talent Scientist, you will work closely with these Hiring Leads to drive initiatives, automation and best practice whilst offering an expert viewpoint on talent assessments. This is not a recruiter position; it's about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.<br><br>We have a number of mid-senior level openings in our team seeking the following:<br><br><ul><li>Passion and drive to embed scientific approaches that deliver impact on how an organisation selects talent.</li><li>Strong behavioural interviewing techniques (competency based and psychometric assessments).</li><li>Excellent analytical problem solving ability to identify trends and patterns using SQL, statistical analysis or Python, BI tooling, etc.</li><li>An exceptional academic background including a Bachelors or Masters degree in a Psychology based subject.</li><li>A high level of personal organisation to work remotely and be effective.<br><br></li></ul>Location: This is a remote position based in the EMEA region<br><br>What your day will look like<br><br><strong>As a Talent Scientist You Will<br><br></strong><ul><li>Drive talent analytics to provide our business with real-time insight, partnering with the business to help them move through their hiring processes efficiently.</li><li>Conduct in-depth behavioural talent interviews providing considerable insights into motivations and behaviours.</li><li>Build key relationships with global stakeholders to ensure we deliver against our hiring agenda, closely monitoring hiring activities, driving results and ensuring that there is consistency in our operational processes.</li><li>Drive data driven insights, making sure our decision making process is robust and supportive to inform our decisions.</li><li>Consider our employer brand and how our interactions with a candidate impacts their experience.</li><li>Review and streamline hiring processes and tools to drive continuous improvement.</li><li>Work with external third parties and platforms to ensure we maximise our return on investment.</li><li>Bring a passion for diversity and inclusion, ensuring we remove unconscious bias from our hiring process and ensuring our sourcing strategy underpins this.<br><br></li></ul>What we are looking for in you<br><br><ul><li>An exceptional academic background from high school and university, with a Bachelors or Masters degree in a Psychology based subject.</li><li>Experience of hiring talent in the technology or consulting industry.</li><li>A highly data drive mindset with the ability to create measurable outcomes.</li><li>Passionate about how an organisation selects talent using scientific approaches with viewpoint on how to predict and measure hiring outcomes.</li><li>Strong analytical problem solving ability to identify trends and patterns using SQL, with Python and/or advanced statistical analysis preferable.</li><li>Exposure/appreciation of psychometric assessments, including interpretation.</li><li>Experience of conducting behavioural, competency based interviews with the ability to train stakeholders and advise on how to get the best out of an interview.</li><li>A high level of personal organisation and self drive to work remotely and be effective.</li><li>Willingness to travel to company events 2-4 times a year, for up to two weeks each.<br><br></li></ul><strong>Other Skills You May Bring<br><br></strong><ul><li>Experience in sourcing and headhunting with the ability to teach our senior leadership team how to hunt for industry leaders.</li><li>Experience in statistical significance testing and experience in Bayesian inference and/or predictive analytics and ML.</li><li>Exposure to the following tools: LinkedIn Talent Insights, Greenhouse, DISC profiling, Superset.</li><li>Psychometric validity and reliability metrics.<br><br></li></ul>What we offer you<br><br>We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.<br><br><ul><li>Distributed work environment with twice-yearly team sprints in person</li><li>Personal learning and development budget of USD 2,000 per year</li><li>Annual compensation review</li><li>Recognition rewards</li><li>Annual holiday leave</li><li>Maternity and paternity leave</li><li>Employee Assistance Programme</li><li>Opportunity to travel to new locations to meet colleagues</li><li>Priority Pass, and travel upgrades for long haul company events<br><br></li></ul><strong>About Canonical<br><br></strong>Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004. Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.<br><br>Canonical is an equal opportunity employer<br><br>We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.<br><br>","As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have created a hiring process that is totally unique empowering our business based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes are effective and that the business is able to make the best decisions to select exceptional talent. This is an exceptional opportunity to join a team that is changing the way an organisation hires.
+
+Our Talent Science team has a mission to ensure that we follow objective, scientifically rigorous and efficient processes to select the very best new colleagues regardless of location, culture or background. We work closely with our key stakeholders to ensure that decisions are being made in the right way and that our hiring model supports the selection of world class talent, regardless of location, culture or background.
+
+As a Talent Scientist, you will work closely with these Hiring Leads to drive initiatives, automation and best practice whilst offering an expert viewpoint on talent assessments. This is not a recruiter position; it's about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.
+
+We have a number of mid-senior level openings in our team seeking the following:
+
+
+
+- Passion and drive to embed scientific approaches that deliver impact on how an organisation selects talent.
+- Strong behavioural interviewing techniques (competency based and psychometric assessments).
+- Excellent analytical problem solving ability to identify trends and patterns using SQL, statistical analysis or Python, BI tooling, etc.
+- An exceptional academic background including a Bachelors or Masters degree in a Psychology based subject.
+- A high level of personal organisation to work remotely and be effective.
+
+Location: This is a remote position based in the EMEA region
+
+What your day will look like
+
+As a Talent Scientist You Will
+
+
+
+- Drive talent analytics to provide our business with real-time insight, partnering with the business to help them move through their hiring processes efficiently.
+- Conduct in-depth behavioural talent interviews providing considerable insights into motivations and behaviours.
+- Build key relationships with global stakeholders to ensure we deliver against our hiring agenda, closely monitoring hiring activities, driving results and ensuring that there is consistency in our operational processes.
+- Drive data driven insights, making sure our decision making process is robust and supportive to inform our decisions.
+- Consider our employer brand and how our interactions with a candidate impacts their experience.
+- Review and streamline hiring processes and tools to drive continuous improvement.
+- Work with external third parties and platforms to ensure we maximise our return on investment.
+- Bring a passion for diversity and inclusion, ensuring we remove unconscious bias from our hiring process and ensuring our sourcing strategy underpins this.
+
+What we are looking for in you
+
+
+
+- An exceptional academic background from high school and university, with a Bachelors or Masters degree in a Psychology based subject.
+- Experience of hiring talent in the technology or consulting industry.
+- A highly data drive mindset with the ability to create measurable outcomes.
+- Passionate about how an organisation selects talent using scientific approaches with viewpoint on how to predict and measure hiring outcomes.
+- Strong analytical problem solving ability to identify trends and patterns using SQL, with Python and/or advanced statistical analysis preferable.
+- Exposure/appreciation of psychometric assessments, including interpretation.
+- Experience of conducting behavioural, competency based interviews with the ability to train stakeholders and advise on how to get the best out of an interview.
+- A high level of personal organisation and self drive to work remotely and be effective.
+- Willingness to travel to company events 2-4 times a year, for up to two weeks each.
+
+Other Skills You May Bring
+
+
+
+- Experience in sourcing and headhunting with the ability to teach our senior leadership team how to hunt for industry leaders.
+- Experience in statistical significance testing and experience in Bayesian inference and/or predictive analytics and ML.
+- Exposure to the following tools: LinkedIn Talent Insights, Greenhouse, DISC profiling, Superset.
+- Psychometric validity and reliability metrics.
+
+What we offer you
+
+We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.
+
+
+
+- Distributed work environment with twice-yearly team sprints in person
+- Personal learning and development budget of USD 2,000 per year
+- Annual compensation review
+- Recognition rewards
+- Annual holiday leave
+- Maternity and paternity leave
+- Employee Assistance Programme
+- Opportunity to travel to new locations to meet colleagues
+- Priority Pass, and travel upgrades for long haul company events
+
+About Canonical
+
+Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004. Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.
+
+Canonical is an equal opportunity employer
+
+We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.
+
+","Full-time","4488843957","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/talent-scientist-at-canonical-4488843957?position=4&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=ZRFZ8IFr0xLU4Uz4RZ5uKA%3D%3D","Muscat, Masqaţ, Oman","2026-11-09","1 day ago","/pYBeuhpGeTxXrDzueHXEw==","","Not Applicable","Talent Scientist","ZRFZ8IFr0xLU4Uz4RZ5uKA=="
+"200","","https://om.linkedin.com/company/this-is-oqep?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQG_pUPWFsIRgw/img-crop_100/B4DaGa8rU7HYAI-/0/1793600960035?e=2147483647&v=beta&t=Xf3AL0pm-g7W01Ul8a3Af3i-Lpzx_kyet5NjUNn-1vE","OQ Exploration & Production","<p><strong>Job title: </strong>Expert Performance &amp; Reporting</p><p><strong>Stream: </strong>Finance &amp; Procurement</p><p><strong>Function: </strong>Finance - Corporate Planning &amp; Performance</p><p><strong>Location: </strong>Oman - Muscat</p><p><strong>Budget control: </strong>*OPEX and/or CAPEX and/or Revenue amount as relevant*</p><p><strong>Reporting to: </strong>Manager, Performance &amp; Reporting</p><p><br></p><p><strong>Job purpose</strong></p><p>Act as the subject-matter expert for enterprise performance management and reporting within the Corporate Planning &amp; Performance function. The role designs, governs and continuously improves OQEP's performance-reporting framework, KPI architecture and management-information standards, so that the Executive Leadership Team and governance forums get accurate, timely, consistent and decision-useful performance information. It leads advanced variance and performance-driver analysis, gives independent challenge on performance results and narratives, and advises leadership on trends, risks, opportunities and corrective actions. It also strengthens reporting governance, data integrity, finance readiness and digital reporting capabilities across OQEP.</p><p><br></p><p>The position will act in accordance with the OQEP’s Mission, Vision, Values &amp; Strategies, as well as, policies, guidelines, and international standards, supported by an IT Technology platform, QHSE &amp; Energy Management System requirements standards, Omani’s government &amp; other legal justifications, and best international practices in consonance with national objectives.</p><p><br></p><p><strong>Main tasks and responsibilities</strong></p><ul><li>Act as OQEP's technical authority on enterprise performance management, management reporting and KPI governance.</li><li>Design and keep improving the performance-reporting framework, reporting calendars, standards, templates and governance processes for monthly, quarterly and annual cycles.</li><li>Own the corporate KPI architecture: definitions, calculation logic, weightings, thresholds, scoring rules, data sources, ownership and evidence requirements.</li><li>Lead KPI change control by assessing proposed changes, recommending decisions and keeping approved records up to date.</li><li>Lead advanced analysis of actual performance against budget, forecast, latest estimate and prior periods, identifying material variances, trends and underlying performance drivers.</li><li>Challenge variance explanations, assumptions and narratives independently, so that reported results are complete, consistent and evidence-based.</li><li>Advise the Head of Corporate Planning &amp; Performance and senior management on performance insights, risks, opportunities and recommended corrective actions.</li><li>Lead preparation of executive performance reports, dashboards and review materials for the Executive Leadership Team, Board committees and governance forums.</li><li>Govern performance-review action tracking, making sure actions are owned, followed up and closed on time.</li><li>Ensure integrity, traceability and auditability of reported data, adjustments and supporting evidence, and support internal and external audits and assurance reviews.</li><li>Lead finance-readiness activities for reporting cycles, including data availability, cut-off timing, reconciliations, reporting hierarchies, master data and system readiness.</li><li>Make sure organisational, portfolio, accounting and structural changes are accurately reflected in reporting hierarchies and performance reports.</li><li>Work with Enterprise Risk Management, Treasury and Business Finance so that risk, cash-flow and asset-level performance is integrated into enterprise reporting.</li><li>Drive the digitalisation and automation of performance reporting using BI tools, data analytics and ERP reporting capabilities.</li><li>Benchmark reporting and performance-management practices against industry peers and recommend improvements.</li><li>Mentor and coach Sr. Specialists, Specialists and reporting contributors, building capability and supporting Omanization without taking on formal direct-report responsibility.</li><li>Perform other similar duties as assigned by the Head of Corporate Planning &amp; Performance.</li></ul><p><br></p><p><strong>Key interactions</strong></p><p>Internal: Head of Corporate Planning &amp; Performance, Manager Performance &amp; Reporting, Corporate Planning &amp; Budgeting, Business Finance, Financial Control, Enterprise Risk Management, and IDS/SAP support.</p><p>External: External auditors, reporting-system vendors, and approved advisers.</p><p><br></p><p><strong>Notable Working Conditions. </strong>Office environment with intensive computer use and fixed monthly, quarterly, annual and governance reporting deadlines. Extended hours may occasionally be needed during reporting, audit or major governance cycles.</p><p><br></p><p><strong>Education requirements</strong></p><p>Minimum qualification is a Bachelor's degree in Finance, Accounting, Economics, Business Administration, or an equivalent relevant discipline. A post-graduate degree is preferred, and a relevant professional finance qualification (e.g., CMA, CPA, ACCA) is an advantage.</p><p><br></p><p><strong>Language</strong></p><p>Excellent written, read and spoken English is required.</p><p><br></p><p><strong>Background and experience</strong></p><p><br></p><ul><li>A minimum of 8+ years' relevant experience in enterprise performance reporting, FP&amp;A, management accounting or a related finance discipline.</li><li>Proven experience designing and governing performance-reporting frameworks and KPI architectures in large or complex organisations.</li><li>Advanced expertise in variance analysis, performance-driver analysis, management commentary and executive reporting.</li><li>Experience advising senior management and preparing materials for executive and Board-level governance forums.</li><li>Strong knowledge of budgets, forecasts, latest estimates, financial controls and reporting governance.</li><li>Advanced proficiency in ERP (SAP), BI tools, dashboards, advanced Excel and data analytics.</li><li>Experience in the oil and gas, energy or upstream sector is preferred.</li></ul><p><br></p><p><strong>Competencies and skills:</strong></p><p><br></p><p><strong><u>Behavioural Competencies:</u></strong></p><ul><li>Accountability and delivery focus.</li><li>Advanced analytical thinking and attention to detail.</li><li>Clear communication and presentation.</li><li>Constructive challenge and sound judgement.</li><li>Stakeholder coordination and collaboration.</li><li>Planning, organisation and deadline management.</li><li>Integrity, confidentiality and ethical conduct.</li><li>Initiative, adaptability and practical problem solving.</li><li>Continuous improvement and knowledge sharing.</li></ul><p><strong><u>Technical Competencies:</u></strong></p><ul><li>Enterprise performance and management reporting.</li><li>Budget, forecast and latest-estimate comparisons.</li><li>Variance and performance-driver analysis.</li><li>KPI definitions, calculations, scoring and change control.</li><li>Financial and operational data validation and reconciliation.</li><li>Management commentary, dashboards and executive presentations.</li><li>Finance readiness, reporting structures and master data.</li><li>Reporting governance, internal controls and audit trails.</li><li>ERP, BI tools, advanced Excel and data analytics.</li><li>Action tracking, assurance support and records management.</li></ul><p><br></p>","
+Job title: Expert Performance &amp; Reporting
+Stream: Finance &amp; Procurement
+Function: Finance - Corporate Planning &amp; Performance
+Location: Oman - Muscat
+Budget control: *OPEX and/or CAPEX and/or Revenue amount as relevant*
+Reporting to: Manager, Performance &amp; Reporting
+
+
+Job purpose
+Act as the subject-matter expert for enterprise performance management and reporting within the Corporate Planning &amp; Performance function. The role designs, governs and continuously improves OQEP's performance-reporting framework, KPI architecture and management-information standards, so that the Executive Leadership Team and governance forums get accurate, timely, consistent and decision-useful performance information. It leads advanced variance and performance-driver analysis, gives independent challenge on performance results and narratives, and advises leadership on trends, risks, opportunities and corrective actions. It also strengthens reporting governance, data integrity, finance readiness and digital reporting capabilities across OQEP.
+
+
+The position will act in accordance with the OQEP’s Mission, Vision, Values &amp; Strategies, as well as, policies, guidelines, and international standards, supported by an IT Technology platform, QHSE &amp; Energy Management System requirements standards, Omani’s government &amp; other legal justifications, and best international practices in consonance with national objectives.
+
+
+Main tasks and responsibilities
+
+- Act as OQEP's technical authority on enterprise performance management, management reporting and KPI governance.
+- Design and keep improving the performance-reporting framework, reporting calendars, standards, templates and governance processes for monthly, quarterly and annual cycles.
+- Own the corporate KPI architecture: definitions, calculation logic, weightings, thresholds, scoring rules, data sources, ownership and evidence requirements.
+- Lead KPI change control by assessing proposed changes, recommending decisions and keeping approved records up to date.
+- Lead advanced analysis of actual performance against budget, forecast, latest estimate and prior periods, identifying material variances, trends and underlying performance drivers.
+- Challenge variance explanations, assumptions and narratives independently, so that reported results are complete, consistent and evidence-based.
+- Advise the Head of Corporate Planning &amp; Performance and senior management on performance insights, risks, opportunities and recommended corrective actions.
+- Lead preparation of executive performance reports, dashboards and review materials for the Executive Leadership Team, Board committees and governance forums.
+- Govern performance-review action tracking, making sure actions are owned, followed up and closed on time.
+- Ensure integrity, traceability and auditability of reported data, adjustments and supporting evidence, and support internal and external audits and assurance reviews.
+- Lead finance-readiness activities for reporting cycles, including data availability, cut-off timing, reconciliations, reporting hierarchies, master data and system readiness.
+- Make sure organisational, portfolio, accounting and structural changes are accurately reflected in reporting hierarchies and performance reports.
+- Work with Enterprise Risk Management, Treasury and Business Finance so that risk, cash-flow and asset-level performance is integrated into enterprise reporting.
+- Drive the digitalisation and automation of performance reporting using BI tools, data analytics and ERP reporting capabilities.
+- Benchmark reporting and performance-management practices against industry peers and recommend improvements.
+- Mentor and coach Sr. Specialists, Specialists and reporting contributors, building capability and supporting Omanization without taking on formal direct-report responsibility.
+- Perform other similar duties as assigned by the Head of Corporate Planning &amp; Performance.
+
+
+Key interactions
+Internal: Head of Corporate Planning &amp; Performance, Manager Performance &amp; Reporting, Corporate Planning &amp; Budgeting, Business Finance, Financial Control, Enterprise Risk Management, and IDS/SAP support.
+External: External auditors, reporting-system vendors, and approved advisers.
+
+
+Notable Working Conditions. Office environment with intensive computer use and fixed monthly, quarterly, annual and governance reporting deadlines. Extended hours may occasionally be needed during reporting, audit or major governance cycles.
+
+
+Education requirements
+Minimum qualification is a Bachelor's degree in Finance, Accounting, Economics, Business Administration, or an equivalent relevant discipline. A post-graduate degree is preferred, and a relevant professional finance qualification (e.g., CMA, CPA, ACCA) is an advantage.
+
+
+Language
+Excellent written, read and spoken English is required.
+
+
+Background and experience
+
+
+
+- A minimum of 8+ years' relevant experience in enterprise performance reporting, FP&amp;A, management accounting or a related finance discipline.
+- Proven experience designing and governing performance-reporting frameworks and KPI architectures in large or complex organisations.
+- Advanced expertise in variance analysis, performance-driver analysis, management commentary and executive reporting.
+- Experience advising senior management and preparing materials for executive and Board-level governance forums.
+- Strong knowledge of budgets, forecasts, latest estimates, financial controls and reporting governance.
+- Advanced proficiency in ERP (SAP), BI tools, dashboards, advanced Excel and data analytics.
+- Experience in the oil and gas, energy or upstream sector is preferred.
+
+
+Competencies and skills:
+
+
+Behavioural Competencies:
+
+- Accountability and delivery focus.
+- Advanced analytical thinking and attention to detail.
+- Clear communication and presentation.
+- Constructive challenge and sound judgement.
+- Stakeholder coordination and collaboration.
+- Planning, organisation and deadline management.
+- Integrity, confidentiality and ethical conduct.
+- Initiative, adaptability and practical problem solving.
+- Continuous improvement and knowledge sharing.
+Technical Competencies:
+
+- Enterprise performance and management reporting.
+- Budget, forecast and latest-estimate comparisons.
+- Variance and performance-driver analysis.
+- KPI definitions, calculations, scoring and change control.
+- Financial and operational data validation and reconciliation.
+- Management commentary, dashboards and executive presentations.
+- Finance readiness, reporting structures and master data.
+- Reporting governance, internal controls and audit trails.
+- ERP, BI tools, advanced Excel and data analytics.
+- Action tracking, assurance support and records management.
+
+","Full-time","4475697345","Oil and Gas","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019","Maryam Al Saadi","https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2","https://om.linkedin.com/in/maryam-al-saadi-b2b5663a1",,"https://om.linkedin.com/jobs/view/expert-performance-reporting-at-oq-exploration-production-4475697345?position=10&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=CgjKdLUEJKqXPJk3wuqIyA%3D%3D","Muscat, Masqaţ, Oman","2026-10-12","4 weeks ago","/pYBeuhpGeTxXrDzueHXEw==","","Associate","Expert Performance & Reporting","CgjKdLUEJKqXPJk3wuqIyA=="
+"200","","https://om.linkedin.com/company/bank-nizwa?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQExDBxFz0WBGQ/company-logo_100_100/B4DZtp4orRJkAU-/0/1767008013642?e=2147483647&v=beta&t=Bee_0sZecxoSjMFC9gqAH2Rht4yGG5yHXeBAjB7b9Jc","Bank Nizwa","<p><strong>Job Purpose:</strong></p><p><br></p><p>Business Intelligence Manager is responsible for collecting, analysing and interpreting data to support strategic and operational decision making, which requires understanding of different business lines, products and services, and market needs.</p><p>The role focuses on turning market data sets into clear reports and performance measures that keep businesses informed, up to date, and provide improvement measures. He/She should be able to work with cross-functional departments, have the ability to source and explain data in a meaningful manner. BI Manager should assist business heads in scanning the market for business opportunities, growth areas, sectoral projects, market trends and information, and provide guidance on reporting metrics, gaps to address and growth strategies.</p><p>He/She will also be responsible to address any concerns, questions and requests raised by the management or business heads. Developing a solid understanding of the bank and its need is essential; to do so the candidate should be aware of the firm’s Strategy, gaps, and business trajectory.</p><p>Furthermore, the candidate should possess technical skills needed to build BI, dashboards.</p><p><br></p><p><strong>Main Tasks &amp; Accountabilities:</strong></p><p><br></p><p>-Gather, clean and validate data from multiple external and internal sources to ensure accuracy and consistency for reporting.</p><p>-Design, produce and maintain regular and ad hoc management reports and executive summaries.</p><p>-Develop meaningful performance indicators and metrics that align with business objectives.</p><p>-Translate business questions into analytical requirements and appropriate reporting specifications.</p><p>-Create clear, concise visualizations and narrative summaries to support stakeholder decision making.</p><p>-Investigate data anomalies and implement corrective actions to address data quality issues.</p><p>-Collaborate with business units to gather requirements and refine reporting priorities.</p><p>-Document data sources, definitions and calculation methodologies for transparency and repeatability.</p><p>-Support planning cycles and business reviews with timely analytical inputs and scenario analysis.</p><p>-Monitor key trends and provide proactive insight into risks and opportunities affecting performance.</p><p>-Prioritize and manage multiple requests while meeting agreed deadlines and quality standards.</p><p>-Link the banks Strategy to business opportunities in the market and provide guidance on how to address them.</p><p>-Have clear understanding of local regulations, banking laws, financial knowledge, banking business model, and able to link the above to the firms overall objectives.</p><p>-Build MIS and dashboards for senior management.</p><p>-Keep track of business KPIs vis-à-vis budget, and forecast.</p><p>-Work closely with Finance to develop a clear understanding of business yield, cost, budgets, and performance. BI analyst will be responsible to relay this information to business heads in a meaningful manner.</p><p>-Bi analyst is expected to liaise and work closely with PMO, IT, Finance, Risk, Compliance on various matters related to developing business strategies.</p><p>-Assist head of Strategy in developing robust business strategies, and execution methods.</p><p>-Possess a strong understanding and usage of AI tools and software.</p><li></li><p><strong>Dashboard and Analysis:</strong></p><p><br></p><p>-Develop and maintain interactive dashboards and reports to provide insights into key business metrics and performance indicators.</p><p>-Analyse complex datasets to identify trends, patterns, and opportunities for optimization.</p><p>-Collaborate with stakeholders to understand their reporting needs and ensure that dashboard solutions meet business requirements.</p><p>-Business Enhancement.</p><li></li><p><strong>Task Automation:</strong></p><p>-Identify repetitive manual tasks and processes that can be automated to improve efficiency and productivity.</p><p>-Design, develop, and implement automated solutions using business intelligence tools and scripting languages.</p><p>-Monitor automated processes to ensure accuracy, reliability, and compliance with organizational standards.</p><p>-Lead and participate in business intelligence projects from inception to completion.</p><p>-Define project scope, objectives, deliverables, and timelines in consultation with key stakeholders.</p><p>-Coordinate project activities, allocate resources, track progress, and manage risks to ensure successful project outcomes.</p><p><br></p><p><strong>Task Force Collaboration:</strong></p><li></li><p>-Facilitate cross-functional collaboration by forming task forces to address specific business challenges or opportunities.</p><p>-Define the objectives, scope, and responsibilities of each task force to ensure alignment with organizational goals.</p><p>-Foster effective communication and teamwork among task force members to drive innovation and achieve desired outcomes.</p><li></li><p><strong>Education Level – Minimum</strong></p><p><br></p><p>-Bachelors in either business, Finance, economics, big data and AI, Computer science, information systems Strategy, or equivalent.</p><p><br></p><p><strong>Work Experience</strong></p><li></li><p>-Minimum 8 years' experience</p><p><br></p><p><strong>General Competencies</strong></p><p><br></p><p>-Market &amp; Business understanding</p><p>-Strong communication skills</p><p>-Proficient in excel, AI and dashboards. Ability to analyse data and interpret them correctly, and link to overall firm objectives.</p><p>-Proven experience in dashboard development, data analysis, task automation, project management, and cross-functional collaboration.</p><p>-Proficiency in business intelligence tools such as Tableau, Power BI, or similar platforms.</p><p>-Strong analytical skills with the ability to interpret complex data and extract actionable insights.</p><p>-Experience with scripting languages such as Python and SQL, and automation tools for process optimization.</p><p>-Excellent project management skills, including the ability to plan, organize, and prioritize tasks effectively.</p><p>-Strong communication, interpersonal, and problem-solving skills with the ability to work collaboratively in a team environment.</p><li></li>","
+Job Purpose:
+
+
+Business Intelligence Manager is responsible for collecting, analysing and interpreting data to support strategic and operational decision making, which requires understanding of different business lines, products and services, and market needs.
+The role focuses on turning market data sets into clear reports and performance measures that keep businesses informed, up to date, and provide improvement measures. He/She should be able to work with cross-functional departments, have the ability to source and explain data in a meaningful manner. BI Manager should assist business heads in scanning the market for business opportunities, growth areas, sectoral projects, market trends and information, and provide guidance on reporting metrics, gaps to address and growth strategies.
+He/She will also be responsible to address any concerns, questions and requests raised by the management or business heads. Developing a solid understanding of the bank and its need is essential; to do so the candidate should be aware of the firm’s Strategy, gaps, and business trajectory.
+Furthermore, the candidate should possess technical skills needed to build BI, dashboards.
+
+
+Main Tasks &amp; Accountabilities:
+
+
+-Gather, clean and validate data from multiple external and internal sources to ensure accuracy and consistency for reporting.
+-Design, produce and maintain regular and ad hoc management reports and executive summaries.
+-Develop meaningful performance indicators and metrics that align with business objectives.
+-Translate business questions into analytical requirements and appropriate reporting specifications.
+-Create clear, concise visualizations and narrative summaries to support stakeholder decision making.
+-Investigate data anomalies and implement corrective actions to address data quality issues.
+-Collaborate with business units to gather requirements and refine reporting priorities.
+-Document data sources, definitions and calculation methodologies for transparency and repeatability.
+-Support planning cycles and business reviews with timely analytical inputs and scenario analysis.
+-Monitor key trends and provide proactive insight into risks and opportunities affecting performance.
+-Prioritize and manage multiple requests while meeting agreed deadlines and quality standards.
+-Link the banks Strategy to business opportunities in the market and provide guidance on how to address them.
+-Have clear understanding of local regulations, banking laws, financial knowledge, banking business model, and able to link the above to the firms overall objectives.
+-Build MIS and dashboards for senior management.
+-Keep track of business KPIs vis-à-vis budget, and forecast.
+-Work closely with Finance to develop a clear understanding of business yield, cost, budgets, and performance. BI analyst will be responsible to relay this information to business heads in a meaningful manner.
+-Bi analyst is expected to liaise and work closely with PMO, IT, Finance, Risk, Compliance on various matters related to developing business strategies.
+-Assist head of Strategy in developing robust business strategies, and execution methods.
+-Possess a strong understanding and usage of AI tools and software.
+- 
+Dashboard and Analysis:
+
+
+-Develop and maintain interactive dashboards and reports to provide insights into key business metrics and performance indicators.
+-Analyse complex datasets to identify trends, patterns, and opportunities for optimization.
+-Collaborate with stakeholders to understand their reporting needs and ensure that dashboard solutions meet business requirements.
+-Business Enhancement.
+- 
+Task Automation:
+-Identify repetitive manual tasks and processes that can be automated to improve efficiency and productivity.
+-Design, develop, and implement automated solutions using business intelligence tools and scripting languages.
+-Monitor automated processes to ensure accuracy, reliability, and compliance with organizational standards.
+-Lead and participate in business intelligence projects from inception to completion.
+-Define project scope, objectives, deliverables, and timelines in consultation with key stakeholders.
+-Coordinate project activities, allocate resources, track progress, and manage risks to ensure successful project outcomes.
+
+
+Task Force Collaboration:
+- 
+-Facilitate cross-functional collaboration by forming task forces to address specific business challenges or opportunities.
+-Define the objectives, scope, and responsibilities of each task force to ensure alignment with organizational goals.
+-Foster effective communication and teamwork among task force members to drive innovation and achieve desired outcomes.
+- 
+Education Level – Minimum
+
+
+-Bachelors in either business, Finance, economics, big data and AI, Computer science, information systems Strategy, or equivalent.
+
+
+Work Experience
+- 
+-Minimum 8 years' experience
+
+
+General Competencies
+
+
+-Market &amp; Business understanding
+-Strong communication skills
+-Proficient in excel, AI and dashboards. Ability to analyse data and interpret them correctly, and link to overall firm objectives.
+-Proven experience in dashboard development, data analysis, task automation, project management, and cross-functional collaboration.
+-Proficiency in business intelligence tools such as Tableau, Power BI, or similar platforms.
+-Strong analytical skills with the ability to interpret complex data and extract actionable insights.
+-Experience with scripting languages such as Python and SQL, and automation tools for process optimization.
+-Excellent project management skills, including the ability to plan, organize, and prioritize tasks effectively.
+-Strong communication, interpersonal, and problem-solving skills with the ability to work collaboratively in a team environment.
+- ","Full-time","4484323601","Banking","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019","Omaima Al Zadjali","https://media.licdn.com/dms/image/v2/D4E03AQExCEWoBL6pSg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1704881565141?e=2147483647&v=beta&t=DBNUv5cQwkVj-VyG-D0qZrpjY5w50Gm3_CAFqphOMio","https://om.linkedin.com/in/omaima-al-zadjali-b1914b56","Deputy Manager – Talent Acquisition & ER at Bank Nizwa, Assoc CIPD","https://om.linkedin.com/jobs/view/manager-business-intelligence-at-bank-nizwa-4484323601?position=5&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=ycWrz3vzwII7XIcJtOP6Gw%3D%3D","Muscat, Masqaţ, Oman","2026-11-02","1 week ago","/pYBeuhpGeTxXrDzueHXEw==","","Mid-Senior level","Manager - Business Intelligence","ycWrz3vzwII7XIcJtOP6Gw=="
+"25","","https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_100_100/company-logo_100_100/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=17jhZvUOD-0vAJw3nIGnkBiYtBbXfEriIhIo6TfDmzc","Canonical","The Workplace Engineering function sits at the intersection of traditional HR analytics and modern Product Engineering. We transform raw workforce data into a suite of ""People Products"" that drive high performance. We don’t just ""report"" on what happened; we engineer the tools and insights that determine what happens next.<br><br>This new role will report directly to the Global Head of Workplace Engineering, and sits within our Data discipline inside of our People department. Experienced data professionals at Canonical live at the intersection of software, data, and the business. They don't just help surface analytic artifacts; they help transform them into a strategic asset that elevates decision making and innovation across our global operations (e.g., sales, marketing, engineering, and human resources). They balance technical precision with business pragmatism, designing and iterating on experiments, automations, and products that transform insights into valued outcomes. They shape tomorrow's AI/Data stack in open source, ensuring that Canonical remains at the forefront of data-driven excellence. Their curiosity is contagious and has an amplifying effect on data literacy and stewardship across the business teams they support.<br><br>Location: This is a remote role based in the AMER or EMEA Region.<br><br>The role entails<br><br><ul><li>Multi-Disciplinary Leadership: Lead and mentor a specialized squad of People Data Scientists, Software Engineers, and UX Designers. You aren't just managing analysts; you are leading a product squad.</li><li>Product Ownership on People Science: Bridge the gap between ""HR-speak"" and ""Dev-speak"", ensuring engineers understand the human behavioral intent behind the code.</li><li>Strategic Insight &amp; Business Outcomes: Move beyond descriptive metrics (e.g., turnover rate) to predictive and prescriptive insights (e.g., predicting attrition risk based on ""Time-Product"" engagement data).</li><li>Data Stewardship &amp; Product Storytelling: Act as the ""Translator-in-Chief"". Take complex data models and turn them into compelling narratives. Lead the development of AI Agents that can surface insights to managers in real-time. Ensure the ""People Data Stack"" is secure, GDPR/privacy-compliant, and acts as a ""Single Source of Truth"" across all People related offerings, products and services.</li><li>“Effectiveness at Work” Strategy: Identify opportunities to leverage “High Tech” solutions in our People offerings, and free up more time for “High Touch”, human involvement, thereby maximizing human value.<br><br></li></ul>What we are looking for in you<br><br><ul><li>Background in data science, mathematics, or engineering, skilled in advanced statistics, data wrangling/science, databases (SQL, etc.) or software engineering.</li><li>Strength in coding/scripting languages (Python, R, JavaScript, etc.), software engineering, visualization (e.g. Superset, Tableau), and automation.</li><li>Ability to translate business questions to key research objectives.</li><li>Ability to identify the best methodology to execute research, synthesize and analyze findings.</li><li>Proven ability to lead and drive others to execute against well planned roadmaps, with a strong mentor/coaching mindset. </li><li>Willingness to examine the status quo and be resilient in the face of challenges.</li><li>Ambition to build tomorrow's AI/Data stack in open source.</li><li>An exceptional academic track record from high school and university.</li><li>Business level written and spoken English.</li><li>Sincere personal motivation aligned with our mission.</li><li>International travel 2-4 times a year for company events up to two weeks long.<br><br></li></ul>In addition we expect that you will match our values, by being:<br><br><ul><li>Precise, taking care to deliver correctness and clarity.</li><li>Reliable, delivering high quality work that builds trust and confidence.</li><li>Accessible, collaborating to build products and systems that are usable.</li><li>Adroit, blending enthusiasm, knowledge, adaptability, style and character.<br><br></li></ul>Nice-to-have skills<br><br><ul><li>Experience with dbt (Data Build Tool), Airbyte, Ranger, Superset, Temporal, or Trino</li><li>Basic understanding of containerization technologies such as Docker and Kubernetes</li><li>Agentic Engineering</li><li>Product management</li><li>User experience and design<br><br></li></ul>What we offer colleagues<br><br>We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.<br><br><ul><li>Distributed work environment with twice-yearly team sprints in person</li><li>Personal learning and development budget of USD 2,000 per year</li><li>Bi-annual compensation review</li><li>Company recognition rewards</li><li>40 days annual leave per annum, including public holidays and our All Company holiday periods</li><li>Maternity and paternity leave</li><li>Team Member Assistance Program &amp; Wellness Platform</li><li>Opportunity to travel to new locations to meet colleagues, with Priority Pass for lounge access<br><br></li></ul><strong>About Canonical<br><br></strong>Canonical is a pioneering tech firm at the forefront of the global move to open source. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. We are founder-led, profitable, and growing.<br><br>Powered by worldwide distributed collaboration since our inception in 2004, we believe tech and business leadership can emerge anywhere. We have no central headquarters. Most of us work from home, but we are exceptionally disciplined about this. We have very high expectations of all colleagues, and are champions of excellence. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.<br><br>Canonical is an equal opportunity employer<br><br>We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.","The Workplace Engineering function sits at the intersection of traditional HR analytics and modern Product Engineering. We transform raw workforce data into a suite of ""People Products"" that drive high performance. We don’t just ""report"" on what happened; we engineer the tools and insights that determine what happens next.
+
+This new role will report directly to the Global Head of Workplace Engineering, and sits within our Data discipline inside of our People department. Experienced data professionals at Canonical live at the intersection of software, data, and the business. They don't just help surface analytic artifacts; they help transform them into a strategic asset that elevates decision making and innovation across our global operations (e.g., sales, marketing, engineering, and human resources). They balance technical precision with business pragmatism, designing and iterating on experiments, automations, and products that transform insights into valued outcomes. They shape tomorrow's AI/Data stack in open source, ensuring that Canonical remains at the forefront of data-driven excellence. Their curiosity is contagious and has an amplifying effect on data literacy and stewardship across the business teams they support.
+
+Location: This is a remote role based in the AMER or EMEA Region.
+
+The role entails
+
+
+
+- Multi-Disciplinary Leadership: Lead and mentor a specialized squad of People Data Scientists, Software Engineers, and UX Designers. You aren't just managing analysts; you are leading a product squad.
+- Product Ownership on People Science: Bridge the gap between ""HR-speak"" and ""Dev-speak"", ensuring engineers understand the human behavioral intent behind the code.
+- Strategic Insight &amp; Business Outcomes: Move beyond descriptive metrics (e.g., turnover rate) to predictive and prescriptive insights (e.g., predicting attrition risk based on ""Time-Product"" engagement data).
+- Data Stewardship &amp; Product Storytelling: Act as the ""Translator-in-Chief"". Take complex data models and turn them into compelling narratives. Lead the development of AI Agents that can surface insights to managers in real-time. Ensure the ""People Data Stack"" is secure, GDPR/privacy-compliant, and acts as a ""Single Source of Truth"" across all People related offerings, products and services.
+- “Effectiveness at Work” Strategy: Identify opportunities to leverage “High Tech” solutions in our People offerings, and free up more time for “High Touch”, human involvement, thereby maximizing human value.
+
+What we are looking for in you
+
+
+
+- Background in data science, mathematics, or engineering, skilled in advanced statistics, data wrangling/science, databases (SQL, etc.) or software engineering.
+- Strength in coding/scripting languages (Python, R, JavaScript, etc.), software engineering, visualization (e.g. Superset, Tableau), and automation.
+- Ability to translate business questions to key research objectives.
+- Ability to identify the best methodology to execute research, synthesize and analyze findings.
+- Proven ability to lead and drive others to execute against well planned roadmaps, with a strong mentor/coaching mindset. 
+- Willingness to examine the status quo and be resilient in the face of challenges.
+- Ambition to build tomorrow's AI/Data stack in open source.
+- An exceptional academic track record from high school and university.
+- Business level written and spoken English.
+- Sincere personal motivation aligned with our mission.
+- International travel 2-4 times a year for company events up to two weeks long.
+
+In addition we expect that you will match our values, by being:
+
+
+
+- Precise, taking care to deliver correctness and clarity.
+- Reliable, delivering high quality work that builds trust and confidence.
+- Accessible, collaborating to build products and systems that are usable.
+- Adroit, blending enthusiasm, knowledge, adaptability, style and character.
+
+Nice-to-have skills
+
+
+
+- Experience with dbt (Data Build Tool), Airbyte, Ranger, Superset, Temporal, or Trino
+- Basic understanding of containerization technologies such as Docker and Kubernetes
+- Agentic Engineering
+- Product management
+- User experience and design
+
+What we offer colleagues
+
+We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.
+
+
+
+- Distributed work environment with twice-yearly team sprints in person
+- Personal learning and development budget of USD 2,000 per year
+- Bi-annual compensation review
+- Company recognition rewards
+- 40 days annual leave per annum, including public holidays and our All Company holiday periods
+- Maternity and paternity leave
+- Team Member Assistance Program &amp; Wellness Platform
+- Opportunity to travel to new locations to meet colleagues, with Priority Pass for lounge access
+
+About Canonical
+
+Canonical is a pioneering tech firm at the forefront of the global move to open source. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. We are founder-led, profitable, and growing.
+
+Powered by worldwide distributed collaboration since our inception in 2004, we believe tech and business leadership can emerge anywhere. We have no central headquarters. Most of us work from home, but we are exceptionally disciplined about this. We have very high expectations of all colleagues, and are champions of excellence. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.
+
+Canonical is an equal opportunity employer
+
+We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.","Full-time","4489650141","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/manager-people-analytics-at-canonical-4489650141?position=2&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=xkKCyfi%2BJn%2BhH99KaXtSZQ%3D%3D","Muscat, Masqaţ, Oman","2026-11-10","2 hours ago","/pYBeuhpGeTxXrDzueHXEw==","","Not Applicable","Manager, People Analytics","xkKCyfi+Jn+hH99KaXtSZQ=="
+"200","","https://ae.linkedin.com/company/mednet-uae?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQE7_5twmAIxHA/company-logo_100_100/B4DZWu8jTMG8AQ-/0/1742396864255/mednet_uae_logo?e=2147483647&v=beta&t=IrDWHyybCajeHRZE2_BsHeOpY9DP4P7nRtnEkKuo8TA","MedNet Global Healthcare Solutions LLC","<p>As a member of Munich Re the MedNet Global Health Care Solutions L.L.C. is one of the leading managed care service organizations that caters to healthcare needs. We are currently looking for a “Data Analyst” Responsible for the preparation and execution of data analysis, statistical evaluation, and root cause analysis in the functional business areas.</p><p><br></p><p><strong>Your Job: </strong></p><ul><li>Assist all operational departments in extraction and analysis of data gathered from Business Intelligence Tools.</li><li>Discuss with all business units the new trends in the market and developing new reports can help the business units in achieving their identified targets.</li><li>Create and build new reports and Dashboards which serve business needs internally and externally</li><li>Interpret results and prepare power point presentations as and when required for business / client meetings.</li><li>Develop all regulatory reports in an automation way that can be generated based on identified frequency.</li><li>Handle all other tasks / projects assigned by the Department head.</li><li>Consolidate all data available into one center and identify all relationships.</li><li>Develop a triggering report that assists other stakeholders to review their processes for any updates if any.</li></ul><p><br></p><p><strong>Your profile:</strong></p><p>Minimum Qualifications:</p><ul><li>B.Sc. Degree. Computer Science/statistics, mathematics with emphasis on applied mathematics or informatics</li></ul><p>Minimum Experience:</p><ul><li>3-4 years of experience in area of data analysis. Experience in Healthcare data analysis would be a plus</li><li>Advanced technical skills in Microsoft Excel, Access and OBIEE is essential. Other platforms knowledge such as Tableau, Power BI and any data modeling is a plus</li><li>Knowledge in SQL, Python and R. Advanced knowledge of relational databases.</li></ul><p><br></p><p><strong>*Munich Re not only stands for fairness with regard to its clients; it is also an equal opportunity employer.</strong></p>","
+As a member of Munich Re the MedNet Global Health Care Solutions L.L.C. is one of the leading managed care service organizations that caters to healthcare needs. We are currently looking for a “Data Analyst” Responsible for the preparation and execution of data analysis, statistical evaluation, and root cause analysis in the functional business areas.
+
+
+Your Job: 
+
+- Assist all operational departments in extraction and analysis of data gathered from Business Intelligence Tools.
+- Discuss with all business units the new trends in the market and developing new reports can help the business units in achieving their identified targets.
+- Create and build new reports and Dashboards which serve business needs internally and externally
+- Interpret results and prepare power point presentations as and when required for business / client meetings.
+- Develop all regulatory reports in an automation way that can be generated based on identified frequency.
+- Handle all other tasks / projects assigned by the Department head.
+- Consolidate all data available into one center and identify all relationships.
+- Develop a triggering report that assists other stakeholders to review their processes for any updates if any.
+
+
+Your profile:
+Minimum Qualifications:
+
+- B.Sc. Degree. Computer Science/statistics, mathematics with emphasis on applied mathematics or informatics
+Minimum Experience:
+
+- 3-4 years of experience in area of data analysis. Experience in Healthcare data analysis would be a plus
+- Advanced technical skills in Microsoft Excel, Access and OBIEE is essential. Other platforms knowledge such as Tableau, Power BI and any data modeling is a plus
+- Knowledge in SQL, Python and R. Advanced knowledge of relational databases.
+
+
+*Munich Re not only stands for fairness with regard to its clients; it is also an equal opportunity employer.","Full-time","4484014786","Insurance","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/data-analyst-at-mednet-global-healthcare-solutions-llc-4484014786?position=3&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=ZdW%2FljvO3GhxkwM5OreI3Q%3D%3D","Muscat, Masqaţ, Oman","2026-10-27","2 weeks ago","/pYBeuhpGeTxXrDzueHXEw==","","Mid-Senior level","Data Analyst","ZdW/ljvO3GhxkwM5OreI3Q=="
+"200","","https://uk.linkedin.com/company/bp?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQFJIiZN5WCYAA/company-logo_100_100/company-logo_100_100/0/1719826788213/bp_logo?e=2147483647&v=beta&t=chwRDx3Wkj2QL4eIGlQZY00gZ6Yz1xdirKfLTBpvGS0","bp","<strong>Entity<br><br></strong>Technology<br><br><strong>Job Family Group<br><br></strong>IT&amp;S Group<br><br><strong>Job Description<br><br></strong><strong>About the team<br><br></strong>The Forward Deployed Engineering (FDE) team is bp Upstream’s embedded delivery capability. We forward-deploy AI-enabled data scientists and engineers directly into an operating region, working shoulder-to-shoulder with the business to solve real problems in days, not quarters — and to validate the value before investment is committed. Each team member owns solutions end-to-end (the person who frames the problem is the person who ships and sustains it), builds deep domain knowledge in-region, and works alongside AI tooling to punch far beyond the weight of a small team. It is a federated model: centrally governed, locally executed, and AI-enabled by design.<br><br><strong>The role<br><br></strong>As a Data Scientist in the FDE team, you are embedded with one of bp’s Upstream operating regions, working alongside experienced data scientists and business customers to build and deliver data science and AI solutions to real operational problems. You’ll take ownership of well-defined pieces of work — from exploring live data and building models through to helping users adopt what you’ve built — and grow quickly into owning solutions end-to-end. With AI tooling, the Foundry Fellowship and hands-on coaching behind you, this is a role for someone who wants to learn fast, ship real things and see their work make a difference. Put simply, your job is to help turn data into decisions.<br><br>This is a fresh graduate opportunity for Omani nationals looking to start their career in data science and AI.<br><br><strong>What You’ll Do<br><br></strong><ul><li>Work with business customers and senior team members in-region to understand operational problems and translate them into clear, data-driven questions. </li><li>Explore, clean and prepare live operational data, and build analyses, models and proofs-of-concept that answer those questions. </li><li>Apply data science, machine learning and AI techniques to deliver measurable outcomes — cost reduced, hours freed, safety improved, production protected. </li><li>Take ownership of defined workstreams within a solution, with increasing autonomy, through development, iteration and adoption. </li><li>Use AI tooling as a “virtual team member” to accelerate build and learning, compressing development time. </li><li>Support business users to adopt solutions, explaining results clearly and capturing feedback to improve what we build. </li><li>Follow good engineering, data science and AI governance practice, keeping work secure, well-documented and easy to hand over. <br><br></li></ul><strong>What You’ll Bring (essential)<br><br></strong><ul><li>Hands-on experience in data science, machine learning or analytics (including internships, placements, graduate schemes or relevant postgraduate research). </li><li>A degree in a quantitative field (e.g. computer science, statistics, mathematics, engineering, physics) or equivalent practical experience. </li><li>Solid programming skills in Python (and/or R) and SQL, with experience building models and working with real-world data. </li><li>A grounding in core statistics and machine learning methods, and the curiosity to apply them to messy, practical problems. </li><li>The ability to communicate findings clearly to non-technical audiences and work collaboratively with business stakeholders. </li><li>A customer-centric, pragmatic mindset with a bias for delivering value and a willingness to take ownership. </li><li>A strong learning mindset — open to feedback, comfortable with ambiguity and keen to use AI tooling to accelerate delivery. <br><br></li></ul><strong>Nice to have<br><br></strong><ul><li>Experience with Palantir Foundry (Ontology, AIP) — helpful, but this will be built in role through the Foundry Fellowship and on-the-job coaching. </li><li>Experience with AI-assisted coding tools (e.g. Claude Code, Copilot). </li><li>Exposure to cloud platforms, version control and basic MLOps / productionisation practice. </li><li>Interest in, or exposure to, operational Upstream domains (production, operations, maintenance &amp; reliability, wells, subsurface or procurement). </li><li>Experience energy industry is nice to have. <br><br></li></ul><strong>Why join us<br><br></strong>You’ll learn by doing — embedded with the business, working on real problems with real users, and supported by experienced data scientists who’ll coach you as you grow. With AI tooling, the Foundry Fellowship and a supportive central team behind you, you’ll build your capability fast, take on more ownership quickly and see the value of your work land with the people who use it.<br><br><strong>Travel Requirement<br><br></strong>Up to 10% travel should be expected with this role<br><br><strong>Relocation Assistance:<br><br></strong>This role is not eligible for relocation<br><br><strong>Remote Type<br><br></strong>This position is a hybrid of office/remote working<br><br><strong>Skills<br><br></strong>Cloud Platforms, Cloud Platforms, Collaboration, Communication, Configuration management and release, Continuous deployment and release, Creating a high performing team, Database Design, Digital Project Management, Documentation and knowledge sharing, Emerging technology monitoring, Facilitation, Information Security, Mentoring, Metrics definition and instrumentation, NoSql data modelling, Problem Solving, Relational Data Modeling, Risk Management, Scripting, Secure development, Service operations and resiliency, Software Design and Development, Solution Architecture, Source control and code management {+ 5 more}<br><br><strong>Legal Disclaimer<br><br></strong>We are an equal opportunity employer. We do not discriminate on the basis of protected characteristics like race, religion, color, sex, national origin, sexual orientation, veteran status or disability status. Individuals with an accessibility need may request an adjustment/accommodation related to bp’s recruiting process (e.g., accessing the job application, completing required assessments, participating in telephone screenings or interviews, etc.). If you would like to request an adjustment/accommodation related to the recruitment process, please contact us.<br><br>If you are selected for a position and depending upon your role, your employment may be contingent upon adherence to local policy. This may include pre-placement drug screening, medical review of physical fitness for the role, and background checks.","Entity
+
+Technology
+
+Job Family Group
+
+IT&amp;S Group
+
+Job Description
+
+About the team
+
+The Forward Deployed Engineering (FDE) team is bp Upstream’s embedded delivery capability. We forward-deploy AI-enabled data scientists and engineers directly into an operating region, working shoulder-to-shoulder with the business to solve real problems in days, not quarters — and to validate the value before investment is committed. Each team member owns solutions end-to-end (the person who frames the problem is the person who ships and sustains it), builds deep domain knowledge in-region, and works alongside AI tooling to punch far beyond the weight of a small team. It is a federated model: centrally governed, locally executed, and AI-enabled by design.
+
+The role
+
+As a Data Scientist in the FDE team, you are embedded with one of bp’s Upstream operating regions, working alongside experienced data scientists and business customers to build and deliver data science and AI solutions to real operational problems. You’ll take ownership of well-defined pieces of work — from exploring live data and building models through to helping users adopt what you’ve built — and grow quickly into owning solutions end-to-end. With AI tooling, the Foundry Fellowship and hands-on coaching behind you, this is a role for someone who wants to learn fast, ship real things and see their work make a difference. Put simply, your job is to help turn data into decisions.
+
+This is a fresh graduate opportunity for Omani nationals looking to start their career in data science and AI.
+
+What You’ll Do
+
+
+
+- Work with business customers and senior team members in-region to understand operational problems and translate them into clear, data-driven questions. 
+- Explore, clean and prepare live operational data, and build analyses, models and proofs-of-concept that answer those questions. 
+- Apply data science, machine learning and AI techniques to deliver measurable outcomes — cost reduced, hours freed, safety improved, production protected. 
+- Take ownership of defined workstreams within a solution, with increasing autonomy, through development, iteration and adoption. 
+- Use AI tooling as a “virtual team member” to accelerate build and learning, compressing development time. 
+- Support business users to adopt solutions, explaining results clearly and capturing feedback to improve what we build. 
+- Follow good engineering, data science and AI governance practice, keeping work secure, well-documented and easy to hand over. 
+
+What You’ll Bring (essential)
+
+
+
+- Hands-on experience in data science, machine learning or analytics (including internships, placements, graduate schemes or relevant postgraduate research). 
+- A degree in a quantitative field (e.g. computer science, statistics, mathematics, engineering, physics) or equivalent practical experience. 
+- Solid programming skills in Python (and/or R) and SQL, with experience building models and working with real-world data. 
+- A grounding in core statistics and machine learning methods, and the curiosity to apply them to messy, practical problems. 
+- The ability to communicate findings clearly to non-technical audiences and work collaboratively with business stakeholders. 
+- A customer-centric, pragmatic mindset with a bias for delivering value and a willingness to take ownership. 
+- A strong learning mindset — open to feedback, comfortable with ambiguity and keen to use AI tooling to accelerate delivery. 
+
+Nice to have
+
+
+
+- Experience with Palantir Foundry (Ontology, AIP) — helpful, but this will be built in role through the Foundry Fellowship and on-the-job coaching. 
+- Experience with AI-assisted coding tools (e.g. Claude Code, Copilot). 
+- Exposure to cloud platforms, version control and basic MLOps / productionisation practice. 
+- Interest in, or exposure to, operational Upstream domains (production, operations, maintenance &amp; reliability, wells, subsurface or procurement). 
+- Experience energy industry is nice to have. 
+
+Why join us
+
+You’ll learn by doing — embedded with the business, working on real problems with real users, and supported by experienced data scientists who’ll coach you as you grow. With AI tooling, the Foundry Fellowship and a supportive central team behind you, you’ll build your capability fast, take on more ownership quickly and see the value of your work land with the people who use it.
+
+Travel Requirement
+
+Up to 10% travel should be expected with this role
+
+Relocation Assistance:
+
+This role is not eligible for relocation
+
+Remote Type
+
+This position is a hybrid of office/remote working
+
+Skills
+
+Cloud Platforms, Cloud Platforms, Collaboration, Communication, Configuration management and release, Continuous deployment and release, Creating a high performing team, Database Design, Digital Project Management, Documentation and knowledge sharing, Emerging technology monitoring, Facilitation, Information Security, Mentoring, Metrics definition and instrumentation, NoSql data modelling, Problem Solving, Relational Data Modeling, Risk Management, Scripting, Secure development, Service operations and resiliency, Software Design and Development, Solution Architecture, Source control and code management {+ 5 more}
+
+Legal Disclaimer
+
+We are an equal opportunity employer. We do not discriminate on the basis of protected characteristics like race, religion, color, sex, national origin, sexual orientation, veteran status or disability status. Individuals with an accessibility need may request an adjustment/accommodation related to bp’s recruiting process (e.g., accessing the job application, completing required assessments, participating in telephone screenings or interviews, etc.). If you would like to request an adjustment/accommodation related to the recruitment process, please contact us.
+
+If you are selected for a position and depending upon your role, your employment may be contingent upon adherence to local policy. This may include pre-placement drug screening, medical review of physical fitness for the role, and background checks.","Full-time","4487143912","Oil and Gas","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Scientist&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/data-scientist-at-bp-4487143912?position=1&pageNum=0&refId=%2FpYBeuhpGeTxXrDzueHXEw%3D%3D&trackingId=I%2Fr5kF31HieSdSTzr%2FDU%2FA%3D%3D","Muscat, Masqaţ, Oman","2026-11-09","1 day ago","/pYBeuhpGeTxXrDzueHXEw==","","Not Applicable","Data Scientist","I/r5kF31HieSdSTzr/DU/A=="

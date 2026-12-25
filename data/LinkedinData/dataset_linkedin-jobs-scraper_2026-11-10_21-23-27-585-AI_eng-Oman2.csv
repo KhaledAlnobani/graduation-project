@@ -1,0 +1,1516 @@
+﻿"applicantsCount","applyUrl","companyLinkedinUrl","companyLogo","companyName","descriptionHtml","descriptionText","employmentType","id","industries","inputUrl","jobPosterName","jobPosterPhoto","jobPosterProfileUrl","jobPosterTitle","link","location","postedAt","postedAtRelative","refId","salary","seniorityLevel","title","trackingId"
+"138","","https://uk.linkedin.com/company/theflexglobal?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQEsNixAajMHyQ/company-logo_100_100/B4EZd4KrxxG4AQ-/0/1750067756500/theflexliving_logo?e=2147483647&v=beta&t=dbeSDyM16oizWGKSzHDahiGNsum2EZo1htfHetyoJBI","The Flex","<strong>About Us<br><br></strong><strong>Base360.ai</strong> is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot.<br><br>Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide.<br><br>We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios.<br><br>We're looking for an ambitious <strong>Senior Full-Stack Product Engineer</strong> who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them.<br><br>If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you.<br><br>What You'll Build<br><br>As a Senior Full-Stack Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle.<br><br>You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate.<br><br>Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting.<br><br>Your Mission<br><br>Understand Customer Problems<br><br>Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving.<br><br>Build Products End-to-End<br><br>Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production.<br><br>Create Intuitive User Experiences<br><br>Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently.<br><br>Create Powerful Automations<br><br>Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements.<br><br>Develop AI-Powered Features<br><br>Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently.<br><br>Connect the Ecosystem<br><br>Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem.<br><br>Solve Real Operational Problems<br><br><strong>Build Solutions For<br><br></strong><ul><li>Real-time reservation and availability synchronization</li><li>Dynamic pricing intelligence</li><li>Smart lock access and key management</li><li>Automated guest communication across channels</li><li>Guest check-in and upsell journeys</li><li>Operational forecasting</li><li>Cleaning and maintenance automation</li><li>Owner reporting and financial workflows</li><li>AI-powered monitoring and alerts<br><br></li></ul>Measure and Improve<br><br>Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on adoption, time saved, fewer errors, and better user outcomes.<br><br>Build for Scale<br><br>Make sound technical decisions that balance delivery speed, maintainability, security, and reliability as more operators and properties join the platform.<br><br>Tech Stack<br><br>We care more about capability than specific technologies, but our current stack includes:<br><br><ul><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>AWS</li><li>Serverless architecture</li><li>OpenAI APIs</li><li>Twilio</li><li>Stripe</li><li>Docker</li><li>GitHub Actions<br><br></li></ul>You Might Be a Great Fit If You Have<br><br><ul><li>Strong experience building and shipping production software</li><li>The ability to work across frontend and backend systems</li><li>Experience with React, TypeScript, Python, FastAPI, or similar technologies</li><li>Strong understanding of APIs, databases, integrations, and cloud architecture</li><li>A product mindset and curiosity about why users need a feature</li><li>Good judgment around usability, scope, and technical trade-offs</li><li>The ability to turn an ambiguous problem into a practical, working solution</li><li>Confidence working directly with customers, designers, and founders</li><li>The ability to work independently and own outcomes</li><li>Curiosity about AI, automation, and operational efficiency</li><li>A bias toward shipping, learning, and iterating<br><br></li></ul><strong>Bonus Points For Experience With<br><br></strong><ul><li>Short-term rentals, hospitality technology, or property management systems</li><li>Multi-tenant SaaS platforms</li><li>Marketplace businesses and booking channel integrations</li><li>AI agents and workflow automation</li><li>Product analytics and experimentation</li><li>Event-driven architectures</li><li>Supabase</li><li>AWS serverless infrastructure<br><br></li></ul>What Success Looks Like<br><br><strong>Within Your First 12 Months<br><br></strong><ul><li>You've shipped features that property managers actively use</li><li>Core short-term rental workflows are automated through products you've built</li><li>Customers spend less time on manual administration and repetitive tasks</li><li>Complex workflows become easier to understand and complete</li><li>Integrations move reservations, availability, payments, and operational data reliably</li><li>AI-powered features become part of customers’ everyday operations</li><li>Customer feedback and usage data consistently inform your product decisions</li><li>Your work helps operators grow their portfolios, improve guest experiences, and operate more profitably<br><br></li></ul>Why Join Us<br><br>Build Something Meaningful<br><br>Solve problems experienced daily by short-term rental operators, with direct access to The Flex’s operations to test ideas and see their impact.<br><br>Own the Product Outcome<br><br>Help decide what to build, how it should work, and how to measure its success. Take responsibility for features from the first conversation through ongoing improvement.<br><br>Small Team, Massive Opportunity<br><br>Work closely with the founders and directly influence the product and technical direction of Base360.ai.<br><br>Learn Faster<br><br>Solve real-world challenges across product, software, AI, automation, hospitality operations, and scale.<br><br>Performance-Based Rewards<br><br>Competitive compensation with substantial upside for exceptional performers.<br><br>Remote-First<br><br>Work from anywhere. We care about outcomes, not hours.<br><br>This Role Is Not For You If<br><br><ul><li>You're looking for a slow-paced corporate environment</li><li>You want a narrowly defined role with limited customer or product involvement</li><li>You need detailed specifications before you can make progress</li><li>You avoid ownership and accountability</li><li>You consider a feature finished without checking whether it solves the user’s problem<br><br></li></ul>We're looking for someone who wants to help build the AI operating system for the short-term rental industry.<br><br>","About Us
+
+Base360.ai is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot.
+
+Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide.
+
+We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios.
+
+We're looking for an ambitious Senior Full-Stack Product Engineer who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them.
+
+If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you.
+
+What You'll Build
+
+As a Senior Full-Stack Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle.
+
+You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate.
+
+Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting.
+
+Your Mission
+
+Understand Customer Problems
+
+Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving.
+
+Build Products End-to-End
+
+Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production.
+
+Create Intuitive User Experiences
+
+Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently.
+
+Create Powerful Automations
+
+Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements.
+
+Develop AI-Powered Features
+
+Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently.
+
+Connect the Ecosystem
+
+Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem.
+
+Solve Real Operational Problems
+
+Build Solutions For
+
+
+
+- Real-time reservation and availability synchronization
+- Dynamic pricing intelligence
+- Smart lock access and key management
+- Automated guest communication across channels
+- Guest check-in and upsell journeys
+- Operational forecasting
+- Cleaning and maintenance automation
+- Owner reporting and financial workflows
+- AI-powered monitoring and alerts
+
+Measure and Improve
+
+Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on adoption, time saved, fewer errors, and better user outcomes.
+
+Build for Scale
+
+Make sound technical decisions that balance delivery speed, maintainability, security, and reliability as more operators and properties join the platform.
+
+Tech Stack
+
+We care more about capability than specific technologies, but our current stack includes:
+
+
+
+- Python
+- FastAPI
+- React
+- TypeScript
+- Supabase
+- PostgreSQL
+- AWS
+- Serverless architecture
+- OpenAI APIs
+- Twilio
+- Stripe
+- Docker
+- GitHub Actions
+
+You Might Be a Great Fit If You Have
+
+
+
+- Strong experience building and shipping production software
+- The ability to work across frontend and backend systems
+- Experience with React, TypeScript, Python, FastAPI, or similar technologies
+- Strong understanding of APIs, databases, integrations, and cloud architecture
+- A product mindset and curiosity about why users need a feature
+- Good judgment around usability, scope, and technical trade-offs
+- The ability to turn an ambiguous problem into a practical, working solution
+- Confidence working directly with customers, designers, and founders
+- The ability to work independently and own outcomes
+- Curiosity about AI, automation, and operational efficiency
+- A bias toward shipping, learning, and iterating
+
+Bonus Points For Experience With
+
+
+
+- Short-term rentals, hospitality technology, or property management systems
+- Multi-tenant SaaS platforms
+- Marketplace businesses and booking channel integrations
+- AI agents and workflow automation
+- Product analytics and experimentation
+- Event-driven architectures
+- Supabase
+- AWS serverless infrastructure
+
+What Success Looks Like
+
+Within Your First 12 Months
+
+
+
+- You've shipped features that property managers actively use
+- Core short-term rental workflows are automated through products you've built
+- Customers spend less time on manual administration and repetitive tasks
+- Complex workflows become easier to understand and complete
+- Integrations move reservations, availability, payments, and operational data reliably
+- AI-powered features become part of customers’ everyday operations
+- Customer feedback and usage data consistently inform your product decisions
+- Your work helps operators grow their portfolios, improve guest experiences, and operate more profitably
+
+Why Join Us
+
+Build Something Meaningful
+
+Solve problems experienced daily by short-term rental operators, with direct access to The Flex’s operations to test ideas and see their impact.
+
+Own the Product Outcome
+
+Help decide what to build, how it should work, and how to measure its success. Take responsibility for features from the first conversation through ongoing improvement.
+
+Small Team, Massive Opportunity
+
+Work closely with the founders and directly influence the product and technical direction of Base360.ai.
+
+Learn Faster
+
+Solve real-world challenges across product, software, AI, automation, hospitality operations, and scale.
+
+Performance-Based Rewards
+
+Competitive compensation with substantial upside for exceptional performers.
+
+Remote-First
+
+Work from anywhere. We care about outcomes, not hours.
+
+This Role Is Not For You If
+
+
+
+- You're looking for a slow-paced corporate environment
+- You want a narrowly defined role with limited customer or product involvement
+- You need detailed specifications before you can make progress
+- You avoid ownership and accountability
+- You consider a feature finished without checking whether it solves the user’s problem
+
+We're looking for someone who wants to help build the AI operating system for the short-term rental industry.
+
+","Full-time","4470919732","Real Estate","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/senior-full-stack-product-engineer-at-the-flex-4470919732?position=16&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=UxtUgGYqLrWjHplGOe2pRw%3D%3D","Oman","2026-09-23","1 month ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Senior Full-Stack Product Engineer","UxtUgGYqLrWjHplGOe2pRw=="
+"25","","https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_100_100/company-logo_100_100/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=17jhZvUOD-0vAJw3nIGnkBiYtBbXfEriIhIo6TfDmzc","Canonical","Our Talent Science team ensures that we follow an objective, scientifically rigorous and efficient process to select the very best new colleagues regardless of location, culture or background. With a data centric approach, we examine hiring data to create talent analytics and business intelligence to fuel our decision making on hiring. We leverage data to enable evidence-based decisions, weaving behavioural science throughout our selection process.<br><br>Working closely with our Hiring Leadership team, who ultimately lead on hiring, our team ensures that hiring decisions are being made in the right way and that our hiring model supports the selection of world class talent.<br><br>We are looking for a set of leaders to support our team growth and to help drive our strategic objective outcomes. This role will report directly to the Global Head of Talent Science.<br><br><strong>To Be Successful You Will Bring<br><br></strong><ul><li>Analytical tooling to coach and lead the team</li><li>Experience of leading roadmaps and projects</li><li>Experience of leading others to achieve exceptional results<br><br></li></ul><strong>Location:</strong> These are remote based positions that are available across the globe.<br><br>The role entails<br><br><ul><li>Leading a team to deliver against a set of strategic objectives, with focus on product design and implementation of our roadmap. </li><li>Cracking the code on hiring, connecting performance outcomes back to selection methods to ensure we identify and progress exceptional talent.</li><li>Designing professional processes and frameworks, allowing efficient delivery of our agenda.</li><li>Coaching and mentoring team members to grow and develop skill sets specifically around analytical capabilities and thought leadership, developing training materials and documentation to support team members.</li><li>Driving and representing the team in the absence of the Head of, acting as a credible and trusted adviser and an inspiring leader.</li><li>Working closely with company leaders to understand, appreciate and communicate our vision for talent at Canonical.<br><br></li></ul>What we are looking for in you<br><br><ul><li>Exceptional academic track record from both high school and university, with an undergraduate degree in a people based subject.</li><li>7+ years experience in a Talent function, with a deep appreciation of recruitment and selection and analytics that drive decision making.</li><li>Proven analytical ability to dissect and analyse data using SQL. Alternatively use Python, R, SPSS, or, possess the ability to run lookups, indexing, matching formulae with an appetite to learn SQL.</li><li>Exposure to BI tools (Superset is our platform).</li><li>Exemplary ability to lead and drive others to deliver, including exceptional project management and coaching to lead roadmap execution and delivery.</li><li>Exceptional written and spoken English with strong presentation skills for a senior audience.</li><li>Sincere personal motivation aligned with our mission.</li><li>International travel 2-4 times a year for company events up to two weeks long.<br><br></li></ul>In addition we expect that you will match our values, by being:<br><br><ul><li>Precise, taking care to deliver correctness and clarity.</li><li>Reliable, delivering high quality work that builds trust and confidence.</li><li>Accessible, collaborating to build products and systems that are usable.</li><li>Adroit, blending enthusiasm, knowledge, adaptability, style and character.<br><br></li></ul>Nice-to-have skills<br><br><ul><li>Advanced psychometric skills.</li><li>A deep understanding of human behaviour, in particular intrinsic motivation.</li><li>Experience of using Superset and/or Greenhouse<br><br></li></ul>What we offer colleagues<br><br>We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.<br><br><ul><li>Distributed work environment with twice-yearly team sprints in person</li><li>Personal learning and development budget of 2,000USD per year</li><li>Bi-annual compensation review</li><li>Company recognition rewards</li><li>40 days annual leave per annum, including public holidays and our All Company holiday periods</li><li>Maternity and paternity leave</li><li>Team Member Assistance Program &amp; Wellness Platform</li><li>Opportunity to travel to new locations to meet colleagues, with Priority Pass for lounge access<br><br></li></ul><strong>About Canonical<br><br></strong>Canonical is a pioneering tech firm at the forefront of the global move to open source. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. We are founder-led, profitable, and growing.<br><br>Powered by worldwide distributed collaboration since our inception in 2024, we believe tech and business leadership can emerge anywhere. We have no central headquarters. Most of us work from home, but we are exceptionally disciplined about this. We have very high expectations of all colleagues, and are champions of excellence. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.<br><br>Canonical is an equal opportunity employer<br><br>We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.","Our Talent Science team ensures that we follow an objective, scientifically rigorous and efficient process to select the very best new colleagues regardless of location, culture or background. With a data centric approach, we examine hiring data to create talent analytics and business intelligence to fuel our decision making on hiring. We leverage data to enable evidence-based decisions, weaving behavioural science throughout our selection process.
+
+Working closely with our Hiring Leadership team, who ultimately lead on hiring, our team ensures that hiring decisions are being made in the right way and that our hiring model supports the selection of world class talent.
+
+We are looking for a set of leaders to support our team growth and to help drive our strategic objective outcomes. This role will report directly to the Global Head of Talent Science.
+
+To Be Successful You Will Bring
+
+
+
+- Analytical tooling to coach and lead the team
+- Experience of leading roadmaps and projects
+- Experience of leading others to achieve exceptional results
+
+Location: These are remote based positions that are available across the globe.
+
+The role entails
+
+
+
+- Leading a team to deliver against a set of strategic objectives, with focus on product design and implementation of our roadmap. 
+- Cracking the code on hiring, connecting performance outcomes back to selection methods to ensure we identify and progress exceptional talent.
+- Designing professional processes and frameworks, allowing efficient delivery of our agenda.
+- Coaching and mentoring team members to grow and develop skill sets specifically around analytical capabilities and thought leadership, developing training materials and documentation to support team members.
+- Driving and representing the team in the absence of the Head of, acting as a credible and trusted adviser and an inspiring leader.
+- Working closely with company leaders to understand, appreciate and communicate our vision for talent at Canonical.
+
+What we are looking for in you
+
+
+
+- Exceptional academic track record from both high school and university, with an undergraduate degree in a people based subject.
+- 7+ years experience in a Talent function, with a deep appreciation of recruitment and selection and analytics that drive decision making.
+- Proven analytical ability to dissect and analyse data using SQL. Alternatively use Python, R, SPSS, or, possess the ability to run lookups, indexing, matching formulae with an appetite to learn SQL.
+- Exposure to BI tools (Superset is our platform).
+- Exemplary ability to lead and drive others to deliver, including exceptional project management and coaching to lead roadmap execution and delivery.
+- Exceptional written and spoken English with strong presentation skills for a senior audience.
+- Sincere personal motivation aligned with our mission.
+- International travel 2-4 times a year for company events up to two weeks long.
+
+In addition we expect that you will match our values, by being:
+
+
+
+- Precise, taking care to deliver correctness and clarity.
+- Reliable, delivering high quality work that builds trust and confidence.
+- Accessible, collaborating to build products and systems that are usable.
+- Adroit, blending enthusiasm, knowledge, adaptability, style and character.
+
+Nice-to-have skills
+
+
+
+- Advanced psychometric skills.
+- A deep understanding of human behaviour, in particular intrinsic motivation.
+- Experience of using Superset and/or Greenhouse
+
+What we offer colleagues
+
+We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.
+
+
+
+- Distributed work environment with twice-yearly team sprints in person
+- Personal learning and development budget of 2,000USD per year
+- Bi-annual compensation review
+- Company recognition rewards
+- 40 days annual leave per annum, including public holidays and our All Company holiday periods
+- Maternity and paternity leave
+- Team Member Assistance Program &amp; Wellness Platform
+- Opportunity to travel to new locations to meet colleagues, with Priority Pass for lounge access
+
+About Canonical
+
+Canonical is a pioneering tech firm at the forefront of the global move to open source. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. We are founder-led, profitable, and growing.
+
+Powered by worldwide distributed collaboration since our inception in 2024, we believe tech and business leadership can emerge anywhere. We have no central headquarters. Most of us work from home, but we are exceptionally disciplined about this. We have very high expectations of all colleagues, and are champions of excellence. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.
+
+Canonical is an equal opportunity employer
+
+We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.","Full-time","4488856600","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/director-talent-analytics-at-canonical-4488856600?position=17&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=pqoU%2FLjoWFpf4fgNw5VHAA%3D%3D","Muscat, Masqaţ, Oman","2026-11-09","1 day ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Director, Talent Analytics","pqoU/LjoWFpf4fgNw5VHAA=="
+"200","","https://om.linkedin.com/company/bank-nizwa?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQExDBxFz0WBGQ/company-logo_100_100/B4DZtp4orRJkAU-/0/1767008013642?e=2147483647&v=beta&t=Bee_0sZecxoSjMFC9gqAH2Rht4yGG5yHXeBAjB7b9Jc","Bank Nizwa","<p><strong>Job Purpose:</strong></p><p><br></p><p>Business Intelligence Manager is responsible for collecting, analysing and interpreting data to support strategic and operational decision making, which requires understanding of different business lines, products and services, and market needs.</p><p>The role focuses on turning market data sets into clear reports and performance measures that keep businesses informed, up to date, and provide improvement measures. He/She should be able to work with cross-functional departments, have the ability to source and explain data in a meaningful manner. BI Manager should assist business heads in scanning the market for business opportunities, growth areas, sectoral projects, market trends and information, and provide guidance on reporting metrics, gaps to address and growth strategies.</p><p>He/She will also be responsible to address any concerns, questions and requests raised by the management or business heads. Developing a solid understanding of the bank and its need is essential; to do so the candidate should be aware of the firm’s Strategy, gaps, and business trajectory.</p><p>Furthermore, the candidate should possess technical skills needed to build BI, dashboards.</p><p><br></p><p><strong>Main Tasks &amp; Accountabilities:</strong></p><p><br></p><p>-Gather, clean and validate data from multiple external and internal sources to ensure accuracy and consistency for reporting.</p><p>-Design, produce and maintain regular and ad hoc management reports and executive summaries.</p><p>-Develop meaningful performance indicators and metrics that align with business objectives.</p><p>-Translate business questions into analytical requirements and appropriate reporting specifications.</p><p>-Create clear, concise visualizations and narrative summaries to support stakeholder decision making.</p><p>-Investigate data anomalies and implement corrective actions to address data quality issues.</p><p>-Collaborate with business units to gather requirements and refine reporting priorities.</p><p>-Document data sources, definitions and calculation methodologies for transparency and repeatability.</p><p>-Support planning cycles and business reviews with timely analytical inputs and scenario analysis.</p><p>-Monitor key trends and provide proactive insight into risks and opportunities affecting performance.</p><p>-Prioritize and manage multiple requests while meeting agreed deadlines and quality standards.</p><p>-Link the banks Strategy to business opportunities in the market and provide guidance on how to address them.</p><p>-Have clear understanding of local regulations, banking laws, financial knowledge, banking business model, and able to link the above to the firms overall objectives.</p><p>-Build MIS and dashboards for senior management.</p><p>-Keep track of business KPIs vis-à-vis budget, and forecast.</p><p>-Work closely with Finance to develop a clear understanding of business yield, cost, budgets, and performance. BI analyst will be responsible to relay this information to business heads in a meaningful manner.</p><p>-Bi analyst is expected to liaise and work closely with PMO, IT, Finance, Risk, Compliance on various matters related to developing business strategies.</p><p>-Assist head of Strategy in developing robust business strategies, and execution methods.</p><p>-Possess a strong understanding and usage of AI tools and software.</p><li></li><p><strong>Dashboard and Analysis:</strong></p><p><br></p><p>-Develop and maintain interactive dashboards and reports to provide insights into key business metrics and performance indicators.</p><p>-Analyse complex datasets to identify trends, patterns, and opportunities for optimization.</p><p>-Collaborate with stakeholders to understand their reporting needs and ensure that dashboard solutions meet business requirements.</p><p>-Business Enhancement.</p><li></li><p><strong>Task Automation:</strong></p><p>-Identify repetitive manual tasks and processes that can be automated to improve efficiency and productivity.</p><p>-Design, develop, and implement automated solutions using business intelligence tools and scripting languages.</p><p>-Monitor automated processes to ensure accuracy, reliability, and compliance with organizational standards.</p><p>-Lead and participate in business intelligence projects from inception to completion.</p><p>-Define project scope, objectives, deliverables, and timelines in consultation with key stakeholders.</p><p>-Coordinate project activities, allocate resources, track progress, and manage risks to ensure successful project outcomes.</p><p><br></p><p><strong>Task Force Collaboration:</strong></p><li></li><p>-Facilitate cross-functional collaboration by forming task forces to address specific business challenges or opportunities.</p><p>-Define the objectives, scope, and responsibilities of each task force to ensure alignment with organizational goals.</p><p>-Foster effective communication and teamwork among task force members to drive innovation and achieve desired outcomes.</p><li></li><p><strong>Education Level – Minimum</strong></p><p><br></p><p>-Bachelors in either business, Finance, economics, big data and AI, Computer science, information systems Strategy, or equivalent.</p><p><br></p><p><strong>Work Experience</strong></p><li></li><p>-Minimum 8 years' experience</p><p><br></p><p><strong>General Competencies</strong></p><p><br></p><p>-Market &amp; Business understanding</p><p>-Strong communication skills</p><p>-Proficient in excel, AI and dashboards. Ability to analyse data and interpret them correctly, and link to overall firm objectives.</p><p>-Proven experience in dashboard development, data analysis, task automation, project management, and cross-functional collaboration.</p><p>-Proficiency in business intelligence tools such as Tableau, Power BI, or similar platforms.</p><p>-Strong analytical skills with the ability to interpret complex data and extract actionable insights.</p><p>-Experience with scripting languages such as Python and SQL, and automation tools for process optimization.</p><p>-Excellent project management skills, including the ability to plan, organize, and prioritize tasks effectively.</p><p>-Strong communication, interpersonal, and problem-solving skills with the ability to work collaboratively in a team environment.</p><li></li>","
+Job Purpose:
+
+
+Business Intelligence Manager is responsible for collecting, analysing and interpreting data to support strategic and operational decision making, which requires understanding of different business lines, products and services, and market needs.
+The role focuses on turning market data sets into clear reports and performance measures that keep businesses informed, up to date, and provide improvement measures. He/She should be able to work with cross-functional departments, have the ability to source and explain data in a meaningful manner. BI Manager should assist business heads in scanning the market for business opportunities, growth areas, sectoral projects, market trends and information, and provide guidance on reporting metrics, gaps to address and growth strategies.
+He/She will also be responsible to address any concerns, questions and requests raised by the management or business heads. Developing a solid understanding of the bank and its need is essential; to do so the candidate should be aware of the firm’s Strategy, gaps, and business trajectory.
+Furthermore, the candidate should possess technical skills needed to build BI, dashboards.
+
+
+Main Tasks &amp; Accountabilities:
+
+
+-Gather, clean and validate data from multiple external and internal sources to ensure accuracy and consistency for reporting.
+-Design, produce and maintain regular and ad hoc management reports and executive summaries.
+-Develop meaningful performance indicators and metrics that align with business objectives.
+-Translate business questions into analytical requirements and appropriate reporting specifications.
+-Create clear, concise visualizations and narrative summaries to support stakeholder decision making.
+-Investigate data anomalies and implement corrective actions to address data quality issues.
+-Collaborate with business units to gather requirements and refine reporting priorities.
+-Document data sources, definitions and calculation methodologies for transparency and repeatability.
+-Support planning cycles and business reviews with timely analytical inputs and scenario analysis.
+-Monitor key trends and provide proactive insight into risks and opportunities affecting performance.
+-Prioritize and manage multiple requests while meeting agreed deadlines and quality standards.
+-Link the banks Strategy to business opportunities in the market and provide guidance on how to address them.
+-Have clear understanding of local regulations, banking laws, financial knowledge, banking business model, and able to link the above to the firms overall objectives.
+-Build MIS and dashboards for senior management.
+-Keep track of business KPIs vis-à-vis budget, and forecast.
+-Work closely with Finance to develop a clear understanding of business yield, cost, budgets, and performance. BI analyst will be responsible to relay this information to business heads in a meaningful manner.
+-Bi analyst is expected to liaise and work closely with PMO, IT, Finance, Risk, Compliance on various matters related to developing business strategies.
+-Assist head of Strategy in developing robust business strategies, and execution methods.
+-Possess a strong understanding and usage of AI tools and software.
+- 
+Dashboard and Analysis:
+
+
+-Develop and maintain interactive dashboards and reports to provide insights into key business metrics and performance indicators.
+-Analyse complex datasets to identify trends, patterns, and opportunities for optimization.
+-Collaborate with stakeholders to understand their reporting needs and ensure that dashboard solutions meet business requirements.
+-Business Enhancement.
+- 
+Task Automation:
+-Identify repetitive manual tasks and processes that can be automated to improve efficiency and productivity.
+-Design, develop, and implement automated solutions using business intelligence tools and scripting languages.
+-Monitor automated processes to ensure accuracy, reliability, and compliance with organizational standards.
+-Lead and participate in business intelligence projects from inception to completion.
+-Define project scope, objectives, deliverables, and timelines in consultation with key stakeholders.
+-Coordinate project activities, allocate resources, track progress, and manage risks to ensure successful project outcomes.
+
+
+Task Force Collaboration:
+- 
+-Facilitate cross-functional collaboration by forming task forces to address specific business challenges or opportunities.
+-Define the objectives, scope, and responsibilities of each task force to ensure alignment with organizational goals.
+-Foster effective communication and teamwork among task force members to drive innovation and achieve desired outcomes.
+- 
+Education Level – Minimum
+
+
+-Bachelors in either business, Finance, economics, big data and AI, Computer science, information systems Strategy, or equivalent.
+
+
+Work Experience
+- 
+-Minimum 8 years' experience
+
+
+General Competencies
+
+
+-Market &amp; Business understanding
+-Strong communication skills
+-Proficient in excel, AI and dashboards. Ability to analyse data and interpret them correctly, and link to overall firm objectives.
+-Proven experience in dashboard development, data analysis, task automation, project management, and cross-functional collaboration.
+-Proficiency in business intelligence tools such as Tableau, Power BI, or similar platforms.
+-Strong analytical skills with the ability to interpret complex data and extract actionable insights.
+-Experience with scripting languages such as Python and SQL, and automation tools for process optimization.
+-Excellent project management skills, including the ability to plan, organize, and prioritize tasks effectively.
+-Strong communication, interpersonal, and problem-solving skills with the ability to work collaboratively in a team environment.
+- ","Full-time","4484323601","Banking","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019","Omaima Al Zadjali","https://media.licdn.com/dms/image/v2/D4E03AQExCEWoBL6pSg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1704881565141?e=2147483647&v=beta&t=DBNUv5cQwkVj-VyG-D0qZrpjY5w50Gm3_CAFqphOMio","https://om.linkedin.com/in/omaima-al-zadjali-b1914b56","Deputy Manager – Talent Acquisition & ER at Bank Nizwa, Assoc CIPD","https://om.linkedin.com/jobs/view/manager-business-intelligence-at-bank-nizwa-4484323601?position=15&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=COXoxmu%2FN3P3CMqp6zaIhg%3D%3D","Muscat, Masqaţ, Oman","2026-11-02","1 week ago","UXzjWTP9bKsUBE5hp4Eocg==","","Mid-Senior level","Manager - Business Intelligence","COXoxmu/N3P3CMqp6zaIhg=="
+"25","","https://www.linkedin.com/company/tat-it-technolgies?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHa0kzAdubNjw/company-logo_100_100/company-logo_100_100/0/1732866352545?e=2147483647&v=beta&t=lT4vUzElkVCZTwQFFyDB4ssvKF_yjNC0DoRFHqtC4RM","TAT IT Technolgies","<strong>We have an urgent requirement for AI Product Owner in Banking Domain (Preferred ) is required for our banking client in Oman <br><br></strong><strong>Strong knowledge of AI Product Management, Agile/Scrum, stakeholder management, business case development, analytics, and tools such as Jira/Azure DevOps.--</strong><strong>Must</strong><strong>Define and execute AI product roadmap aligned with digital transformation goals.--</strong><strong>Must</strong><strong>Identify opportunities for AI, Generative AI, ML, and automation to improve customer experience, operational efficiency, and business outcomes.--</strong><strong>Must</strong><strong>Manage AI product lifecycle from discovery, requirements gathering, backlog management, testing, deployment, and enhancements.--</strong><strong>Must</strong><strong>Ensure AI solutions comply with governance, cybersecurity, data privacy, and regulatory requirements.--</strong><strong>Must<br><br></strong><strong>Summary</strong><strong>Responsible for defining, prioritizing, and managing the bank’s Artificial Intelligence product portfolio. The role bridges business and technology by translating strategic objectives into AI-enabled solutions that deliver measurable business value. The AI Product Owner works closely with business stakeholders, AI Engineers, Data Scientists, Technology teams, and external partners to develop, implement and continuously enhance AI products while ensuring alignment with the bank’s digital transformation strategy, governance framework and regulatory requirements.<br><br></strong><strong>Responsibilities</strong><strong>Strategic<br><br></strong><ul><li>Define and execute the AI product roadmap in alignment with the bank’s digital transformation strategy and business objectives.</li><li>Identify business opportunities where AI, Generative AI, Machine Learning, and automation can improve customer experience, operational efficiency, and decision-making.</li><li>Develop business cases, product vision, success metrics, and value realization plans for AI products.</li><li>Engage with business stakeholders to understand challenges and prioritize AI initiatives based on business value and strategic impact.<br><br></li></ul><strong>Operational<br><br></strong><ul><li>Monitor emerging AI technologies, market trends, and regulatory developments to drive continuous innovation.</li><li>Collaborate with AI Engineers, Data Scientists, UX Designers, Solution Architects, and Technology teams throughout the product lifecycle.</li><li>Own and manage the AI product backlog, defining user stories, acceptance criteria, and feature priorities.</li><li>Lead product discovery, requirements gathering, testing, user acceptance, deployment, and post-implementation reviews.</li><li>Monitor product performance using KPIs, user feedback, and analytics, implementing enhancements where required.</li><li>Facilitate Agile ceremonies, including sprint planning, backlog refinement, and product demonstrations.</li><li>Coordinate pilot programs, proof of concepts (PoCs), and AI solution rollouts across business units.</li><li>Ensure AI products are scalable, user-centric, and integrated with existing enterprise systems.</li><li>Ensure AI products comply with the bank’s governance framework, cybersecurity standards, data privacy requirements, and applicable regulatory requirements.</li><li>Prepare executive reports, product updates, and presentations for governance committees and senior management.<br><br></li></ul><strong>Compliance<br><br></strong><ul><li>Promote responsible AI practices, including fairness, transparency, explainability, and ethical use of AI.</li><li>Ensure proper documentation of business requirements, product decisions, model governance, and audit trails.</li><li>Support internal and external audits related to AI products and digital initiatives.</li><li>Ensure compliance with project governance, change management, and risk management frameworks.<br><br></li></ul><strong>Skills<br><br></strong><ul><li>AI product management and roadmap development</li><li>Generative AI and Machine Learning concepts</li><li>Agile and Scrum methodologies</li><li>Stakeholder Management and Executive Communication</li><li>Business Case Development and value realization</li><li>Requirements Gathering and backlog management</li><li>Product analytics and KPI management</li><li>data-driven decision-making</li><li>Presentation and Facilitation skills</li><li>Jira, Azure DevOps, or similar Agile tools<br><br></li></ul><strong>Education<br><br></strong><ul><li>Bachelor’s degree in Computer Science, Information Technology, Data Science, Business Administration, Engineering or a related discipline.</li><li>A Master’s degree in Business Administration , Artificial Intelligence, Data Science, or a related field is an advantage.</li><li>Professional certifications such as Certified Scrum Product Owner, Professional Scrum Product Owner, PMI-ACP, or AI-related certifications are highly desirable.<br><br></li></ul><strong>Experiences<br><br></strong><ul><li>5-8 years of experience in Product Management, Digital Transformation, Business Analysis, AI Product Management, or Technology Delivery.</li><li>At least 2-3 years of experience managing AI, Machine Learning, Generative AI, or data-driven digital products.</li><li>Proven experience working in Agile environments and leading cross-functional teams to deliver technology solutions.</li><li>Experience in banking or financial services with exposure to AI use cases such as intelligent automation, customer analytics, fraud detection, or conversational AI is preferred.<br><br></li></ul>Skills: product owner,ai,bank","We have an urgent requirement for AI Product Owner in Banking Domain (Preferred ) is required for our banking client in Oman 
+
+Strong knowledge of AI Product Management, Agile/Scrum, stakeholder management, business case development, analytics, and tools such as Jira/Azure DevOps.--MustDefine and execute AI product roadmap aligned with digital transformation goals.--MustIdentify opportunities for AI, Generative AI, ML, and automation to improve customer experience, operational efficiency, and business outcomes.--MustManage AI product lifecycle from discovery, requirements gathering, backlog management, testing, deployment, and enhancements.--MustEnsure AI solutions comply with governance, cybersecurity, data privacy, and regulatory requirements.--Must
+
+SummaryResponsible for defining, prioritizing, and managing the bank’s Artificial Intelligence product portfolio. The role bridges business and technology by translating strategic objectives into AI-enabled solutions that deliver measurable business value. The AI Product Owner works closely with business stakeholders, AI Engineers, Data Scientists, Technology teams, and external partners to develop, implement and continuously enhance AI products while ensuring alignment with the bank’s digital transformation strategy, governance framework and regulatory requirements.
+
+ResponsibilitiesStrategic
+
+
+
+- Define and execute the AI product roadmap in alignment with the bank’s digital transformation strategy and business objectives.
+- Identify business opportunities where AI, Generative AI, Machine Learning, and automation can improve customer experience, operational efficiency, and decision-making.
+- Develop business cases, product vision, success metrics, and value realization plans for AI products.
+- Engage with business stakeholders to understand challenges and prioritize AI initiatives based on business value and strategic impact.
+
+Operational
+
+
+
+- Monitor emerging AI technologies, market trends, and regulatory developments to drive continuous innovation.
+- Collaborate with AI Engineers, Data Scientists, UX Designers, Solution Architects, and Technology teams throughout the product lifecycle.
+- Own and manage the AI product backlog, defining user stories, acceptance criteria, and feature priorities.
+- Lead product discovery, requirements gathering, testing, user acceptance, deployment, and post-implementation reviews.
+- Monitor product performance using KPIs, user feedback, and analytics, implementing enhancements where required.
+- Facilitate Agile ceremonies, including sprint planning, backlog refinement, and product demonstrations.
+- Coordinate pilot programs, proof of concepts (PoCs), and AI solution rollouts across business units.
+- Ensure AI products are scalable, user-centric, and integrated with existing enterprise systems.
+- Ensure AI products comply with the bank’s governance framework, cybersecurity standards, data privacy requirements, and applicable regulatory requirements.
+- Prepare executive reports, product updates, and presentations for governance committees and senior management.
+
+Compliance
+
+
+
+- Promote responsible AI practices, including fairness, transparency, explainability, and ethical use of AI.
+- Ensure proper documentation of business requirements, product decisions, model governance, and audit trails.
+- Support internal and external audits related to AI products and digital initiatives.
+- Ensure compliance with project governance, change management, and risk management frameworks.
+
+Skills
+
+
+
+- AI product management and roadmap development
+- Generative AI and Machine Learning concepts
+- Agile and Scrum methodologies
+- Stakeholder Management and Executive Communication
+- Business Case Development and value realization
+- Requirements Gathering and backlog management
+- Product analytics and KPI management
+- data-driven decision-making
+- Presentation and Facilitation skills
+- Jira, Azure DevOps, or similar Agile tools
+
+Education
+
+
+
+- Bachelor’s degree in Computer Science, Information Technology, Data Science, Business Administration, Engineering or a related discipline.
+- A Master’s degree in Business Administration , Artificial Intelligence, Data Science, or a related field is an advantage.
+- Professional certifications such as Certified Scrum Product Owner, Professional Scrum Product Owner, PMI-ACP, or AI-related certifications are highly desirable.
+
+Experiences
+
+
+
+- 5-8 years of experience in Product Management, Digital Transformation, Business Analysis, AI Product Management, or Technology Delivery.
+- At least 2-3 years of experience managing AI, Machine Learning, Generative AI, or data-driven digital products.
+- Proven experience working in Agile environments and leading cross-functional teams to deliver technology solutions.
+- Experience in banking or financial services with exposure to AI use cases such as intelligent automation, customer analytics, fraud detection, or conversational AI is preferred.
+
+Skills: product owner,ai,bank","Contract","4483842482","Staffing and Recruiting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/ai-product-owner-in-banking-domain-at-tat-it-technolgies-4483842482?position=13&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=ZJWrzxa63PXbNrb%2B0RDmZQ%3D%3D","Muscat, Masqaţ, Oman","2026-10-28","1 week ago","UXzjWTP9bKsUBE5hp4Eocg==","","Associate","AI Product Owner in Banking Domain","ZJWrzxa63PXbNrb+0RDmZQ=="
+"101","","https://www.linkedin.com/company/sme-careers?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQEdy-TZMZ8ftA/company-logo_100_100/B4EZ7M_nJeJUAI-/0/1781555688717/sme_careers_logo?e=2147483647&v=beta&t=6wGRuScP9AwTnSs9eowOGzhcXDfC8Wt09t4ypiRDb50","SME Careers","We are looking for people who regularly use Ubuntu/Linux. No prior AI experience is required. If you are comfortable working in Ubuntu, installing applications, following instructions, and completing technical tasks independently, we would like to hear from you.<br><br>As an AI Data Trainer with Linux/Ubuntu, you will work remotely on an hourly paid basis to support AI data training projects through structured, detail-oriented tasks. You will install applications and record your actions while completing tasks with patience, concentration, and strong attention to detail.<br><br>This role requires you to have your own computer running Ubuntu/Linux and to be comfortable installing the applications and tools needed for the project. While advanced AI experience is not required, you should be tech-savvy, reliable, careful with instructions, and able to work independently.<br><br>This role is a good fit for students, junior candidates, Linux enthusiasts, and other tech-savvy individuals who are patient, focused, detail-oriented, and comfortable working with Ubuntu/Linux.<br><br>This is a fully remote, hourly paid contractor role with SME Careers, a fast-growing AI data services company and subsidiary of SuperAnnotate that provides AI training data to many of the world’s largest AI companies and foundation model labs. Your work will directly contribute to improving AI systems used across products and industries.<br><br><strong>Key Responsibilities<br><br></strong><ul><li> Follow detailed written guidelines and apply them carefully</li><li> Install and use required applications on an Ubuntu/Linux computer</li><li> Check work for mistakes before submission</li><li> Identify inconsistencies, unclear instructions, or technical issues when they arise</li><li> Maintain focus during repetitive or detail-heavy tasks</li><li> Complete assigned work within agreed weekly availability</li><li> Communicate clearly with the project team when support is needed</li><li> Contribute to improving the quality of AI model training data<br><br></li></ul><strong>Your Profile<br><br></strong><ul><li> Have access to a personal computer running Ubuntu/Linux</li><li> Be comfortable installing required apps, tools, and project software</li><li> Be tech-savvy and able to follow setup instructions independently</li><li> Be available for approximately 15 hours per week</li><li> Be patient, concentrated, and detail-oriented</li><li> Be able to follow written instructions carefully and consistently</li><li> Be comfortable completing structured and sometimes repetitive tasks</li><li> Have basic computer literacy and confidence using browser-based tools</li><li> Be reliable, responsive, and able to meet task deadlines</li><li> Student candidates and junior applicants are welcome</li><li> Previous experience in AI data training, data annotation, QA, software testing, or research tasks is helpful but not required.</li></ul>","We are looking for people who regularly use Ubuntu/Linux. No prior AI experience is required. If you are comfortable working in Ubuntu, installing applications, following instructions, and completing technical tasks independently, we would like to hear from you.
+
+As an AI Data Trainer with Linux/Ubuntu, you will work remotely on an hourly paid basis to support AI data training projects through structured, detail-oriented tasks. You will install applications and record your actions while completing tasks with patience, concentration, and strong attention to detail.
+
+This role requires you to have your own computer running Ubuntu/Linux and to be comfortable installing the applications and tools needed for the project. While advanced AI experience is not required, you should be tech-savvy, reliable, careful with instructions, and able to work independently.
+
+This role is a good fit for students, junior candidates, Linux enthusiasts, and other tech-savvy individuals who are patient, focused, detail-oriented, and comfortable working with Ubuntu/Linux.
+
+This is a fully remote, hourly paid contractor role with SME Careers, a fast-growing AI data services company and subsidiary of SuperAnnotate that provides AI training data to many of the world’s largest AI companies and foundation model labs. Your work will directly contribute to improving AI systems used across products and industries.
+
+Key Responsibilities
+
+
+
+-  Follow detailed written guidelines and apply them carefully
+-  Install and use required applications on an Ubuntu/Linux computer
+-  Check work for mistakes before submission
+-  Identify inconsistencies, unclear instructions, or technical issues when they arise
+-  Maintain focus during repetitive or detail-heavy tasks
+-  Complete assigned work within agreed weekly availability
+-  Communicate clearly with the project team when support is needed
+-  Contribute to improving the quality of AI model training data
+
+Your Profile
+
+
+
+-  Have access to a personal computer running Ubuntu/Linux
+-  Be comfortable installing required apps, tools, and project software
+-  Be tech-savvy and able to follow setup instructions independently
+-  Be available for approximately 15 hours per week
+-  Be patient, concentrated, and detail-oriented
+-  Be able to follow written instructions carefully and consistently
+-  Be comfortable completing structured and sometimes repetitive tasks
+-  Have basic computer literacy and confidence using browser-based tools
+-  Be reliable, responsive, and able to meet task deadlines
+-  Student candidates and junior applicants are welcome
+-  Previous experience in AI data training, data annotation, QA, software testing, or research tasks is helpful but not required.","Contract","4475538757","Technology, Information and Internet","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/ubuntu-linux-user-for-ai-data-training-at-sme-careers-4475538757?position=14&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=dwNAPMEYT6UEtMqlKPcMqg%3D%3D","Oman","2026-10-26","2 weeks ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Ubuntu/Linux User for AI Data Training","dwNAPMEYT6UEtMqlKPcMqg=="
+"31","","https://om.linkedin.com/company/phazero?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQFpsfpgNcSXgA/company-logo_100_100/B4EZ0vwPNCI4AQ-/0/1774622668728/phazero_logo?e=2147483647&v=beta&t=yfXJ_TTw-3iuFDPmIZDYDJtKkNJaAqWLuOoahszMWe0","PhazeRo","We're looking for an AI Product Manager to lead the development and delivery of AI-driven products, solutions, and services from idea through implementation. You'll work at the intersection of our clients, our technical teams, and our leadership—turning business needs into clear product and delivery requirements, while ensuring that what we build creates measurable value.<br><br>This is a client-facing role. You'll be as comfortable presenting to senior leadership as you are working through technical detail with engineers and data scientists. You'll help shape opportunities, guide clients through what AI can realistically deliver, translate business objectives into clear requirements and deliverables, and build the trust that turns successful projects into long-term partnerships.<br><br><strong>Requirements<br><br></strong>Core Responsibilities<br><br><ul><li>Own the end-to-end product and delivery lifecycle for AI solutions, from discovery and scoping through requirements definition, development, testing, client acceptance, launch, and iteration. </li><li>Work directly with clients to define business and functional requirements, understand their operational challenges, clarify priorities, and translate their needs into a solution that is both technically achievable and aligned with their objectives. </li><li>Lead the development of project requirements and Business Requirements Documents (BRDs), ensuring that scope, use cases, workflows, assumptions, dependencies, acceptance criteria, and expected outcomes are clearly documented and agreed with the client and internal teams. </li><li>Translate business requirements into actionable product requirements, roadmaps, user stories, priorities, and delivery plans for engineering, data science, design, and other delivery teams. </li><li>Manage project delivery throughout the lifecycle, maintaining visibility across scope, timelines, dependencies, risks, decisions, and outstanding client inputs, and working closely with delivery teams to keep the project on track. </li><li>Define and clarify delivery milestones and their associated requirements, ensuring that both internal teams and clients have a shared understanding of what is expected at each stage, what constitutes completion, and what inputs or approvals are required to progress. </li><li>Own the User Acceptance Testing (UAT) process from planning through final acceptance. This includes defining the UAT approach and acceptance criteria, preparing UAT scenarios and supporting documentation, coordinating client and internal testing activities, tracking issues and resolutions, and obtaining formal client approval and sign-off. </li><li>Work closely with technical teams to assess feasibility and make informed trade-offs across functionality, AI performance, user experience, delivery timelines, and technical constraints. </li><li>Manage stakeholder expectations across multiple parties, maintaining clear communication, surfacing risks and decisions early, and keeping clients, technical teams, project stakeholders, and leadership aligned throughout delivery. </li><li>Present product strategy, requirements, delivery progress, risks, milestones, and outcomes to senior and executive stakeholders, both internally and on the client side. </li><li>Support business development and solution shaping by leading client conversations, contributing to proposals and scopes of work, defining potential AI use cases, and presenting PhazeRo's capabilities. </li><li>Keep up with developments in AI and emerging technologies, identifying relevant opportunities that can improve existing solutions or create new value for clients. <br><br></li></ul>What We Value<br><br><ul><li>Strong communication and presence. You can explain complex AI concepts simply, facilitate productive requirements discussions, and communicate confidently with senior decision-makers. </li><li>Requirements and delivery discipline. You can turn ambiguous business needs into well-structured requirements, maintain clarity around scope and deliverables, and drive projects from discovery through client acceptance. </li><li>Commercial instinct. You understand the client's business, identify opportunities, and can sell an idea without overselling what the technology can deliver. </li><li>Stakeholder management. You build trust, handle competing priorities with care, and keep clients, leadership, and delivery teams aligned. </li><li>Technical depth. You understand how AI and machine learning systems work well enough to challenge assumptions, assess feasibility, weigh trade-offs, and earn the respect of technical teams. </li><li>Ownership. You are comfortable taking responsibility for outcomes, following issues through to resolution, and ensuring that commitments made to clients are understood and delivered. </li><li>Experience. Around six years of experience in product management, product delivery, business analysis, or related roles, including hands-on work with AI, machine learning, or data-driven products.</li></ul>","We're looking for an AI Product Manager to lead the development and delivery of AI-driven products, solutions, and services from idea through implementation. You'll work at the intersection of our clients, our technical teams, and our leadership—turning business needs into clear product and delivery requirements, while ensuring that what we build creates measurable value.
+
+This is a client-facing role. You'll be as comfortable presenting to senior leadership as you are working through technical detail with engineers and data scientists. You'll help shape opportunities, guide clients through what AI can realistically deliver, translate business objectives into clear requirements and deliverables, and build the trust that turns successful projects into long-term partnerships.
+
+Requirements
+
+Core Responsibilities
+
+
+
+- Own the end-to-end product and delivery lifecycle for AI solutions, from discovery and scoping through requirements definition, development, testing, client acceptance, launch, and iteration. 
+- Work directly with clients to define business and functional requirements, understand their operational challenges, clarify priorities, and translate their needs into a solution that is both technically achievable and aligned with their objectives. 
+- Lead the development of project requirements and Business Requirements Documents (BRDs), ensuring that scope, use cases, workflows, assumptions, dependencies, acceptance criteria, and expected outcomes are clearly documented and agreed with the client and internal teams. 
+- Translate business requirements into actionable product requirements, roadmaps, user stories, priorities, and delivery plans for engineering, data science, design, and other delivery teams. 
+- Manage project delivery throughout the lifecycle, maintaining visibility across scope, timelines, dependencies, risks, decisions, and outstanding client inputs, and working closely with delivery teams to keep the project on track. 
+- Define and clarify delivery milestones and their associated requirements, ensuring that both internal teams and clients have a shared understanding of what is expected at each stage, what constitutes completion, and what inputs or approvals are required to progress. 
+- Own the User Acceptance Testing (UAT) process from planning through final acceptance. This includes defining the UAT approach and acceptance criteria, preparing UAT scenarios and supporting documentation, coordinating client and internal testing activities, tracking issues and resolutions, and obtaining formal client approval and sign-off. 
+- Work closely with technical teams to assess feasibility and make informed trade-offs across functionality, AI performance, user experience, delivery timelines, and technical constraints. 
+- Manage stakeholder expectations across multiple parties, maintaining clear communication, surfacing risks and decisions early, and keeping clients, technical teams, project stakeholders, and leadership aligned throughout delivery. 
+- Present product strategy, requirements, delivery progress, risks, milestones, and outcomes to senior and executive stakeholders, both internally and on the client side. 
+- Support business development and solution shaping by leading client conversations, contributing to proposals and scopes of work, defining potential AI use cases, and presenting PhazeRo's capabilities. 
+- Keep up with developments in AI and emerging technologies, identifying relevant opportunities that can improve existing solutions or create new value for clients. 
+
+What We Value
+
+
+
+- Strong communication and presence. You can explain complex AI concepts simply, facilitate productive requirements discussions, and communicate confidently with senior decision-makers. 
+- Requirements and delivery discipline. You can turn ambiguous business needs into well-structured requirements, maintain clarity around scope and deliverables, and drive projects from discovery through client acceptance. 
+- Commercial instinct. You understand the client's business, identify opportunities, and can sell an idea without overselling what the technology can deliver. 
+- Stakeholder management. You build trust, handle competing priorities with care, and keep clients, leadership, and delivery teams aligned. 
+- Technical depth. You understand how AI and machine learning systems work well enough to challenge assumptions, assess feasibility, weigh trade-offs, and earn the respect of technical teams. 
+- Ownership. You are comfortable taking responsibility for outcomes, following issues through to resolution, and ensuring that commitments made to clients are understood and delivered. 
+- Experience. Around six years of experience in product management, product delivery, business analysis, or related roles, including hands-on work with AI, machine learning, or data-driven products.","Full-time","4473287823","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/ai-product-manager-at-phazero-4473287823?position=12&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=gQRBCl%2BVAn84T%2Fpm9rKNLA%3D%3D","Muscat, Masqaţ, Oman","2026-09-29","1 month ago","UXzjWTP9bKsUBE5hp4Eocg==","","Mid-Senior level","AI Product Manager","gQRBCl+VAn84T/pm9rKNLA=="
+"25","","https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_100_100/company-logo_100_100/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=17jhZvUOD-0vAJw3nIGnkBiYtBbXfEriIhIo6TfDmzc","Canonical","Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.<br><br>The company is founder-led, profitable, and growing.<br><br>The role<br><br>We build internal systems to the same standard as our public products: specified, tested, reviewed and observable. We want engineers who enjoy that rigour and take full ownership of what they ship.<br><br><strong>What You Will Do<br><br></strong><ul><li>Design and deliver systems and platforms, including intuitive UIs</li><li>Build Go services and APIs that connect many data sources</li><li>Design data models and architecture for connected systems</li><li>Turn data into clear dashboards and visualisations</li><li>Build LLM-powered features into everyday workflows</li><li>Write specs, estimate work and deliver to agreed criteria</li><li>Set a high bar in code review, testing and documentation</li><li>Partner with non-technical colleagues to turn needs into tools</li><li>Mentor engineers and improve how the team works<br><br></li></ul><strong>Who You Are<br><br></strong>You have deep expertise in at least two of:<br><br><ul><li>Back-end services in Go</li><li>Modern front-end engineering [React/Svelte/TypeScript]</li><li>Data engineering and analytics</li><li>Data visualisation</li><li>Applied LLM/ML in production workflows<br><br></li></ul><strong>You Also<br><br></strong><ul><li>Treat testing, security, performance and accessibility as part of the job</li><li>Handle sensitive people data with care</li><li>Write clearly and work well in a distributed team</li><li>Own your work from first spec to production<br><br></li></ul><strong>Nice to have</strong>: Python, Go, React, Svelte, PostgreSQL, Kubernetes, a history of building tools for HR, finance or operations.<br><br>The ideal candidate will use their passion for experimentation and analytics to build tomorrow’s tech organisation. This team will help us gain insights into the business and our talent pool, and use those insights to improve the experience of working at Canonical.<br><br>As a Workplace Engineer at Canonical, you need an analytical, data-driven mind and a passion to connect and make sense of interesting data from APIs. We focus heavily on the collection of metrics, optimising processes, and ways of working across Canonical. You need to demonstrate leadership, excellence, and consistency and will mentor others in the team.<br><br><strong>What We Offer Colleagues<br><br></strong>We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.<br><br><ul><li>Distributed work environment with twice-yearly team sprints in person</li><li>Personal learning and development budget of USD 2,000 per year</li><li>Annual compensation review</li><li>Recognition rewards</li><li>Annual holiday leave</li><li>Maternity and paternity leave</li><li>Team Member Assistance Program &amp; Wellness Platform</li><li>Opportunity to travel to new locations to meet colleagues</li><li>Priority Pass and travel upgrades for long-haul company events<br><br></li></ul><strong>About Canonical<br><br></strong>Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.<br><br><strong>Canonical is an equal opportunity employer<br><br></strong>We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.<br><br>","Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.
+
+The company is founder-led, profitable, and growing.
+
+The role
+
+We build internal systems to the same standard as our public products: specified, tested, reviewed and observable. We want engineers who enjoy that rigour and take full ownership of what they ship.
+
+What You Will Do
+
+
+
+- Design and deliver systems and platforms, including intuitive UIs
+- Build Go services and APIs that connect many data sources
+- Design data models and architecture for connected systems
+- Turn data into clear dashboards and visualisations
+- Build LLM-powered features into everyday workflows
+- Write specs, estimate work and deliver to agreed criteria
+- Set a high bar in code review, testing and documentation
+- Partner with non-technical colleagues to turn needs into tools
+- Mentor engineers and improve how the team works
+
+Who You Are
+
+You have deep expertise in at least two of:
+
+
+
+- Back-end services in Go
+- Modern front-end engineering [React/Svelte/TypeScript]
+- Data engineering and analytics
+- Data visualisation
+- Applied LLM/ML in production workflows
+
+You Also
+
+
+
+- Treat testing, security, performance and accessibility as part of the job
+- Handle sensitive people data with care
+- Write clearly and work well in a distributed team
+- Own your work from first spec to production
+
+Nice to have: Python, Go, React, Svelte, PostgreSQL, Kubernetes, a history of building tools for HR, finance or operations.
+
+The ideal candidate will use their passion for experimentation and analytics to build tomorrow’s tech organisation. This team will help us gain insights into the business and our talent pool, and use those insights to improve the experience of working at Canonical.
+
+As a Workplace Engineer at Canonical, you need an analytical, data-driven mind and a passion to connect and make sense of interesting data from APIs. We focus heavily on the collection of metrics, optimising processes, and ways of working across Canonical. You need to demonstrate leadership, excellence, and consistency and will mentor others in the team.
+
+What We Offer Colleagues
+
+We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.
+
+
+
+- Distributed work environment with twice-yearly team sprints in person
+- Personal learning and development budget of USD 2,000 per year
+- Annual compensation review
+- Recognition rewards
+- Annual holiday leave
+- Maternity and paternity leave
+- Team Member Assistance Program &amp; Wellness Platform
+- Opportunity to travel to new locations to meet colleagues
+- Priority Pass and travel upgrades for long-haul company events
+
+About Canonical
+
+Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.
+
+Canonical is an equal opportunity employer
+
+We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.
+
+","Full-time","4489470616","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/senior-software-engineer-digital-workplace-at-canonical-4489470616?position=10&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=QqT8G59y4XNggIc2vox6Bg%3D%3D","Muscat, Masqaţ, Oman","2026-11-10","8 hours ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Senior Software Engineer - Digital Workplace","QqT8G59y4XNggIc2vox6Bg=="
+"200","","https://de.linkedin.com/company/nagarro?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHu-RIXbSi0fw/company-logo_100_100/company-logo_100_100/0/1688362226392/nagarro_logo?e=2147483647&v=beta&t=UfpX2jt95as2GeMzFnOXw90x9x816A-lFoVN9nw5kTM","Nagarro","<strong>Job Description<br><br></strong>Must have Skills : Architecture (Strong), Cloud architecture (Strong), Technology Architect - Data Architecture (Strong), Technology Architect - Generative AI,<br><br>Experience: 12+ Years Role Overview We are seeking a seasoned Enterprise &amp; Solution Architect with strong cross-domain expertise and deep technology capabilities to drive large-scale digital transformation initiatives. The role requires a strategic thinker with hands-on architecture experience across industries such as Telecom, Energy, Public Sector, and BFSI, combined with strong proficiency in modern technology stacks including cloud, web, and advanced Data &amp; AI.<br><br>Key Responsibilities - Define and drive enterprise architecture strategy aligned with business goals across multiple industry domains (Telco, Energy, Public Sector, BFSI). - Lead end-to-end solution architecture for large, complex transformation programs, ensuring scalability, security, and performance. - Design and govern data-driven architectures, including data platforms, analytics ecosystems, and AI/ML solutions. - Architect and implement solutions leveraging Cloud (OCI/AWS/Azure/GCP), Microservices, APIs, and Modern Web Technologies. - Drive adoption of AI capabilities, including Machine Learning, Generative AI, and emerging Agentic AI frameworks for enterprise use cases. - Establish architecture governance, standards, and best practices across programs and portfolios. - Collaborate with business stakeholders to translate requirements into scalable and future-ready architecture blueprints. - Provide technical leadership across delivery teams, ensuring alignment with architecture vision and quality benchmarks. - Evaluate and recommend technology platforms, tools, and vendors aligned with enterprise strategy. - Lead solutioning for RFPs, proposals, and client engagements, including effort estimation and technical strategy.<br><br>Key Skills &amp; Competencies Domain Expertise - Strong understanding of at least two or more domains: o Telecom (BSS/OSS, Digital Channels) o Energy &amp; Utilities o Public Sector (eGov, Smart City) o BFSI (Banking, Payments, Insurance) Technology Expertise - Cloud Platforms: AWS, Azure, or GCP (multi-cloud exposure preferred) - Architecture Patterns: Microservices, Event-driven, API-first, Domain-driven design - Web Technologies: Modern front-end and backend frameworks - Integration: APIs, Middleware, ESB, iPaaS Data &amp; AI (Core Focus) - Strong expertise in Data Architecture (Data Lakes, Data Warehouses, Lakehouse) - Hands-on experience with Machine Learning models and lifecycle management (MLOps) - Experience in Generative AI (LLMs, prompt engineering, RAG architectures) - Exposure to Agentic AI systems (autonomous agents, orchestration frameworks) - Knowledge of data governance, security, and privacy frameworks<br><br>Qualifications - Bachelor's or Master's degree in Computer Science, Engineering, or related field - Architecture certifications (TOGAF, Cloud Architect certifications) preferred<br><br>Leadership &amp; Behavioral Skills - Strong stakeholder management and executive communication skills - Ability to operate at both strategic and hands-on levels - Proven experience in leading distributed and cross-functional teams - Strong problem-solving and decision-making capabilities","Job Description
+
+Must have Skills : Architecture (Strong), Cloud architecture (Strong), Technology Architect - Data Architecture (Strong), Technology Architect - Generative AI,
+
+Experience: 12+ Years Role Overview We are seeking a seasoned Enterprise &amp; Solution Architect with strong cross-domain expertise and deep technology capabilities to drive large-scale digital transformation initiatives. The role requires a strategic thinker with hands-on architecture experience across industries such as Telecom, Energy, Public Sector, and BFSI, combined with strong proficiency in modern technology stacks including cloud, web, and advanced Data &amp; AI.
+
+Key Responsibilities - Define and drive enterprise architecture strategy aligned with business goals across multiple industry domains (Telco, Energy, Public Sector, BFSI). - Lead end-to-end solution architecture for large, complex transformation programs, ensuring scalability, security, and performance. - Design and govern data-driven architectures, including data platforms, analytics ecosystems, and AI/ML solutions. - Architect and implement solutions leveraging Cloud (OCI/AWS/Azure/GCP), Microservices, APIs, and Modern Web Technologies. - Drive adoption of AI capabilities, including Machine Learning, Generative AI, and emerging Agentic AI frameworks for enterprise use cases. - Establish architecture governance, standards, and best practices across programs and portfolios. - Collaborate with business stakeholders to translate requirements into scalable and future-ready architecture blueprints. - Provide technical leadership across delivery teams, ensuring alignment with architecture vision and quality benchmarks. - Evaluate and recommend technology platforms, tools, and vendors aligned with enterprise strategy. - Lead solutioning for RFPs, proposals, and client engagements, including effort estimation and technical strategy.
+
+Key Skills &amp; Competencies Domain Expertise - Strong understanding of at least two or more domains: o Telecom (BSS/OSS, Digital Channels) o Energy &amp; Utilities o Public Sector (eGov, Smart City) o BFSI (Banking, Payments, Insurance) Technology Expertise - Cloud Platforms: AWS, Azure, or GCP (multi-cloud exposure preferred) - Architecture Patterns: Microservices, Event-driven, API-first, Domain-driven design - Web Technologies: Modern front-end and backend frameworks - Integration: APIs, Middleware, ESB, iPaaS Data &amp; AI (Core Focus) - Strong expertise in Data Architecture (Data Lakes, Data Warehouses, Lakehouse) - Hands-on experience with Machine Learning models and lifecycle management (MLOps) - Experience in Generative AI (LLMs, prompt engineering, RAG architectures) - Exposure to Agentic AI systems (autonomous agents, orchestration frameworks) - Knowledge of data governance, security, and privacy frameworks
+
+Qualifications - Bachelor's or Master's degree in Computer Science, Engineering, or related field - Architecture certifications (TOGAF, Cloud Architect certifications) preferred
+
+Leadership &amp; Behavioral Skills - Strong stakeholder management and executive communication skills - Ability to operate at both strategic and hands-on levels - Proven experience in leading distributed and cross-functional teams - Strong problem-solving and decision-making capabilities","Full-time","4456057938","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/enterprise-architect-at-nagarro-4456057938?position=8&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=2AjYDmVxINEw%2FX49w5Oa5w%3D%3D","Muscat, Masqaţ, Oman","2026-10-24","2 weeks ago","UXzjWTP9bKsUBE5hp4Eocg==","","Director","ENTERPRISE ARCHITECT","2AjYDmVxINEw/X49w5Oa5w=="
+"200","","https://www.linkedin.com/company/virtusa?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQE1wyZ0gd_P_w/company-logo_100_100/B4DZmf03PuJMAY-/0/1759323061531/virtusa_logo?e=2147483647&v=beta&t=BX2oukfWW-ynMINuDRbCIlfgg5xRn0BoZf9Mk-TS1t4","Virtusa","Experience: Fresh Graduate (2026 Pass-out) | 0-1 year experience<br><br><strong>Internship Or Project Experience In Software Development Is Preferred.<br><br></strong>Education<br><br><ul><li>B.Tech / B.E. in Computer Science, Information Technology, Artificial Intelligence,<br><br></li></ul>Electronics &amp; Communication, or related disciplines.<br><br><ul><li>Must meet the company's academic eligibility criteria.<br><br></li></ul><strong>Job Overview<br><br></strong>We are looking for motivated 2026 engineering graduates with a passion for software<br><br>development. Candidates should have hands-on experience through internships, academic<br><br>projects, or training programs involving web or mobile application development.<br><br>Key Responsibilities<br><br><ul><li>Participate in all phases of the Software Development Life Cycle (SDLC).</li><li>Collaborate with developers, architects, designers, testers, and business analysts.</li><li>Participate in Agile/Scrum activities.</li><li>Troubleshoot issues and fix application defects.</li><li>Continuously learn new technologies and contribute innovative ideas.<br><br></li></ul><strong>Required Skills<br><br></strong>Frontend<br><br><ul><li>React.js</li><li>HTML5, CSS3</li><li>JavaScript / TypeScript<br><br></li></ul>Mobile Development<br><br><ul><li>Flutter</li><li>Cross-platform mobile application development<br><br></li></ul>Backend<br><br><ul><li>Node.js</li><li>Python</li><li>PHP<br><br></li></ul>Database<br><br><ul><li>SQL</li><li>MySQL, PostgreSQL, or SQL Server<br><br></li></ul>APIs &amp; Integration<br><br><ul><li>REST APIs</li><li>JSON</li><li>API Integration<br><br></li></ul>AI &amp; Emerging Technologies<br><br><ul><li>Experience using AI APIs (OpenAI, Gemini, Claude, or similar)</li><li>Basic understanding of prompt engineering and AI-powered applications<br><br></li></ul>Tools<br><br><ul><li>Git / GitHub</li><li>Visual Studio Code (or similar IDE)</li><li>Postman</li><li>Basic knowledge of CI/CD concepts<br><br></li></ul><strong>Preferred Competencies<br><br></strong><ul><li>Strong programming and problem-solving skills.</li><li>Understanding of Object-Oriented Programming (OOP).</li><li>Knowledge of software design principles and coding standards.</li><li>Familiarity with Agile/Scrum practices.</li><li>Good analytical and debugging skills.</li><li>Strong communication and teamwork abilities.</li><li>Eagerness to learn and work with emerging technologies.</li></ul>","Experience: Fresh Graduate (2026 Pass-out) | 0-1 year experience
+
+Internship Or Project Experience In Software Development Is Preferred.
+
+Education
+
+
+
+- B.Tech / B.E. in Computer Science, Information Technology, Artificial Intelligence,
+
+Electronics &amp; Communication, or related disciplines.
+
+
+
+- Must meet the company's academic eligibility criteria.
+
+Job Overview
+
+We are looking for motivated 2026 engineering graduates with a passion for software
+
+development. Candidates should have hands-on experience through internships, academic
+
+projects, or training programs involving web or mobile application development.
+
+Key Responsibilities
+
+
+
+- Participate in all phases of the Software Development Life Cycle (SDLC).
+- Collaborate with developers, architects, designers, testers, and business analysts.
+- Participate in Agile/Scrum activities.
+- Troubleshoot issues and fix application defects.
+- Continuously learn new technologies and contribute innovative ideas.
+
+Required Skills
+
+Frontend
+
+
+
+- React.js
+- HTML5, CSS3
+- JavaScript / TypeScript
+
+Mobile Development
+
+
+
+- Flutter
+- Cross-platform mobile application development
+
+Backend
+
+
+
+- Node.js
+- Python
+- PHP
+
+Database
+
+
+
+- SQL
+- MySQL, PostgreSQL, or SQL Server
+
+APIs &amp; Integration
+
+
+
+- REST APIs
+- JSON
+- API Integration
+
+AI &amp; Emerging Technologies
+
+
+
+- Experience using AI APIs (OpenAI, Gemini, Claude, or similar)
+- Basic understanding of prompt engineering and AI-powered applications
+
+Tools
+
+
+
+- Git / GitHub
+- Visual Studio Code (or similar IDE)
+- Postman
+- Basic knowledge of CI/CD concepts
+
+Preferred Competencies
+
+
+
+- Strong programming and problem-solving skills.
+- Understanding of Object-Oriented Programming (OOP).
+- Knowledge of software design principles and coding standards.
+- Familiarity with Agile/Scrum practices.
+- Good analytical and debugging skills.
+- Strong communication and teamwork abilities.
+- Eagerness to learn and work with emerging technologies.","Volunteer","4475279521","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/engineer-at-virtusa-4475279521?position=9&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=zaeL%2BYXqeR7AOr19Wo8%2Bxg%3D%3D","Oman","2026-10-10","1 month ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Engineer","zaeL+YXqeR7AOr19Wo8+xg=="
+"200","","https://www.linkedin.com/company/virtusa?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQE1wyZ0gd_P_w/company-logo_100_100/B4DZmf03PuJMAY-/0/1759323061531/virtusa_logo?e=2147483647&v=beta&t=BX2oukfWW-ynMINuDRbCIlfgg5xRn0BoZf9Mk-TS1t4","Virtusa","Experience: Fresh Graduate (2026 Pass-out) | 0-1 year experience<br><br><strong>Internship Or Project Experience In Software Development Is Preferred.<br><br></strong>Education<br><br><ul><li>B.Tech / B.E. in Computer Science, Information Technology, Artificial Intelligence,<br><br></li></ul>Electronics &amp; Communication, or related disciplines.<br><br><ul><li>Must meet the company's academic eligibility criteria.<br><br></li></ul><strong>Job Overview<br><br></strong>We are looking for motivated 2026 engineering graduates with a passion for software<br><br>development. Candidates should have hands-on experience through internships, academic<br><br>projects, or training programs involving web or mobile application development.<br><br>Key Responsibilities<br><br><ul><li>Participate in all phases of the Software Development Life Cycle (SDLC).</li><li>Collaborate with developers, architects, designers, testers, and business analysts.</li><li>Participate in Agile/Scrum activities.</li><li>Troubleshoot issues and fix application defects.</li><li>Continuously learn new technologies and contribute innovative ideas.<br><br></li></ul><strong>Required Skills<br><br></strong>Frontend<br><br><ul><li>React.js</li><li>HTML5, CSS3</li><li>JavaScript / TypeScript<br><br></li></ul>Mobile Development<br><br><ul><li>Flutter</li><li>Cross-platform mobile application development<br><br></li></ul>Backend<br><br><ul><li>Node.js</li><li>Python</li><li>PHP<br><br></li></ul>Database<br><br><ul><li>SQL</li><li>MySQL, PostgreSQL, or SQL Server<br><br></li></ul>APIs &amp; Integration<br><br><ul><li>REST APIs</li><li>JSON</li><li>API Integration<br><br></li></ul>AI &amp; Emerging Technologies<br><br><ul><li>Experience using AI APIs (OpenAI, Gemini, Claude, or similar)</li><li>Basic understanding of prompt engineering and AI-powered applications<br><br></li></ul>Tools<br><br><ul><li>Git / GitHub</li><li>Visual Studio Code (or similar IDE)</li><li>Postman</li><li>Basic knowledge of CI/CD concepts<br><br></li></ul><strong>Preferred Competencies<br><br></strong><ul><li>Strong programming and problem-solving skills.</li><li>Understanding of Object-Oriented Programming (OOP).</li><li>Knowledge of software design principles and coding standards.</li><li>Familiarity with Agile/Scrum practices.</li><li>Good analytical and debugging skills.</li><li>Strong communication and teamwork abilities.</li><li>Eagerness to learn and work with emerging technologies.</li></ul>","Experience: Fresh Graduate (2026 Pass-out) | 0-1 year experience
+
+Internship Or Project Experience In Software Development Is Preferred.
+
+Education
+
+
+
+- B.Tech / B.E. in Computer Science, Information Technology, Artificial Intelligence,
+
+Electronics &amp; Communication, or related disciplines.
+
+
+
+- Must meet the company's academic eligibility criteria.
+
+Job Overview
+
+We are looking for motivated 2026 engineering graduates with a passion for software
+
+development. Candidates should have hands-on experience through internships, academic
+
+projects, or training programs involving web or mobile application development.
+
+Key Responsibilities
+
+
+
+- Participate in all phases of the Software Development Life Cycle (SDLC).
+- Collaborate with developers, architects, designers, testers, and business analysts.
+- Participate in Agile/Scrum activities.
+- Troubleshoot issues and fix application defects.
+- Continuously learn new technologies and contribute innovative ideas.
+
+Required Skills
+
+Frontend
+
+
+
+- React.js
+- HTML5, CSS3
+- JavaScript / TypeScript
+
+Mobile Development
+
+
+
+- Flutter
+- Cross-platform mobile application development
+
+Backend
+
+
+
+- Node.js
+- Python
+- PHP
+
+Database
+
+
+
+- SQL
+- MySQL, PostgreSQL, or SQL Server
+
+APIs &amp; Integration
+
+
+
+- REST APIs
+- JSON
+- API Integration
+
+AI &amp; Emerging Technologies
+
+
+
+- Experience using AI APIs (OpenAI, Gemini, Claude, or similar)
+- Basic understanding of prompt engineering and AI-powered applications
+
+Tools
+
+
+
+- Git / GitHub
+- Visual Studio Code (or similar IDE)
+- Postman
+- Basic knowledge of CI/CD concepts
+
+Preferred Competencies
+
+
+
+- Strong programming and problem-solving skills.
+- Understanding of Object-Oriented Programming (OOP).
+- Knowledge of software design principles and coding standards.
+- Familiarity with Agile/Scrum practices.
+- Good analytical and debugging skills.
+- Strong communication and teamwork abilities.
+- Eagerness to learn and work with emerging technologies.","Volunteer","4475294029","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/senior-software-engineer-at-virtusa-4475294029?position=11&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=yrB7v52%2FLrRH%2Fm5gAuG9SA%3D%3D","Oman","2026-10-10","1 month ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Senior Software Engineer","yrB7v52/LrRH/m5gAuG9SA=="
+"25","","https://www.linkedin.com/company/unison-group-sg?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D560BAQGlzlSIbTXdSQ/company-logo_100_100/B56ZjprMjDHUAQ-/0/1756267072180/unison_consulting_pte_ltd_logo?e=2147483647&v=beta&t=ULCJJxQ0RZUoj6lQ_R8IVuJivFOuM2ZtuZgJ-fYkbDg","Unison Group","We are looking for an experienced <strong>AI DevSecOps Engineer</strong> to integrate AI-driven capabilities into DevSecOps practices, strengthen application and infrastructure security, and automate CI/CD pipelines. The ideal candidate will have strong hands-on experience in DevSecOps, cloud security, Infrastructure as Code (IaC), and AI/ML-enabled security automation.<br><br>The candidate should be capable of leveraging AI tools to identify vulnerabilities, automate security testing, improve threat detection, and embed security controls throughout the software development lifecycle.<br><br><strong>Key Responsibilities<br><br></strong><ul><li>Design, implement, and maintain secure CI/CD pipelines with integrated security checks and automated compliance controls</li><li>Integrate AI/ML-based tools and capabilities into DevSecOps workflows to improve vulnerability detection, threat analysis, and security automation</li><li>Implement automated security testing, including SAST, DAST, SCA, container security, and API security testing</li><li>Secure cloud environments across AWS, Azure, or GCP, including identity and access management, network security, and workload protection</li><li>Implement Infrastructure as Code (IaC) security using tools such as Terraform, Checkov, or equivalent solutions</li><li>Leverage AI-assisted code analysis and security tools to identify potential vulnerabilities, misconfigurations, and security risks</li><li>Develop automation scripts and workflows using Python, Bash, or PowerShell</li><li>Implement secrets management, encryption, access controls, and security policy enforcement across development and deployment environments</li><li>Monitor security events, analyze threats, and support incident response and remediation activities</li><li>Work closely with development, platform engineering, cloud, and cybersecurity teams to embed security best practices into the SDLC</li><li>Establish security metrics, dashboards, and reporting to track vulnerabilities, remediation progress, and compliance</li><li>Evaluate emerging AI security tools and practices, including risks associated with AI-generated code, LLM integrations, and AI-enabled applications<br><br></li></ul><strong>Requirements<br><br></strong><ul><li>5+ years of experience in DevOps, DevSecOps, cloud engineering, or cybersecurity, with relevant hands-on security automation experience</li><li>Strong experience designing and managing CI/CD pipelines using Jenkins, GitLab CI/CD, GitHub Actions, Azure DevOps, or similar tools</li><li>Hands-on experience with security testing tools such as SonarQube, Snyk, Checkmarx, Veracode, OWASP ZAP, Trivy, or equivalent platforms</li><li>Experience with Docker, Kubernetes, container security, and cloud-native application security</li><li>Strong understanding of cloud security across AWS, Azure, or GCP</li><li>Experience with Infrastructure as Code tools such as Terraform, Ansible, or CloudFormation and related security scanning practices</li><li>Proficiency in Python, Bash, or similar scripting languages for automation</li><li>Practical experience using AI-powered security tools, AI-assisted code analysis, or ML-based security automation</li><li>Understanding of OWASP Top 10, secure SDLC, vulnerability management, threat modeling, and security compliance standards</li><li>Knowledge of secrets management, IAM, encryption, security policies, and audit logging</li><li>Strong troubleshooting, analytical, and problem-solving skills</li></ul>","We are looking for an experienced AI DevSecOps Engineer to integrate AI-driven capabilities into DevSecOps practices, strengthen application and infrastructure security, and automate CI/CD pipelines. The ideal candidate will have strong hands-on experience in DevSecOps, cloud security, Infrastructure as Code (IaC), and AI/ML-enabled security automation.
+
+The candidate should be capable of leveraging AI tools to identify vulnerabilities, automate security testing, improve threat detection, and embed security controls throughout the software development lifecycle.
+
+Key Responsibilities
+
+
+
+- Design, implement, and maintain secure CI/CD pipelines with integrated security checks and automated compliance controls
+- Integrate AI/ML-based tools and capabilities into DevSecOps workflows to improve vulnerability detection, threat analysis, and security automation
+- Implement automated security testing, including SAST, DAST, SCA, container security, and API security testing
+- Secure cloud environments across AWS, Azure, or GCP, including identity and access management, network security, and workload protection
+- Implement Infrastructure as Code (IaC) security using tools such as Terraform, Checkov, or equivalent solutions
+- Leverage AI-assisted code analysis and security tools to identify potential vulnerabilities, misconfigurations, and security risks
+- Develop automation scripts and workflows using Python, Bash, or PowerShell
+- Implement secrets management, encryption, access controls, and security policy enforcement across development and deployment environments
+- Monitor security events, analyze threats, and support incident response and remediation activities
+- Work closely with development, platform engineering, cloud, and cybersecurity teams to embed security best practices into the SDLC
+- Establish security metrics, dashboards, and reporting to track vulnerabilities, remediation progress, and compliance
+- Evaluate emerging AI security tools and practices, including risks associated with AI-generated code, LLM integrations, and AI-enabled applications
+
+Requirements
+
+
+
+- 5+ years of experience in DevOps, DevSecOps, cloud engineering, or cybersecurity, with relevant hands-on security automation experience
+- Strong experience designing and managing CI/CD pipelines using Jenkins, GitLab CI/CD, GitHub Actions, Azure DevOps, or similar tools
+- Hands-on experience with security testing tools such as SonarQube, Snyk, Checkmarx, Veracode, OWASP ZAP, Trivy, or equivalent platforms
+- Experience with Docker, Kubernetes, container security, and cloud-native application security
+- Strong understanding of cloud security across AWS, Azure, or GCP
+- Experience with Infrastructure as Code tools such as Terraform, Ansible, or CloudFormation and related security scanning practices
+- Proficiency in Python, Bash, or similar scripting languages for automation
+- Practical experience using AI-powered security tools, AI-assisted code analysis, or ML-based security automation
+- Understanding of OWASP Top 10, secure SDLC, vulnerability management, threat modeling, and security compliance standards
+- Knowledge of secrets management, IAM, encryption, security policies, and audit logging
+- Strong troubleshooting, analytical, and problem-solving skills","Full-time","4484010862","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/ai-devsecops-engineer-at-unison-group-4484010862?position=5&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=OY9zT6e%2Bby%2FDxki26I%2Bvog%3D%3D","Muscat, Masqaţ, Oman","2026-10-27","2 weeks ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","AI DevSecOps Engineer","OY9zT6e+by/Dxki26I+vog=="
+"25","","https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_100_100/company-logo_100_100/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=17jhZvUOD-0vAJw3nIGnkBiYtBbXfEriIhIo6TfDmzc","Canonical","The Workplace Engineering function sits at the intersection of traditional HR analytics and modern Product Engineering. We transform raw workforce data into a suite of ""People Products"" that drive high performance. We don’t just ""report"" on what happened; we engineer the tools and insights that determine what happens next.<br><br>This new role will report directly to the Global Head of Workplace Engineering, and sits within our Data discipline inside of our People department. Experienced data professionals at Canonical live at the intersection of software, data, and the business. They don't just help surface analytic artifacts; they help transform them into a strategic asset that elevates decision making and innovation across our global operations (e.g., sales, marketing, engineering, and human resources). They balance technical precision with business pragmatism, designing and iterating on experiments, automations, and products that transform insights into valued outcomes. They shape tomorrow's AI/Data stack in open source, ensuring that Canonical remains at the forefront of data-driven excellence. Their curiosity is contagious and has an amplifying effect on data literacy and stewardship across the business teams they support.<br><br>Location: This is a remote role based in the AMER or EMEA Region.<br><br>The role entails<br><br><ul><li>Multi-Disciplinary Leadership: Lead and mentor a specialized squad of People Data Scientists, Software Engineers, and UX Designers. You aren't just managing analysts; you are leading a product squad.</li><li>Product Ownership on People Science: Bridge the gap between ""HR-speak"" and ""Dev-speak"", ensuring engineers understand the human behavioral intent behind the code.</li><li>Strategic Insight &amp; Business Outcomes: Move beyond descriptive metrics (e.g., turnover rate) to predictive and prescriptive insights (e.g., predicting attrition risk based on ""Time-Product"" engagement data).</li><li>Data Stewardship &amp; Product Storytelling: Act as the ""Translator-in-Chief"". Take complex data models and turn them into compelling narratives. Lead the development of AI Agents that can surface insights to managers in real-time. Ensure the ""People Data Stack"" is secure, GDPR/privacy-compliant, and acts as a ""Single Source of Truth"" across all People related offerings, products and services.</li><li>“Effectiveness at Work” Strategy: Identify opportunities to leverage “High Tech” solutions in our People offerings, and free up more time for “High Touch”, human involvement, thereby maximizing human value.<br><br></li></ul>What we are looking for in you<br><br><ul><li>Background in data science, mathematics, or engineering, skilled in advanced statistics, data wrangling/science, databases (SQL, etc.) or software engineering.</li><li>Strength in coding/scripting languages (Python, R, JavaScript, etc.), software engineering, visualization (e.g. Superset, Tableau), and automation.</li><li>Ability to translate business questions to key research objectives.</li><li>Ability to identify the best methodology to execute research, synthesize and analyze findings.</li><li>Proven ability to lead and drive others to execute against well planned roadmaps, with a strong mentor/coaching mindset. </li><li>Willingness to examine the status quo and be resilient in the face of challenges.</li><li>Ambition to build tomorrow's AI/Data stack in open source.</li><li>An exceptional academic track record from high school and university.</li><li>Business level written and spoken English.</li><li>Sincere personal motivation aligned with our mission.</li><li>International travel 2-4 times a year for company events up to two weeks long.<br><br></li></ul>In addition we expect that you will match our values, by being:<br><br><ul><li>Precise, taking care to deliver correctness and clarity.</li><li>Reliable, delivering high quality work that builds trust and confidence.</li><li>Accessible, collaborating to build products and systems that are usable.</li><li>Adroit, blending enthusiasm, knowledge, adaptability, style and character.<br><br></li></ul>Nice-to-have skills<br><br><ul><li>Experience with dbt (Data Build Tool), Airbyte, Ranger, Superset, Temporal, or Trino</li><li>Basic understanding of containerization technologies such as Docker and Kubernetes</li><li>Agentic Engineering</li><li>Product management</li><li>User experience and design<br><br></li></ul>What we offer colleagues<br><br>We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.<br><br><ul><li>Distributed work environment with twice-yearly team sprints in person</li><li>Personal learning and development budget of USD 2,000 per year</li><li>Bi-annual compensation review</li><li>Company recognition rewards</li><li>40 days annual leave per annum, including public holidays and our All Company holiday periods</li><li>Maternity and paternity leave</li><li>Team Member Assistance Program &amp; Wellness Platform</li><li>Opportunity to travel to new locations to meet colleagues, with Priority Pass for lounge access<br><br></li></ul><strong>About Canonical<br><br></strong>Canonical is a pioneering tech firm at the forefront of the global move to open source. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. We are founder-led, profitable, and growing.<br><br>Powered by worldwide distributed collaboration since our inception in 2004, we believe tech and business leadership can emerge anywhere. We have no central headquarters. Most of us work from home, but we are exceptionally disciplined about this. We have very high expectations of all colleagues, and are champions of excellence. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.<br><br>Canonical is an equal opportunity employer<br><br>We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.","The Workplace Engineering function sits at the intersection of traditional HR analytics and modern Product Engineering. We transform raw workforce data into a suite of ""People Products"" that drive high performance. We don’t just ""report"" on what happened; we engineer the tools and insights that determine what happens next.
+
+This new role will report directly to the Global Head of Workplace Engineering, and sits within our Data discipline inside of our People department. Experienced data professionals at Canonical live at the intersection of software, data, and the business. They don't just help surface analytic artifacts; they help transform them into a strategic asset that elevates decision making and innovation across our global operations (e.g., sales, marketing, engineering, and human resources). They balance technical precision with business pragmatism, designing and iterating on experiments, automations, and products that transform insights into valued outcomes. They shape tomorrow's AI/Data stack in open source, ensuring that Canonical remains at the forefront of data-driven excellence. Their curiosity is contagious and has an amplifying effect on data literacy and stewardship across the business teams they support.
+
+Location: This is a remote role based in the AMER or EMEA Region.
+
+The role entails
+
+
+
+- Multi-Disciplinary Leadership: Lead and mentor a specialized squad of People Data Scientists, Software Engineers, and UX Designers. You aren't just managing analysts; you are leading a product squad.
+- Product Ownership on People Science: Bridge the gap between ""HR-speak"" and ""Dev-speak"", ensuring engineers understand the human behavioral intent behind the code.
+- Strategic Insight &amp; Business Outcomes: Move beyond descriptive metrics (e.g., turnover rate) to predictive and prescriptive insights (e.g., predicting attrition risk based on ""Time-Product"" engagement data).
+- Data Stewardship &amp; Product Storytelling: Act as the ""Translator-in-Chief"". Take complex data models and turn them into compelling narratives. Lead the development of AI Agents that can surface insights to managers in real-time. Ensure the ""People Data Stack"" is secure, GDPR/privacy-compliant, and acts as a ""Single Source of Truth"" across all People related offerings, products and services.
+- “Effectiveness at Work” Strategy: Identify opportunities to leverage “High Tech” solutions in our People offerings, and free up more time for “High Touch”, human involvement, thereby maximizing human value.
+
+What we are looking for in you
+
+
+
+- Background in data science, mathematics, or engineering, skilled in advanced statistics, data wrangling/science, databases (SQL, etc.) or software engineering.
+- Strength in coding/scripting languages (Python, R, JavaScript, etc.), software engineering, visualization (e.g. Superset, Tableau), and automation.
+- Ability to translate business questions to key research objectives.
+- Ability to identify the best methodology to execute research, synthesize and analyze findings.
+- Proven ability to lead and drive others to execute against well planned roadmaps, with a strong mentor/coaching mindset. 
+- Willingness to examine the status quo and be resilient in the face of challenges.
+- Ambition to build tomorrow's AI/Data stack in open source.
+- An exceptional academic track record from high school and university.
+- Business level written and spoken English.
+- Sincere personal motivation aligned with our mission.
+- International travel 2-4 times a year for company events up to two weeks long.
+
+In addition we expect that you will match our values, by being:
+
+
+
+- Precise, taking care to deliver correctness and clarity.
+- Reliable, delivering high quality work that builds trust and confidence.
+- Accessible, collaborating to build products and systems that are usable.
+- Adroit, blending enthusiasm, knowledge, adaptability, style and character.
+
+Nice-to-have skills
+
+
+
+- Experience with dbt (Data Build Tool), Airbyte, Ranger, Superset, Temporal, or Trino
+- Basic understanding of containerization technologies such as Docker and Kubernetes
+- Agentic Engineering
+- Product management
+- User experience and design
+
+What we offer colleagues
+
+We consider geographical location, experience, and performance in shaping compensation worldwide. We assess performance and revisit compensation twice annually to ensure we recognize outstanding colleagues. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.
+
+
+
+- Distributed work environment with twice-yearly team sprints in person
+- Personal learning and development budget of USD 2,000 per year
+- Bi-annual compensation review
+- Company recognition rewards
+- 40 days annual leave per annum, including public holidays and our All Company holiday periods
+- Maternity and paternity leave
+- Team Member Assistance Program &amp; Wellness Platform
+- Opportunity to travel to new locations to meet colleagues, with Priority Pass for lounge access
+
+About Canonical
+
+Canonical is a pioneering tech firm at the forefront of the global move to open source. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. We are founder-led, profitable, and growing.
+
+Powered by worldwide distributed collaboration since our inception in 2004, we believe tech and business leadership can emerge anywhere. We have no central headquarters. Most of us work from home, but we are exceptionally disciplined about this. We have very high expectations of all colleagues, and are champions of excellence. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.
+
+Canonical is an equal opportunity employer
+
+We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.","Full-time","4489650141","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/manager-people-analytics-at-canonical-4489650141?position=6&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=lX3ecrSlBdJeyKdDa51oWg%3D%3D","Muscat, Masqaţ, Oman","2026-11-10","2 hours ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Manager, People Analytics","lX3ecrSlBdJeyKdDa51oWg=="
+"196","","https://uk.linkedin.com/company/theflexglobal?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQEsNixAajMHyQ/company-logo_100_100/B4EZd4KrxxG4AQ-/0/1750067756500/theflexliving_logo?e=2147483647&v=beta&t=dbeSDyM16oizWGKSzHDahiGNsum2EZo1htfHetyoJBI","The Flex","<strong>About Us<br><br></strong><strong>Base360.ai</strong> is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot.<br><br>Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide.<br><br>We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios.<br><br>We're looking for an ambitious <strong>Product Engineer</strong> who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them.<br><br>If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you.<br><br>What You'll Build<br><br>As a Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle.<br><br>You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate.<br><br>Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting.<br><br>Your Mission<br><br>Understand Customer Problems<br><br>Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving.<br><br>Build Products End-to-End<br><br>Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production.<br><br>Create Intuitive User Experiences<br><br>Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently.<br><br>Create Powerful Automations<br><br>Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements.<br><br>Develop AI-Powered Features<br><br>Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently.<br><br>Connect the Ecosystem<br><br>Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem.<br><br>Solve Real Operational Problems<br><br><strong>Build Solutions For<br><br></strong><ul><li>Real-time reservation and availability synchronization</li><li>Dynamic pricing intelligence</li><li>Smart lock access and key management</li><li>Automated guest communication across channels</li><li>Guest check-in and upsell journeys</li><li>Operational forecasting</li><li>Cleaning and maintenance automation</li><li>Owner reporting and financial workflows</li><li>AI-powered monitoring and alerts<br><br></li></ul>Measure and Improve<br><br>Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on adoption, time saved, fewer errors, and better user outcomes.<br><br>Build for Scale<br><br>Make sound technical decisions that balance delivery speed, maintainability, security, and reliability as more operators and properties join the platform.<br><br>Tech Stack<br><br>We care more about capability than specific technologies, but our current stack includes:<br><br><ul><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>AWS</li><li>Serverless architecture</li><li>OpenAI APIs</li><li>Twilio</li><li>Stripe</li><li>Docker</li><li>GitHub Actions<br><br></li></ul>You Might Be a Great Fit If You Have<br><br><ul><li>Strong experience building and shipping production software</li><li>The ability to work across frontend and backend systems</li><li>Experience with React, TypeScript, Python, FastAPI, or similar technologies</li><li>Strong understanding of APIs, databases, integrations, and cloud architecture</li><li>A product mindset and curiosity about why users need a feature</li><li>Good judgment around usability, scope, and technical trade-offs</li><li>The ability to turn an ambiguous problem into a practical, working solution</li><li>Confidence working directly with customers, designers, and founders</li><li>The ability to work independently and own outcomes</li><li>Curiosity about AI, automation, and operational efficiency</li><li>A bias toward shipping, learning, and iterating<br><br></li></ul><strong>Bonus Points For Experience With<br><br></strong><ul><li>Short-term rentals, hospitality technology, or property management systems</li><li>Multi-tenant SaaS platforms</li><li>Marketplace businesses and booking channel integrations</li><li>AI agents and workflow automation</li><li>Product analytics and experimentation</li><li>Event-driven architectures</li><li>Supabase</li><li>AWS serverless infrastructure<br><br></li></ul>What Success Looks Like<br><br><strong>Within Your First 12 Months<br><br></strong><ul><li>You've shipped features that property managers actively use</li><li>Core short-term rental workflows are automated through products you've built</li><li>Customers spend less time on manual administration and repetitive tasks</li><li>Complex workflows become easier to understand and complete</li><li>Integrations move reservations, availability, payments, and operational data reliably</li><li>AI-powered features become part of customers’ everyday operations</li><li>Customer feedback and usage data consistently inform your product decisions</li><li>Your work helps operators grow their portfolios, improve guest experiences, and operate more profitably<br><br></li></ul>Why Join Us<br><br>Build Something Meaningful<br><br>Solve problems experienced daily by short-term rental operators, with direct access to The Flex’s operations to test ideas and see their impact.<br><br>Own the Product Outcome<br><br>Help decide what to build, how it should work, and how to measure its success. Take responsibility for features from the first conversation through ongoing improvement.<br><br>Small Team, Massive Opportunity<br><br>Work closely with the founders and directly influence the product and technical direction of Base360.ai.<br><br>Learn Faster<br><br>Solve real-world challenges across product, software, AI, automation, hospitality operations, and scale.<br><br>Performance-Based Rewards<br><br>Competitive compensation with substantial upside for exceptional performers.<br><br>Remote-First<br><br>Work from anywhere. We care about outcomes, not hours.<br><br>This Role Is Not For You If<br><br><ul><li>You're looking for a slow-paced corporate environment</li><li>You want a narrowly defined role with limited customer or product involvement</li><li>You need detailed specifications before you can make progress</li><li>You avoid ownership and accountability</li><li>You consider a feature finished without checking whether it solves the user’s problem<br><br></li></ul>We're looking for someone who wants to help build the AI operating system for the short-term rental industry.<br><br>","About Us
+
+Base360.ai is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot.
+
+Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide.
+
+We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios.
+
+We're looking for an ambitious Product Engineer who wants to turn real customer problems into intuitive, reliable software. You'll work closely with founders, designers, and operators to identify what matters, build solutions, and improve them based on how people use them.
+
+If you enjoy owning the full journey from customer problem to shipped product—and you're excited by AI, automation, and short-term rentals—we want to meet you.
+
+What You'll Build
+
+As a Product Engineer, you'll help shape and scale Base360.ai across the entire short-term rental lifecycle.
+
+You'll build customer-facing features, operational dashboards, automation engines, AI-powered workflows, and integrations that help property managers grow without increasing their workload at the same rate.
+
+Your work will connect what users see with the systems behind it—from a guest’s check-in experience to the workflows coordinating reservations, cleaning, payments, and owner reporting.
+
+Your Mission
+
+Understand Customer Problems
+
+Work directly with property managers and internal teams to understand their workflows, identify friction, and decide which problems are worth solving.
+
+Build Products End-to-End
+
+Take features from idea and prototype through frontend, backend, integrations, testing, and deployment. Own the complete experience and how it performs in production.
+
+Create Intuitive User Experiences
+
+Work with designers to make complex short-term rental operations easy to manage. Build interfaces that help users complete tasks quickly and confidently.
+
+Create Powerful Automations
+
+Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements.
+
+Develop AI-Powered Features
+
+Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently.
+
+Connect the Ecosystem
+
+Build reliable APIs and integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other partners across the short-term rental ecosystem.
+
+Solve Real Operational Problems
+
+Build Solutions For
+
+
+
+- Real-time reservation and availability synchronization
+- Dynamic pricing intelligence
+- Smart lock access and key management
+- Automated guest communication across channels
+- Guest check-in and upsell journeys
+- Operational forecasting
+- Cleaning and maintenance automation
+- Owner reporting and financial workflows
+- AI-powered monitoring and alerts
+
+Measure and Improve
+
+Use customer feedback, product usage, and operational results to evaluate what you ship. Improve features based on adoption, time saved, fewer errors, and better user outcomes.
+
+Build for Scale
+
+Make sound technical decisions that balance delivery speed, maintainability, security, and reliability as more operators and properties join the platform.
+
+Tech Stack
+
+We care more about capability than specific technologies, but our current stack includes:
+
+
+
+- Python
+- FastAPI
+- React
+- TypeScript
+- Supabase
+- PostgreSQL
+- AWS
+- Serverless architecture
+- OpenAI APIs
+- Twilio
+- Stripe
+- Docker
+- GitHub Actions
+
+You Might Be a Great Fit If You Have
+
+
+
+- Strong experience building and shipping production software
+- The ability to work across frontend and backend systems
+- Experience with React, TypeScript, Python, FastAPI, or similar technologies
+- Strong understanding of APIs, databases, integrations, and cloud architecture
+- A product mindset and curiosity about why users need a feature
+- Good judgment around usability, scope, and technical trade-offs
+- The ability to turn an ambiguous problem into a practical, working solution
+- Confidence working directly with customers, designers, and founders
+- The ability to work independently and own outcomes
+- Curiosity about AI, automation, and operational efficiency
+- A bias toward shipping, learning, and iterating
+
+Bonus Points For Experience With
+
+
+
+- Short-term rentals, hospitality technology, or property management systems
+- Multi-tenant SaaS platforms
+- Marketplace businesses and booking channel integrations
+- AI agents and workflow automation
+- Product analytics and experimentation
+- Event-driven architectures
+- Supabase
+- AWS serverless infrastructure
+
+What Success Looks Like
+
+Within Your First 12 Months
+
+
+
+- You've shipped features that property managers actively use
+- Core short-term rental workflows are automated through products you've built
+- Customers spend less time on manual administration and repetitive tasks
+- Complex workflows become easier to understand and complete
+- Integrations move reservations, availability, payments, and operational data reliably
+- AI-powered features become part of customers’ everyday operations
+- Customer feedback and usage data consistently inform your product decisions
+- Your work helps operators grow their portfolios, improve guest experiences, and operate more profitably
+
+Why Join Us
+
+Build Something Meaningful
+
+Solve problems experienced daily by short-term rental operators, with direct access to The Flex’s operations to test ideas and see their impact.
+
+Own the Product Outcome
+
+Help decide what to build, how it should work, and how to measure its success. Take responsibility for features from the first conversation through ongoing improvement.
+
+Small Team, Massive Opportunity
+
+Work closely with the founders and directly influence the product and technical direction of Base360.ai.
+
+Learn Faster
+
+Solve real-world challenges across product, software, AI, automation, hospitality operations, and scale.
+
+Performance-Based Rewards
+
+Competitive compensation with substantial upside for exceptional performers.
+
+Remote-First
+
+Work from anywhere. We care about outcomes, not hours.
+
+This Role Is Not For You If
+
+
+
+- You're looking for a slow-paced corporate environment
+- You want a narrowly defined role with limited customer or product involvement
+- You need detailed specifications before you can make progress
+- You avoid ownership and accountability
+- You consider a feature finished without checking whether it solves the user’s problem
+
+We're looking for someone who wants to help build the AI operating system for the short-term rental industry.
+
+","Full-time","4470917935","Real Estate","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/product-engineer-at-the-flex-4470917935?position=3&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=5KL%2B4BIn4AGf%2BRBkWMohgg%3D%3D","Oman","2026-09-23","1 month ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Product Engineer","5KL+4BIn4AGf+RBkWMohgg=="
+"25","","https://uk.linkedin.com/company/canonical?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEbIYAkAURcYw/company-logo_100_100/company-logo_100_100/0/1650566107463/canonical_logo?e=2147483647&v=beta&t=17jhZvUOD-0vAJw3nIGnkBiYtBbXfEriIhIo6TfDmzc","Canonical","As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have created a hiring process that is totally unique empowering our business based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes are effective and that the business is able to make the best decisions to select exceptional talent. This is an exceptional opportunity to join a team that is changing the way an organisation hires.<br><br>Our Talent Science team has a mission to ensure that we follow objective, scientifically rigorous and efficient processes to select the very best new colleagues regardless of location, culture or background. We work closely with our key stakeholders to ensure that decisions are being made in the right way and that our hiring model supports the selection of world class talent, regardless of location, culture or background.<br><br>As a Talent Scientist, you will work closely with these Hiring Leads to drive initiatives, automation and best practice whilst offering an expert viewpoint on talent assessments. This is not a recruiter position; it's about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.<br><br>We have a number of mid-senior level openings in our team seeking the following:<br><br><ul><li>Passion and drive to embed scientific approaches that deliver impact on how an organisation selects talent.</li><li>Strong behavioural interviewing techniques (competency based and psychometric assessments).</li><li>Excellent analytical problem solving ability to identify trends and patterns using SQL, statistical analysis or Python, BI tooling, etc.</li><li>An exceptional academic background including a Bachelors or Masters degree in a Psychology based subject.</li><li>A high level of personal organisation to work remotely and be effective.<br><br></li></ul>Location: This is a remote position based in the EMEA region<br><br>What your day will look like<br><br><strong>As a Talent Scientist You Will<br><br></strong><ul><li>Drive talent analytics to provide our business with real-time insight, partnering with the business to help them move through their hiring processes efficiently.</li><li>Conduct in-depth behavioural talent interviews providing considerable insights into motivations and behaviours.</li><li>Build key relationships with global stakeholders to ensure we deliver against our hiring agenda, closely monitoring hiring activities, driving results and ensuring that there is consistency in our operational processes.</li><li>Drive data driven insights, making sure our decision making process is robust and supportive to inform our decisions.</li><li>Consider our employer brand and how our interactions with a candidate impacts their experience.</li><li>Review and streamline hiring processes and tools to drive continuous improvement.</li><li>Work with external third parties and platforms to ensure we maximise our return on investment.</li><li>Bring a passion for diversity and inclusion, ensuring we remove unconscious bias from our hiring process and ensuring our sourcing strategy underpins this.<br><br></li></ul>What we are looking for in you<br><br><ul><li>An exceptional academic background from high school and university, with a Bachelors or Masters degree in a Psychology based subject.</li><li>Experience of hiring talent in the technology or consulting industry.</li><li>A highly data drive mindset with the ability to create measurable outcomes.</li><li>Passionate about how an organisation selects talent using scientific approaches with viewpoint on how to predict and measure hiring outcomes.</li><li>Strong analytical problem solving ability to identify trends and patterns using SQL, with Python and/or advanced statistical analysis preferable.</li><li>Exposure/appreciation of psychometric assessments, including interpretation.</li><li>Experience of conducting behavioural, competency based interviews with the ability to train stakeholders and advise on how to get the best out of an interview.</li><li>A high level of personal organisation and self drive to work remotely and be effective.</li><li>Willingness to travel to company events 2-4 times a year, for up to two weeks each.<br><br></li></ul><strong>Other Skills You May Bring<br><br></strong><ul><li>Experience in sourcing and headhunting with the ability to teach our senior leadership team how to hunt for industry leaders.</li><li>Experience in statistical significance testing and experience in Bayesian inference and/or predictive analytics and ML.</li><li>Exposure to the following tools: LinkedIn Talent Insights, Greenhouse, DISC profiling, Superset.</li><li>Psychometric validity and reliability metrics.<br><br></li></ul>What we offer you<br><br>We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.<br><br><ul><li>Distributed work environment with twice-yearly team sprints in person</li><li>Personal learning and development budget of USD 2,000 per year</li><li>Annual compensation review</li><li>Recognition rewards</li><li>Annual holiday leave</li><li>Maternity and paternity leave</li><li>Employee Assistance Programme</li><li>Opportunity to travel to new locations to meet colleagues</li><li>Priority Pass, and travel upgrades for long haul company events<br><br></li></ul><strong>About Canonical<br><br></strong>Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004. Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.<br><br>Canonical is an equal opportunity employer<br><br>We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.<br><br>","As a pioneer remote-first tech company with a product that inspires people globally, we attract a huge number of applicants to our organisation. We have created a hiring process that is totally unique empowering our business based Hiring Leadership team to lead talent selection. Our Talent Science team ensures that our processes are effective and that the business is able to make the best decisions to select exceptional talent. This is an exceptional opportunity to join a team that is changing the way an organisation hires.
+
+Our Talent Science team has a mission to ensure that we follow objective, scientifically rigorous and efficient processes to select the very best new colleagues regardless of location, culture or background. We work closely with our key stakeholders to ensure that decisions are being made in the right way and that our hiring model supports the selection of world class talent, regardless of location, culture or background.
+
+As a Talent Scientist, you will work closely with these Hiring Leads to drive initiatives, automation and best practice whilst offering an expert viewpoint on talent assessments. This is not a recruiter position; it's about the science of talent and performance, raising awareness and insights across the business so that they are able to select the best talent available from our global talent pool.
+
+We have a number of mid-senior level openings in our team seeking the following:
+
+
+
+- Passion and drive to embed scientific approaches that deliver impact on how an organisation selects talent.
+- Strong behavioural interviewing techniques (competency based and psychometric assessments).
+- Excellent analytical problem solving ability to identify trends and patterns using SQL, statistical analysis or Python, BI tooling, etc.
+- An exceptional academic background including a Bachelors or Masters degree in a Psychology based subject.
+- A high level of personal organisation to work remotely and be effective.
+
+Location: This is a remote position based in the EMEA region
+
+What your day will look like
+
+As a Talent Scientist You Will
+
+
+
+- Drive talent analytics to provide our business with real-time insight, partnering with the business to help them move through their hiring processes efficiently.
+- Conduct in-depth behavioural talent interviews providing considerable insights into motivations and behaviours.
+- Build key relationships with global stakeholders to ensure we deliver against our hiring agenda, closely monitoring hiring activities, driving results and ensuring that there is consistency in our operational processes.
+- Drive data driven insights, making sure our decision making process is robust and supportive to inform our decisions.
+- Consider our employer brand and how our interactions with a candidate impacts their experience.
+- Review and streamline hiring processes and tools to drive continuous improvement.
+- Work with external third parties and platforms to ensure we maximise our return on investment.
+- Bring a passion for diversity and inclusion, ensuring we remove unconscious bias from our hiring process and ensuring our sourcing strategy underpins this.
+
+What we are looking for in you
+
+
+
+- An exceptional academic background from high school and university, with a Bachelors or Masters degree in a Psychology based subject.
+- Experience of hiring talent in the technology or consulting industry.
+- A highly data drive mindset with the ability to create measurable outcomes.
+- Passionate about how an organisation selects talent using scientific approaches with viewpoint on how to predict and measure hiring outcomes.
+- Strong analytical problem solving ability to identify trends and patterns using SQL, with Python and/or advanced statistical analysis preferable.
+- Exposure/appreciation of psychometric assessments, including interpretation.
+- Experience of conducting behavioural, competency based interviews with the ability to train stakeholders and advise on how to get the best out of an interview.
+- A high level of personal organisation and self drive to work remotely and be effective.
+- Willingness to travel to company events 2-4 times a year, for up to two weeks each.
+
+Other Skills You May Bring
+
+
+
+- Experience in sourcing and headhunting with the ability to teach our senior leadership team how to hunt for industry leaders.
+- Experience in statistical significance testing and experience in Bayesian inference and/or predictive analytics and ML.
+- Exposure to the following tools: LinkedIn Talent Insights, Greenhouse, DISC profiling, Superset.
+- Psychometric validity and reliability metrics.
+
+What we offer you
+
+We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.
+
+
+
+- Distributed work environment with twice-yearly team sprints in person
+- Personal learning and development budget of USD 2,000 per year
+- Annual compensation review
+- Recognition rewards
+- Annual holiday leave
+- Maternity and paternity leave
+- Employee Assistance Programme
+- Opportunity to travel to new locations to meet colleagues
+- Priority Pass, and travel upgrades for long haul company events
+
+About Canonical
+
+Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world on a daily basis. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004. Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.
+
+Canonical is an equal opportunity employer
+
+We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.
+
+","Full-time","4488843957","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/talent-scientist-at-canonical-4488843957?position=18&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=K4DZe6JFlbJMTrzTeI91%2Fw%3D%3D","Muscat, Masqaţ, Oman","2026-11-09","1 day ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Talent Scientist","K4DZe6JFlbJMTrzTeI91/w=="
+"200","","https://uk.linkedin.com/company/theflexglobal?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQEsNixAajMHyQ/company-logo_100_100/B4EZd4KrxxG4AQ-/0/1750067756500/theflexliving_logo?e=2147483647&v=beta&t=dbeSDyM16oizWGKSzHDahiGNsum2EZo1htfHetyoJBI","The Flex","<strong>About Us<br><br></strong><strong>Base360.ai</strong> is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot.<br><br>Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide.<br><br>We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios.<br><br>We're looking for a highly ambitious <strong>Senior Software Engineer</strong> who wants to build systems that solve real problems at scale. You'll build, ship, automate, and deliver products that directly impact property managers, their teams, and their guests.<br><br>If you're excited by APIs, automation, AI agents, cloud infrastructure, and building products from the ground up, we want to meet you.<br><br>What You'll Build<br><br>As a Senior Software Engineer, you'll help architect and scale Base360.ai—the platform powering every aspect of a short-term rental business.<br><br>You'll build customer-facing products, automation engines, AI-powered workflows, integrations, and operational systems that help property managers grow without increasing their workload at the same rate.<br><br>Your work will span the entire short-term rental lifecycle: from listing distribution, pricing, and bookings to guest stays, property operations, and financial reporting.<br><br>Your Mission<br><br>Build the Core Platform<br><br>Design and develop scalable applications, services, and APIs that power reservations, availability, pricing, payments, guest experiences, and property operations.<br><br>Create Powerful Automations<br><br>Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements.<br><br>Develop AI-Powered Systems<br><br>Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently.<br><br>Design API-First Architecture<br><br>Create robust APIs that connect internal services, booking channels, third-party providers, and customer systems.<br><br>Integrate the Ecosystem<br><br>Build and maintain integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other strategic partners across the short-term rental ecosystem.<br><br>Scale Infrastructure<br><br>Deploy and manage cloud-native infrastructure designed for reliability, performance, and global growth across multiple property management businesses.<br><br>Solve Complex Operational Problems<br><br><strong>Build Solutions For<br><br></strong><ul><li>Real-time reservation and availability synchronization</li><li>Dynamic pricing intelligence</li><li>Smart lock access and key management</li><li>Automated guest communication across channels</li><li>Operational forecasting</li><li>Cleaning and maintenance automation</li><li>Owner reporting and financial workflows</li><li>AI-powered monitoring and alerts<br><br></li></ul>Move Fast and Own Delivery<br><br>Own projects end-to-end—from understanding an operator’s problem to architecture, implementation, deployment, and ongoing improvement.<br><br>Bring senior engineering judgment to technical decisions, code reviews, and the reliability of the systems you build.<br><br>Tech Stack<br><br>We care more about capability than specific technologies, but our current stack includes:<br><br><ul><li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>AWS</li><li>Serverless architecture</li><li>OpenAI APIs</li><li>Twilio</li><li>Stripe</li><li>Docker</li><li>GitHub Actions<br><br></li></ul>You Might Be a Great Fit If You Have<br><br><ul><li>Strong experience building and owning production-grade software systems</li><li>Experience with FastAPI, Python, React, or similar frameworks</li><li>Strong understanding of APIs, distributed systems, and cloud architecture</li><li>Experience designing scalable backend systems and reliable data models</li><li>The ability to work independently and make sound technical decisions</li><li>Strong problem-solving skills and a product mindset</li><li>Curiosity about AI, automation, and operational efficiency</li><li>A bias toward action, shipping, and learning from real users</li><li>The ability to balance delivery speed with maintainability and reliability<br><br></li></ul><strong>Bonus Points For Experience With<br><br></strong><ul><li>Short-term rentals, hospitality technology, or property management systems</li><li>Multi-tenant SaaS platforms</li><li>Marketplace businesses and booking channel integrations</li><li>AI agents and workflow automation</li><li>Event-driven architectures</li><li>Supabase</li><li>AWS serverless infrastructure<br><br></li></ul>What Success Looks Like<br><br><strong>Within Your First 12 Months<br><br></strong><ul><li>Core short-term rental workflows are automated through systems you've built</li><li>Property managers spend less time on manual administration</li><li>Reservations, availability, payments, and operational data move reliably between systems</li><li>New integrations are deployed and maintained reliably</li><li>AI-powered workflows become part of customers’ everyday operations</li><li>The platform supports more operators and properties while maintaining reliability and performance</li><li>Base360.ai helps customers grow their portfolios, improve guest experiences, and operate more profitably<br><br></li></ul>Why Join Us<br><br>Build Something Meaningful<br><br>Solve problems experienced daily by short-term rental operators, with direct access to The Flex’s operations to test ideas and see their impact.<br><br>Extreme Ownership<br><br>Have the freedom and responsibility to make technical decisions and deliver systems that matter.<br><br>Small Team, Massive Opportunity<br><br>Work closely with the founders and directly influence the product and technical direction of Base360.ai.<br><br>Learn Faster<br><br>Solve real-world challenges across software, AI, automation, hospitality operations, and scale.<br><br>Performance-Based Rewards<br><br>Competitive compensation with substantial upside for exceptional performers.<br><br>Remote-First<br><br>Work from anywhere. We care about outcomes, not hours.<br><br>This Role Is Not For You If<br><br><ul><li>You're looking for a slow-paced corporate environment</li><li>You prefer a narrowly defined role with limited product involvement</li><li>You need detailed instructions for every task</li><li>You avoid ownership and accountability</li><li>You're comfortable shipping work without taking responsibility for its quality<br><br></li></ul>We're looking for someone who wants to help build the AI operating system for the short-term rental industry.<br><br>","About Us
+
+Base360.ai is the AI operating system for short-term rental businesses, helping property managers run their operations on autopilot.
+
+Born out of The Flex, a short-term rental operator that scaled to an eight-figure business using its own software, Base360.ai is now launching as a standalone platform for short-term rental operators worldwide.
+
+We bring reservations, guest communication, pricing, payments, cleaning, maintenance, and reporting into one platform—helping operators automate manual work, reduce costs, increase revenue, and scale their portfolios.
+
+We're looking for a highly ambitious Senior Software Engineer who wants to build systems that solve real problems at scale. You'll build, ship, automate, and deliver products that directly impact property managers, their teams, and their guests.
+
+If you're excited by APIs, automation, AI agents, cloud infrastructure, and building products from the ground up, we want to meet you.
+
+What You'll Build
+
+As a Senior Software Engineer, you'll help architect and scale Base360.ai—the platform powering every aspect of a short-term rental business.
+
+You'll build customer-facing products, automation engines, AI-powered workflows, integrations, and operational systems that help property managers grow without increasing their workload at the same rate.
+
+Your work will span the entire short-term rental lifecycle: from listing distribution, pricing, and bookings to guest stays, property operations, and financial reporting.
+
+Your Mission
+
+Build the Core Platform
+
+Design and develop scalable applications, services, and APIs that power reservations, availability, pricing, payments, guest experiences, and property operations.
+
+Create Powerful Automations
+
+Build event-driven workflows that eliminate repetitive work—from scheduling cleaning after a booking to sending check-in instructions and generating owner statements.
+
+Develop AI-Powered Systems
+
+Use LLMs and AI agents to automate guest communication, triage maintenance requests, support pricing decisions, and help operators manage their portfolios more efficiently.
+
+Design API-First Architecture
+
+Create robust APIs that connect internal services, booking channels, third-party providers, and customer systems.
+
+Integrate the Ecosystem
+
+Build and maintain integrations with platforms including Airbnb, Hostaway, Stripe, Twilio, OpenAI, Google, and other strategic partners across the short-term rental ecosystem.
+
+Scale Infrastructure
+
+Deploy and manage cloud-native infrastructure designed for reliability, performance, and global growth across multiple property management businesses.
+
+Solve Complex Operational Problems
+
+Build Solutions For
+
+
+
+- Real-time reservation and availability synchronization
+- Dynamic pricing intelligence
+- Smart lock access and key management
+- Automated guest communication across channels
+- Operational forecasting
+- Cleaning and maintenance automation
+- Owner reporting and financial workflows
+- AI-powered monitoring and alerts
+
+Move Fast and Own Delivery
+
+Own projects end-to-end—from understanding an operator’s problem to architecture, implementation, deployment, and ongoing improvement.
+
+Bring senior engineering judgment to technical decisions, code reviews, and the reliability of the systems you build.
+
+Tech Stack
+
+We care more about capability than specific technologies, but our current stack includes:
+
+
+
+- Python
+- FastAPI
+- React
+- TypeScript
+- Supabase
+- PostgreSQL
+- AWS
+- Serverless architecture
+- OpenAI APIs
+- Twilio
+- Stripe
+- Docker
+- GitHub Actions
+
+You Might Be a Great Fit If You Have
+
+
+
+- Strong experience building and owning production-grade software systems
+- Experience with FastAPI, Python, React, or similar frameworks
+- Strong understanding of APIs, distributed systems, and cloud architecture
+- Experience designing scalable backend systems and reliable data models
+- The ability to work independently and make sound technical decisions
+- Strong problem-solving skills and a product mindset
+- Curiosity about AI, automation, and operational efficiency
+- A bias toward action, shipping, and learning from real users
+- The ability to balance delivery speed with maintainability and reliability
+
+Bonus Points For Experience With
+
+
+
+- Short-term rentals, hospitality technology, or property management systems
+- Multi-tenant SaaS platforms
+- Marketplace businesses and booking channel integrations
+- AI agents and workflow automation
+- Event-driven architectures
+- Supabase
+- AWS serverless infrastructure
+
+What Success Looks Like
+
+Within Your First 12 Months
+
+
+
+- Core short-term rental workflows are automated through systems you've built
+- Property managers spend less time on manual administration
+- Reservations, availability, payments, and operational data move reliably between systems
+- New integrations are deployed and maintained reliably
+- AI-powered workflows become part of customers’ everyday operations
+- The platform supports more operators and properties while maintaining reliability and performance
+- Base360.ai helps customers grow their portfolios, improve guest experiences, and operate more profitably
+
+Why Join Us
+
+Build Something Meaningful
+
+Solve problems experienced daily by short-term rental operators, with direct access to The Flex’s operations to test ideas and see their impact.
+
+Extreme Ownership
+
+Have the freedom and responsibility to make technical decisions and deliver systems that matter.
+
+Small Team, Massive Opportunity
+
+Work closely with the founders and directly influence the product and technical direction of Base360.ai.
+
+Learn Faster
+
+Solve real-world challenges across software, AI, automation, hospitality operations, and scale.
+
+Performance-Based Rewards
+
+Competitive compensation with substantial upside for exceptional performers.
+
+Remote-First
+
+Work from anywhere. We care about outcomes, not hours.
+
+This Role Is Not For You If
+
+
+
+- You're looking for a slow-paced corporate environment
+- You prefer a narrowly defined role with limited product involvement
+- You need detailed instructions for every task
+- You avoid ownership and accountability
+- You're comfortable shipping work without taking responsibility for its quality
+
+We're looking for someone who wants to help build the AI operating system for the short-term rental industry.
+
+","Full-time","4470913968","Real Estate","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/senior-software-engineer-at-the-flex-4470913968?position=2&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=4x9Fq74ZYTd6DC0M0PwknA%3D%3D","Oman","2026-09-23","1 month ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Senior Software Engineer","4x9Fq74ZYTd6DC0M0PwknA=="
+"200","","https://uk.linkedin.com/company/bp?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQFJIiZN5WCYAA/company-logo_100_100/company-logo_100_100/0/1719826788213/bp_logo?e=2147483647&v=beta&t=chwRDx3Wkj2QL4eIGlQZY00gZ6Yz1xdirKfLTBpvGS0","bp","<strong>Entity<br><br></strong>Technology<br><br><strong>Job Family Group<br><br></strong>IT&amp;S Group<br><br><strong>Job Description<br><br></strong><strong>About the team<br><br></strong>The Forward Deployed Engineering (FDE) team is bp Upstream’s embedded delivery capability. We forward-deploy AI-enabled data scientists and engineers directly into an operating region, working shoulder-to-shoulder with the business to solve real problems in days, not quarters — and to validate the value before investment is committed. Each team member owns solutions end-to-end (the person who frames the problem is the person who ships and sustains it), builds deep domain knowledge in-region, and works alongside AI tooling to punch far beyond the weight of a small team. It is a federated model: centrally governed, locally executed, and AI-enabled by design.<br><br><strong>The role<br><br></strong>As a Data Scientist in the FDE team, you are embedded with one of bp’s Upstream operating regions, working alongside experienced data scientists and business customers to build and deliver data science and AI solutions to real operational problems. You’ll take ownership of well-defined pieces of work — from exploring live data and building models through to helping users adopt what you’ve built — and grow quickly into owning solutions end-to-end. With AI tooling, the Foundry Fellowship and hands-on coaching behind you, this is a role for someone who wants to learn fast, ship real things and see their work make a difference. Put simply, your job is to help turn data into decisions.<br><br>This is a fresh graduate opportunity for Omani nationals looking to start their career in data science and AI.<br><br><strong>What You’ll Do<br><br></strong><ul><li>Work with business customers and senior team members in-region to understand operational problems and translate them into clear, data-driven questions. </li><li>Explore, clean and prepare live operational data, and build analyses, models and proofs-of-concept that answer those questions. </li><li>Apply data science, machine learning and AI techniques to deliver measurable outcomes — cost reduced, hours freed, safety improved, production protected. </li><li>Take ownership of defined workstreams within a solution, with increasing autonomy, through development, iteration and adoption. </li><li>Use AI tooling as a “virtual team member” to accelerate build and learning, compressing development time. </li><li>Support business users to adopt solutions, explaining results clearly and capturing feedback to improve what we build. </li><li>Follow good engineering, data science and AI governance practice, keeping work secure, well-documented and easy to hand over. <br><br></li></ul><strong>What You’ll Bring (essential)<br><br></strong><ul><li>Hands-on experience in data science, machine learning or analytics (including internships, placements, graduate schemes or relevant postgraduate research). </li><li>A degree in a quantitative field (e.g. computer science, statistics, mathematics, engineering, physics) or equivalent practical experience. </li><li>Solid programming skills in Python (and/or R) and SQL, with experience building models and working with real-world data. </li><li>A grounding in core statistics and machine learning methods, and the curiosity to apply them to messy, practical problems. </li><li>The ability to communicate findings clearly to non-technical audiences and work collaboratively with business stakeholders. </li><li>A customer-centric, pragmatic mindset with a bias for delivering value and a willingness to take ownership. </li><li>A strong learning mindset — open to feedback, comfortable with ambiguity and keen to use AI tooling to accelerate delivery. <br><br></li></ul><strong>Nice to have<br><br></strong><ul><li>Experience with Palantir Foundry (Ontology, AIP) — helpful, but this will be built in role through the Foundry Fellowship and on-the-job coaching. </li><li>Experience with AI-assisted coding tools (e.g. Claude Code, Copilot). </li><li>Exposure to cloud platforms, version control and basic MLOps / productionisation practice. </li><li>Interest in, or exposure to, operational Upstream domains (production, operations, maintenance &amp; reliability, wells, subsurface or procurement). </li><li>Experience energy industry is nice to have. <br><br></li></ul><strong>Why join us<br><br></strong>You’ll learn by doing — embedded with the business, working on real problems with real users, and supported by experienced data scientists who’ll coach you as you grow. With AI tooling, the Foundry Fellowship and a supportive central team behind you, you’ll build your capability fast, take on more ownership quickly and see the value of your work land with the people who use it.<br><br><strong>Travel Requirement<br><br></strong>Up to 10% travel should be expected with this role<br><br><strong>Relocation Assistance:<br><br></strong>This role is not eligible for relocation<br><br><strong>Remote Type<br><br></strong>This position is a hybrid of office/remote working<br><br><strong>Skills<br><br></strong>Cloud Platforms, Cloud Platforms, Collaboration, Communication, Configuration management and release, Continuous deployment and release, Creating a high performing team, Database Design, Digital Project Management, Documentation and knowledge sharing, Emerging technology monitoring, Facilitation, Information Security, Mentoring, Metrics definition and instrumentation, NoSql data modelling, Problem Solving, Relational Data Modeling, Risk Management, Scripting, Secure development, Service operations and resiliency, Software Design and Development, Solution Architecture, Source control and code management {+ 5 more}<br><br><strong>Legal Disclaimer<br><br></strong>We are an equal opportunity employer. We do not discriminate on the basis of protected characteristics like race, religion, color, sex, national origin, sexual orientation, veteran status or disability status. Individuals with an accessibility need may request an adjustment/accommodation related to bp’s recruiting process (e.g., accessing the job application, completing required assessments, participating in telephone screenings or interviews, etc.). If you would like to request an adjustment/accommodation related to the recruitment process, please contact us.<br><br>If you are selected for a position and depending upon your role, your employment may be contingent upon adherence to local policy. This may include pre-placement drug screening, medical review of physical fitness for the role, and background checks.","Entity
+
+Technology
+
+Job Family Group
+
+IT&amp;S Group
+
+Job Description
+
+About the team
+
+The Forward Deployed Engineering (FDE) team is bp Upstream’s embedded delivery capability. We forward-deploy AI-enabled data scientists and engineers directly into an operating region, working shoulder-to-shoulder with the business to solve real problems in days, not quarters — and to validate the value before investment is committed. Each team member owns solutions end-to-end (the person who frames the problem is the person who ships and sustains it), builds deep domain knowledge in-region, and works alongside AI tooling to punch far beyond the weight of a small team. It is a federated model: centrally governed, locally executed, and AI-enabled by design.
+
+The role
+
+As a Data Scientist in the FDE team, you are embedded with one of bp’s Upstream operating regions, working alongside experienced data scientists and business customers to build and deliver data science and AI solutions to real operational problems. You’ll take ownership of well-defined pieces of work — from exploring live data and building models through to helping users adopt what you’ve built — and grow quickly into owning solutions end-to-end. With AI tooling, the Foundry Fellowship and hands-on coaching behind you, this is a role for someone who wants to learn fast, ship real things and see their work make a difference. Put simply, your job is to help turn data into decisions.
+
+This is a fresh graduate opportunity for Omani nationals looking to start their career in data science and AI.
+
+What You’ll Do
+
+
+
+- Work with business customers and senior team members in-region to understand operational problems and translate them into clear, data-driven questions. 
+- Explore, clean and prepare live operational data, and build analyses, models and proofs-of-concept that answer those questions. 
+- Apply data science, machine learning and AI techniques to deliver measurable outcomes — cost reduced, hours freed, safety improved, production protected. 
+- Take ownership of defined workstreams within a solution, with increasing autonomy, through development, iteration and adoption. 
+- Use AI tooling as a “virtual team member” to accelerate build and learning, compressing development time. 
+- Support business users to adopt solutions, explaining results clearly and capturing feedback to improve what we build. 
+- Follow good engineering, data science and AI governance practice, keeping work secure, well-documented and easy to hand over. 
+
+What You’ll Bring (essential)
+
+
+
+- Hands-on experience in data science, machine learning or analytics (including internships, placements, graduate schemes or relevant postgraduate research). 
+- A degree in a quantitative field (e.g. computer science, statistics, mathematics, engineering, physics) or equivalent practical experience. 
+- Solid programming skills in Python (and/or R) and SQL, with experience building models and working with real-world data. 
+- A grounding in core statistics and machine learning methods, and the curiosity to apply them to messy, practical problems. 
+- The ability to communicate findings clearly to non-technical audiences and work collaboratively with business stakeholders. 
+- A customer-centric, pragmatic mindset with a bias for delivering value and a willingness to take ownership. 
+- A strong learning mindset — open to feedback, comfortable with ambiguity and keen to use AI tooling to accelerate delivery. 
+
+Nice to have
+
+
+
+- Experience with Palantir Foundry (Ontology, AIP) — helpful, but this will be built in role through the Foundry Fellowship and on-the-job coaching. 
+- Experience with AI-assisted coding tools (e.g. Claude Code, Copilot). 
+- Exposure to cloud platforms, version control and basic MLOps / productionisation practice. 
+- Interest in, or exposure to, operational Upstream domains (production, operations, maintenance &amp; reliability, wells, subsurface or procurement). 
+- Experience energy industry is nice to have. 
+
+Why join us
+
+You’ll learn by doing — embedded with the business, working on real problems with real users, and supported by experienced data scientists who’ll coach you as you grow. With AI tooling, the Foundry Fellowship and a supportive central team behind you, you’ll build your capability fast, take on more ownership quickly and see the value of your work land with the people who use it.
+
+Travel Requirement
+
+Up to 10% travel should be expected with this role
+
+Relocation Assistance:
+
+This role is not eligible for relocation
+
+Remote Type
+
+This position is a hybrid of office/remote working
+
+Skills
+
+Cloud Platforms, Cloud Platforms, Collaboration, Communication, Configuration management and release, Continuous deployment and release, Creating a high performing team, Database Design, Digital Project Management, Documentation and knowledge sharing, Emerging technology monitoring, Facilitation, Information Security, Mentoring, Metrics definition and instrumentation, NoSql data modelling, Problem Solving, Relational Data Modeling, Risk Management, Scripting, Secure development, Service operations and resiliency, Software Design and Development, Solution Architecture, Source control and code management {+ 5 more}
+
+Legal Disclaimer
+
+We are an equal opportunity employer. We do not discriminate on the basis of protected characteristics like race, religion, color, sex, national origin, sexual orientation, veteran status or disability status. Individuals with an accessibility need may request an adjustment/accommodation related to bp’s recruiting process (e.g., accessing the job application, completing required assessments, participating in telephone screenings or interviews, etc.). If you would like to request an adjustment/accommodation related to the recruitment process, please contact us.
+
+If you are selected for a position and depending upon your role, your employment may be contingent upon adherence to local policy. This may include pre-placement drug screening, medical review of physical fitness for the role, and background checks.","Full-time","4487143912","Oil and Gas","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/data-scientist-at-bp-4487143912?position=1&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=vCiYmi%2BBiJAvrsolLTQZGQ%3D%3D","Muscat, Masqaţ, Oman","2026-11-09","1 day ago","UXzjWTP9bKsUBE5hp4Eocg==","","Not Applicable","Data Scientist","vCiYmi+BiJAvrsolLTQZGQ=="
+"75","","https://om.linkedin.com/company/velocity-aiii?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQFQlvJ7rrRzOg/company-logo_100_100/B4DaGVwn6jHMAI-/0/1793513914406/velocity_aiii_logo?e=2147483647&v=beta&t=N1JYjMj4APxoVkEDiYtW6oKkYM85jFAbvalIeaSOuwM","Velocity AI","🚀 Founding Team Interns — Velocity AI<p><br></p><p><strong>Build the future of startup intelligence. Don't just watch a startup grow — help build one.<br></strong></p>About Velocity AI<p>Velocity AI is building a new way for startups and investors to connect.</p><p><br></p><p>We're creating a platform that brings the startup ecosystem to life through verified company profiles, video briefings, real-time information, and direct connections between founders and investment funds.</p><p><br></p><p>Think of it as moving beyond static pitch decks towards a living, verified record of startups and capital.</p><p><br></p><p>We're at an early stage, and we're looking for ambitious, curious, and driven students to join our founding team and help turn this vision into reality.<br></p>Where You Can Make an Impact<p>We're hiring across two tracks. You don't need to be an expert in everything — we want to find the right people for the right roles based on their strengths and interests.</p><p><br></p><p><strong>1. Product &amp; AI Engineering</strong></p><p>For students who love technology, building products, and experimenting with AI.</p><ul><li>Build and launch real features for our web platform using React.</li><li>Experiment with AI tools and integrate LLM APIs into the product.</li><li>Help develop AI-powered video briefings and startup verification workflows.</li><li>Contribute to product design, user experience, and interface improvements.</li><li>Turn ideas into working features that real users can experience.</li></ul><p><br></p><p><strong>2. Business, Strategy &amp; Growth</strong></p><p>For students interested in startups, venture capital, entrepreneurship, and business development.</p><ul><li>Research the startup intelligence market, competitors, and business models.</li><li>Help identify, research, and verify startups to build our initial platform database.</li><li>Connect with founders and help onboard our first generation of startups.</li><li>Explore growth strategies, partnerships, and potential revenue opportunities.</li><li>Create engaging content around startups, founders, technology, and venture capital.<br></li></ul>Who We're Looking For<p>We care more about what you've done and your willingness to learn than the number of certificates on your CV.</p><p>You might be a great fit if you:</p><ul><li>Are a university student or recent graduate with a strong interest in technology, AI, startups, or venture capital.</li><li>Have built something, launched a project, participated in a startup competition, or taken initiative beyond the classroom.</li><li>Are curious, resourceful, and comfortable figuring things out independently.</li><li>Take ownership of your work and focus on delivering results.</li><li>Have strong English communication skills. Arabic is a plus.</li></ul><p><strong>You don't need years of experience. We want builders, problem-solvers, and people who take initiative.<br></strong></p>What's In It for You?<p>This isn't an internship where you'll spend your time doing repetitive administrative tasks.</p><p>You'll get the opportunity to:</p><ul><li><strong>Work directly with the founder:</strong> Be involved in real decisions, discussions, and execution.</li><li><strong>Build something from zero:</strong> See how an early-stage startup goes from an idea to a real product.</li><li><strong>Get hands-on experience:</strong> Work on actual product development, AI integration, business strategy, or growth.</li><li><strong>Explore the VC ecosystem:</strong> Gain exposure to startups, founders, investors, and the world of venture capital.</li><li><strong>Build your portfolio:</strong> Walk away with tangible projects, experience, and achievements you can showcase.</li><li><strong>Grow with the company:</strong> Have the opportunity to take on greater responsibilities as Velocity AI develops.<br></li></ul>Ready to Build Something?<p>If you're ambitious, enjoy solving problems, and want to be part of something from the beginning, we'd love to hear from you.</p><p><br></p><p><strong>Don't just add another internship to your CV. Build something worth putting on it.</strong></p><p>Apply now and tell us what you've built, what interests you, and how you'd like to contribute to Velocity AI.</p>","🚀 Founding Team Interns — Velocity AI
+
+
+Build the future of startup intelligence. Don't just watch a startup grow — help build one.
+About Velocity AI
+Velocity AI is building a new way for startups and investors to connect.
+
+
+We're creating a platform that brings the startup ecosystem to life through verified company profiles, video briefings, real-time information, and direct connections between founders and investment funds.
+
+
+Think of it as moving beyond static pitch decks towards a living, verified record of startups and capital.
+
+
+We're at an early stage, and we're looking for ambitious, curious, and driven students to join our founding team and help turn this vision into reality.
+Where You Can Make an Impact
+We're hiring across two tracks. You don't need to be an expert in everything — we want to find the right people for the right roles based on their strengths and interests.
+
+
+1. Product &amp; AI Engineering
+For students who love technology, building products, and experimenting with AI.
+
+- Build and launch real features for our web platform using React.
+- Experiment with AI tools and integrate LLM APIs into the product.
+- Help develop AI-powered video briefings and startup verification workflows.
+- Contribute to product design, user experience, and interface improvements.
+- Turn ideas into working features that real users can experience.
+
+
+2. Business, Strategy &amp; Growth
+For students interested in startups, venture capital, entrepreneurship, and business development.
+
+- Research the startup intelligence market, competitors, and business models.
+- Help identify, research, and verify startups to build our initial platform database.
+- Connect with founders and help onboard our first generation of startups.
+- Explore growth strategies, partnerships, and potential revenue opportunities.
+- Create engaging content around startups, founders, technology, and venture capital.
+Who We're Looking For
+We care more about what you've done and your willingness to learn than the number of certificates on your CV.
+You might be a great fit if you:
+
+- Are a university student or recent graduate with a strong interest in technology, AI, startups, or venture capital.
+- Have built something, launched a project, participated in a startup competition, or taken initiative beyond the classroom.
+- Are curious, resourceful, and comfortable figuring things out independently.
+- Take ownership of your work and focus on delivering results.
+- Have strong English communication skills. Arabic is a plus.
+You don't need years of experience. We want builders, problem-solvers, and people who take initiative.
+What's In It for You?
+This isn't an internship where you'll spend your time doing repetitive administrative tasks.
+You'll get the opportunity to:
+
+- Work directly with the founder: Be involved in real decisions, discussions, and execution.
+- Build something from zero: See how an early-stage startup goes from an idea to a real product.
+- Get hands-on experience: Work on actual product development, AI integration, business strategy, or growth.
+- Explore the VC ecosystem: Gain exposure to startups, founders, investors, and the world of venture capital.
+- Build your portfolio: Walk away with tangible projects, experience, and achievements you can showcase.
+- Grow with the company: Have the opportunity to take on greater responsibilities as Velocity AI develops.
+Ready to Build Something?
+If you're ambitious, enjoy solving problems, and want to be part of something from the beginning, we'd love to hear from you.
+
+
+Don't just add another internship to your CV. Build something worth putting on it.
+Apply now and tell us what you've built, what interests you, and how you'd like to contribute to Velocity AI.","Full-time","4487452471","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/startup-internship-%E2%80%94-velocity-ai-at-velocity-ai-4487452471?position=7&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=3Tcx7D5BP4TDRk%2B4KUU5tQ%3D%3D","Muscat, Masqaţ, Oman","2026-11-10","13 hours ago","UXzjWTP9bKsUBE5hp4Eocg==","","Internship","Startup Internship — Velocity AI","3Tcx7D5BP4TDRk+4KUU5tQ=="
+"25","","https://www.linkedin.com/company/tat-it-technolgies?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHa0kzAdubNjw/company-logo_100_100/company-logo_100_100/0/1732866352545?e=2147483647&v=beta&t=lT4vUzElkVCZTwQFFyDB4ssvKF_yjNC0DoRFHqtC4RM","TAT IT Technolgies","<strong>We have an urgent requirement for AI Engineer in Banking Domain (Must) is required for our banking client in Oman<br><br></strong><ul><li> Design, develop, deploy, and maintain AI, Machine Learning, Deep Learning, and Generative AI solutions, including predictive models, NLP, recommendation engines, and intelligent automation applications.-Must</li><li>Build data pipelines, integrate AI models with enterprise applications, APIs, and cloud platforms (Azure, AWS, GCP), while supporting MLOps, CI/CD, and production deployment.--Must</li><li>Collaborate with business stakeholders to identify AI opportunities, translate business requirements into AI-driven solutions, and support the bank’s digital transformation, innovation, and customer experience initiatives.---Must</li><li>Ensure AI solutions comply with data governance, cybersecurity, regulatory, and Responsible AI standards, including model monitoring, bias detection, explainability, documentation, version control, and audit readiness.--Must</li><li>Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.--MustBanking Must <br><br></li></ul><strong>Summary<br><br></strong><ul><li>Responsible for designing, developing, implementing and maintaining Artificial Intelligence and Machine Learning solutions that support the bank’s digital transformation strategy. The role builds intelligent applications, develops predictive models, automates business processes and integrates AI capabilities into enterprise systems to enhance operational efficiency, customer experience and data-driven decision-making while ensuring compliance with governance, cybersecurity and regulatory requirements.ResponsibilitiesStrategic</li><li>Design and implement AI solutions aligned with the bank’s digital transformation and innovation strategy.</li><li>Identify opportunities to leverage AI, Generative AI, Machine Learning, and automation to improve business processes and customer experience.</li><li>Support the development of the bank’s AI roadmap, standards, and best practices.</li><li>Collaborate with business stakeholders to understand business challenges and translate them into AI-driven solutions.</li><li>Evaluate emerging AI technologies, frameworks, and industry trends to recommend innovative solutions.<br><br></li></ul><strong>Operational<br><br></strong><ul><li>Build and optimize predictive models, recommendation engines, natural language processing, computer vision, and Generative AI applications where applicable.</li><li>Design, develop, test, deploy, and maintain AI and Machine Learning models for business use cases.</li><li>Develop data pipelines and integrate AI models with enterprise applications, APIs and cloud platforms.</li><li>Monitor AI model performance, accuracy, and reliability, implementing improvements as needed.</li><li>Develop technical documentation, model documentation and user guides.</li><li>Work closely with Data Engineers, Business Analysts, Solution Architects and IT teams to deploy AI solutions into production.</li><li>Troubleshoot AI applications and provide technical support for deployed solutions.</li><li>Participate in proof-of-concepts, pilots, and innovation initiatives.<br><br></li></ul><strong>Compliance<br><br></strong><ul><li>Maintain proper documentation, version control, and audit trails for AI models and development activities.</li><li>Ensure AI solutions comply with the bank’s data governance policies, cybersecurity standards, responsible AI principles, and regulatory requirements.</li><li>Ensure secure handling of sensitive customer and business data during model development and deployment.</li><li>Monitor AI models for bias, fairness, accuracy, explainability, and ongoing performance.<br><br></li></ul><strong>Skills<br><br></strong><ul><li>Python, SQL, and AI programming frameworks</li><li>Machine Learning and Deep Learning</li><li>Generative AI and Large Language Models</li><li>API development and system integration</li><li>Natural Language Processing</li><li>Cloud platforms (Azure, AWS, or Google Cloud)</li><li>Data Engineering and model deployment (MLOps)</li><li>Git, CI/CD, and DevOps practices</li><li>Data Visualization and Reporting tools</li><li>Agile Development methodologies<br><br></li></ul><strong>Education<br><br></strong><ul><li>Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, Information Technology, or a related discipline.</li><li>A Master’s degree in Artificial Intelligence, Machine Learning, Data Science, or a related field is an advantage.</li><li>Professional certifications in Microsoft Azure AI, AWS Machine Learning, Google Professional Machine Learning Engineer, TensorFlow, or equivalent AI technologies are preferred.<br><br></li></ul><strong>Experiences<br><br></strong><ul><li>3-6 years of experience in Artificial Intelligence, Machine Learning, Data Science or Software Engineering.</li><li>Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.</li><li>Proficiency in Python and modern AI frameworks, with experience integrating AI solutions into enterprise applications.<br><br></li></ul>Skills: artificial intelligence,bank,machine learning","We have an urgent requirement for AI Engineer in Banking Domain (Must) is required for our banking client in Oman
+
+
+
+-  Design, develop, deploy, and maintain AI, Machine Learning, Deep Learning, and Generative AI solutions, including predictive models, NLP, recommendation engines, and intelligent automation applications.-Must
+- Build data pipelines, integrate AI models with enterprise applications, APIs, and cloud platforms (Azure, AWS, GCP), while supporting MLOps, CI/CD, and production deployment.--Must
+- Collaborate with business stakeholders to identify AI opportunities, translate business requirements into AI-driven solutions, and support the bank’s digital transformation, innovation, and customer experience initiatives.---Must
+- Ensure AI solutions comply with data governance, cybersecurity, regulatory, and Responsible AI standards, including model monitoring, bias detection, explainability, documentation, version control, and audit readiness.--Must
+- Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.--MustBanking Must 
+
+Summary
+
+
+
+- Responsible for designing, developing, implementing and maintaining Artificial Intelligence and Machine Learning solutions that support the bank’s digital transformation strategy. The role builds intelligent applications, develops predictive models, automates business processes and integrates AI capabilities into enterprise systems to enhance operational efficiency, customer experience and data-driven decision-making while ensuring compliance with governance, cybersecurity and regulatory requirements.ResponsibilitiesStrategic
+- Design and implement AI solutions aligned with the bank’s digital transformation and innovation strategy.
+- Identify opportunities to leverage AI, Generative AI, Machine Learning, and automation to improve business processes and customer experience.
+- Support the development of the bank’s AI roadmap, standards, and best practices.
+- Collaborate with business stakeholders to understand business challenges and translate them into AI-driven solutions.
+- Evaluate emerging AI technologies, frameworks, and industry trends to recommend innovative solutions.
+
+Operational
+
+
+
+- Build and optimize predictive models, recommendation engines, natural language processing, computer vision, and Generative AI applications where applicable.
+- Design, develop, test, deploy, and maintain AI and Machine Learning models for business use cases.
+- Develop data pipelines and integrate AI models with enterprise applications, APIs and cloud platforms.
+- Monitor AI model performance, accuracy, and reliability, implementing improvements as needed.
+- Develop technical documentation, model documentation and user guides.
+- Work closely with Data Engineers, Business Analysts, Solution Architects and IT teams to deploy AI solutions into production.
+- Troubleshoot AI applications and provide technical support for deployed solutions.
+- Participate in proof-of-concepts, pilots, and innovation initiatives.
+
+Compliance
+
+
+
+- Maintain proper documentation, version control, and audit trails for AI models and development activities.
+- Ensure AI solutions comply with the bank’s data governance policies, cybersecurity standards, responsible AI principles, and regulatory requirements.
+- Ensure secure handling of sensitive customer and business data during model development and deployment.
+- Monitor AI models for bias, fairness, accuracy, explainability, and ongoing performance.
+
+Skills
+
+
+
+- Python, SQL, and AI programming frameworks
+- Machine Learning and Deep Learning
+- Generative AI and Large Language Models
+- API development and system integration
+- Natural Language Processing
+- Cloud platforms (Azure, AWS, or Google Cloud)
+- Data Engineering and model deployment (MLOps)
+- Git, CI/CD, and DevOps practices
+- Data Visualization and Reporting tools
+- Agile Development methodologies
+
+Education
+
+
+
+- Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, Information Technology, or a related discipline.
+- A Master’s degree in Artificial Intelligence, Machine Learning, Data Science, or a related field is an advantage.
+- Professional certifications in Microsoft Azure AI, AWS Machine Learning, Google Professional Machine Learning Engineer, TensorFlow, or equivalent AI technologies are preferred.
+
+Experiences
+
+
+
+- 3-6 years of experience in Artificial Intelligence, Machine Learning, Data Science or Software Engineering.
+- Experience developing and deploying AI/ML solutions, predictive models and Generative AI applications.
+- Proficiency in Python and modern AI frameworks, with experience integrating AI solutions into enterprise applications.
+
+Skills: artificial intelligence,bank,machine learning","Contract","4483844425","Staffing and Recruiting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Oman&geoId=103619019",,,,,"https://om.linkedin.com/jobs/view/ai-engineer-in-banking-domain-at-tat-it-technolgies-4483844425?position=4&pageNum=0&refId=UXzjWTP9bKsUBE5hp4Eocg%3D%3D&trackingId=MyvWxqk%2BhK9%2FEYPkKjJCKg%3D%3D","Muscat, Masqaţ, Oman","2026-10-28","1 week ago","UXzjWTP9bKsUBE5hp4Eocg==","","Associate","AI Engineer in Banking Domain","MyvWxqk+hK9/EYPkKjJCKg=="

@@ -1,0 +1,754 @@
+﻿"applicantsCount","applyUrl","companyAddress/addressCountry","companyAddress/addressLocality","companyAddress/addressRegion","companyAddress/postalCode","companyAddress/streetAddress","companyAddress/type","companyDescription","companyEmployeesCount","companyLinkedinUrl","companyLogo","companyName","companySlogan","companyWebsite","descriptionHtml","descriptionText","employmentType","id","industries","inputUrl","jobPosterName","jobPosterPhoto","jobPosterProfileUrl","jobPosterTitle","link","location","postedAt","postedAtRelative","refId","salary","seniorityLevel","title","trackingId"
+"36","","JO","Amman",,"962","23 King Hussein Business park","PostalAddress","Tamatem is the leading mobile games publisher in the Arabic speaking market. We partner with international studios and developers, to localize and make their games culturally relevant for the Arab gamer.
+
+Our experience in localization, user acquisition, distribution, cross-promotion, monetization, community, support and whales management we can help get your game on the top of charts, increase revenue and ensure its success in the Arabic market. Whether you are looking to publish a newly successful international game or trying to revive an old hit title, Tamatem is your best partner. We focus on publishing MMO-RPG, strategy, builder, mid-core, SLG, puzzle and trivia games.
+
+Tamatem has published over 50 games on both iOS and Android with over 150M downloads. Tamatem is a 500 Startups and Endeavor company with offices in Amman, Jordan.","157","https://jo.linkedin.com/company/tamatem-inc-?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQGVjaNtxT2BRw/company-logo_100_100/company-logo_100_100/0/1697965793630/tamatem_inc__logo?e=2147483647&v=beta&t=5xj3Y5bxsWLQbXRU846UnNv2jWpGy1odFWvna_Ir7rc","Tamatem Games","The Leading Mobile Games Publisher in the Arabic Speaking Market","https://www.tamatem.co","We're looking for an AI Artist - AI &amp; Creative Automation to help shape how AI is used across our creative production teams.<br><br>This role sits at the intersection of art, engineering, AI, and production. It is for someone who can recognize what great creative work looks like and build reliable systems that help teams create, evaluate, refine, and deliver that work at scale.<br><br>You'll design and ship AI-powered tools, agents, automation, and production workflows used across our mobile games. You'll work closely with artists, designers, animators, developers, and other technical partners to identify high-impact problems, prototype solutions quickly, and turn the best ideas into dependable production systems.<br><br>We're looking for someone with exceptional artistic judgment, strong technical depth, and a practical understanding of modern AI. You understand how artists think and make creative decisions, and you can translate that understanding into tools and systems that preserve creative intent while increasing speed, quality, consistency, and team capability.<br><br>You should be curious about emerging technologies, but practical about what belongs in production. You know how to evaluate whether AI is actually the right solution, when conventional automation is better, and where human creative judgment must remain part of the process.<br><br>You'll own your work from the first experiment through deployment, adoption, measurement, and ongoing improvement.<br><br><strong>What You'll Do<br><br></strong>Design, build, deploy, and maintain AI agents, creative tools, scripts, applications, and automated workflows that accelerate creative and technical production.<br><br>Work closely with artists, designers, animators, developers, and production teams to identify bottlenecks and rethink how work gets done.<br><br>Build end-to-end pipelines for generating, editing, evaluating, processing, integrating, and delivering creative assets across game art, marketing, animation, video, audio, and related disciplines.<br><br>Integrate commercial AI APIs, open-source models, creative applications, game-development tools, and internal systems into reliable production workflows.<br><br>Apply strong artistic judgment to ensure outputs meet high standards for composition, color, lighting, style, character identity, consistency, and storytelling.<br><br>Develop usable internal applications and interfaces that allow non-technical team members to use sophisticated AI and automation tools effectively.<br><br>Evaluate new models and tools against real production needs, balancing quality, controllability, speed, cost, licensing, scalability, and reliability.<br><br>Build and maintain production systems with appropriate authentication, access control, logging, monitoring, error handling, and operational visibility.<br><br>Apply responsible AI production practices, including appropriate handling of proprietary data, model and asset licensing, access permissions, and human review.<br><br>Document systems, share knowledge, mentor team members, and help successful tools become part of everyday production.<br><br>Measure impact through time saved, faster delivery, improved quality and consistency, reduced repetitive work, cost efficiency, and team adoption.<br><br><strong>Requirements<br><br></strong><strong>Artistic Skills &amp; Creative Production<br><br></strong><ul><li>Professional experience in art, graphic design, animation, motion graphics, VFX, technical art, game art, or a closely related visual discipline</li><li>Strong foundations in composition, color, lighting, perspective, visual hierarchy, and storytelling</li><li>Practical experience with creative tools such as Photoshop, Illustrator, After Effects, Blender, Maya, or equivalent applications</li><li>Ability to translate art direction into repeatable systems while preserving character identity, visual style, and brand guidelines</li><li>Strong understanding of creative production pipelines, including ideation, feedback, revisions, delivery, integration, and technical constraints<br><br></li></ul><strong>Programming &amp; Technical Development<br><br></strong><ul><li>Strong practical skills in Python and JavaScript, including Node.js, for automation, tooling, AI integration, and production workflows</li><li>Experience building tools, services, integrations, or applications using modern development technologies</li><li>Strong API, MCP, and CLI integration skills, including asynchronous jobs, batch processing, structured outputs, retries, and failure handling</li><li>Working knowledge of deploying and maintaining applications, including hosting, authentication, logging, monitoring, and troubleshooting</li><li>Comfortable with Git, GitHub, open-source repositories, dependency management, and shared production codebases</li><li>Ability to understand, review, debug, and maintain the code you ship, including code developed with AI assistance<br><br></li></ul><strong>AI Models, Agents &amp; Automation<br><br></strong><ul><li>Proven experience building AI-powered tools, agents, automations, or workflows used in real production</li><li>Experience with agentic systems that use tools and APIs, manage multi-step tasks, validate results, and recover from failures</li><li>Strong experience with generative image, video, and audio AI models, such as GPT Image 2.5, Seedance 2.5, Kling 3, Nano Banana Pro, and ElevenLabs</li><li>Ability to evaluate and switch between commercial APIs, hosted services, and open-source models based on production needs</li><li>Strong prompt engineering skills, including system instructions, context management, prompt routing, and output validation, with the ability to get reliable, structured outputs from LLMs</li><li>Familiarity with open-source AI ecosystems and node-based generative workflows such as ComfyUI or equivalent systems</li><li>Proficiency with AI-assisted development tools such as OpenAI Codex, Claude Code, or equivalent systems, while maintaining ownership of code quality and technical decisions<br><br></li></ul><strong>Experience &amp; Ownership<br><br></strong><ul><li>Typically 2+ years of relevant experience across technical art, creative technology, production tooling, software development for creative teams, or adjacent disciplines</li><li>Substantial recent experience applying AI and automation to creative or production workflows</li><li>A track record of taking ambiguous problems from exploration through prototype, deployment, adoption, and support</li><li>Evidence that you have built systems used by teams, not only personal tools or experiments</li><li>Ability to balance experimentation with production reliability and know when a workflow is ready to scale</li><li>Strong communication skills across creative, technical, production, and non-technical teams<br><br></li></ul>Exceptional candidates with less traditional tenure but strong evidence of production-scale impact, technical depth, artistic judgment, and ownership are encouraged to apply.<br><br><strong>Mindset<br><br></strong><ul><li>You are self-directed, curious, proactive, and constantly looking for meaningful ways to improve production</li><li>You maintain a high bar for both creative quality and technical quality</li><li>You are practical about automation and understand when AI adds real value - and when it does not</li><li>You care about adoption as much as invention. A technically impressive tool that nobody uses is not a successful production system<br><br></li></ul><strong>Nice to Have<br><br></strong>You do <strong>not</strong> need to have every item below.<br><br><ul><li>Experience creating plugins, extensions, or automation for tools such as Photoshop, After Effects, Blender, Maya, Unity, or similar applications</li><li>Experience with Unity scripting or game-engine pipeline development</li><li>Experience fine-tuning, adapting, or customizing generative models</li><li>Experience running GPU-based AI workloads or local/self-hosted models</li><li>Experience with cloud infrastructure, containers, model serving, queues, or scalable inference systems</li><li>Experience working in mobile games, live-service games, or high-volume creative production environments<br><br></li></ul><strong>Benefits<br><br></strong><strong>Why This Role Is Different<br><br></strong><ul><li>You'll build production tools used by a team of 30+ creatives across six live games</li><li>You'll have the ownership to rethink workflows from the ground up and see successful ideas become part of everyday production</li><li>You'll work directly across art, engineering, AI, and production</li><li>You'll solve real production challenges with direct feedback from the people using what you build</li><li>You'll help shape how we use AI as a creative organization - from the technologies we adopt to the standards and responsible practices behind them</li><li>Your success will be measured by production impact, not simply by the number of prototypes you create<br><br></li></ul><strong>What Success Looks Like<br><br></strong>Within your first year, we expect you to have:<br><br><ul><li>Shipped AI-powered or automated workflows that are actively used in production</li><li>Reduced meaningful production bottlenecks or repetitive creative work</li><li>Demonstrated measurable improvements in speed, quality, consistency, cost, or team capability</li><li>Established reusable systems or approaches that can scale across multiple teams, games, or creative disciplines<br><br></li></ul><strong>Show Us What You've Built<br><br></strong>We want to see both your <strong>creative judgment and technical thinking</strong>.<br><br>Alongside your CV, please share a portfolio and <strong>two or three relevant projects</strong>. These might include production tools, AI agents, automated workflows, creative applications, model pipelines, custom integrations, or other systems you have built.<br><br>For each project, please tell us:<br><br><ul><li>What problem were you solving?</li><li>What did you personally design or build?</li><li>What did the final output or workflow look like?</li><li>How did it improve the work or production process?<br><br></li></ul>We're especially interested in projects that moved beyond experimentation and were used by real people in production.<br><br>Demos, workflow breakdowns, before-and-after examples, architecture diagrams, code samples, evaluation approaches, and examples of real production use are all welcome.","We're looking for an AI Artist - AI &amp; Creative Automation to help shape how AI is used across our creative production teams.
+
+This role sits at the intersection of art, engineering, AI, and production. It is for someone who can recognize what great creative work looks like and build reliable systems that help teams create, evaluate, refine, and deliver that work at scale.
+
+You'll design and ship AI-powered tools, agents, automation, and production workflows used across our mobile games. You'll work closely with artists, designers, animators, developers, and other technical partners to identify high-impact problems, prototype solutions quickly, and turn the best ideas into dependable production systems.
+
+We're looking for someone with exceptional artistic judgment, strong technical depth, and a practical understanding of modern AI. You understand how artists think and make creative decisions, and you can translate that understanding into tools and systems that preserve creative intent while increasing speed, quality, consistency, and team capability.
+
+You should be curious about emerging technologies, but practical about what belongs in production. You know how to evaluate whether AI is actually the right solution, when conventional automation is better, and where human creative judgment must remain part of the process.
+
+You'll own your work from the first experiment through deployment, adoption, measurement, and ongoing improvement.
+
+What You'll Do
+
+Design, build, deploy, and maintain AI agents, creative tools, scripts, applications, and automated workflows that accelerate creative and technical production.
+
+Work closely with artists, designers, animators, developers, and production teams to identify bottlenecks and rethink how work gets done.
+
+Build end-to-end pipelines for generating, editing, evaluating, processing, integrating, and delivering creative assets across game art, marketing, animation, video, audio, and related disciplines.
+
+Integrate commercial AI APIs, open-source models, creative applications, game-development tools, and internal systems into reliable production workflows.
+
+Apply strong artistic judgment to ensure outputs meet high standards for composition, color, lighting, style, character identity, consistency, and storytelling.
+
+Develop usable internal applications and interfaces that allow non-technical team members to use sophisticated AI and automation tools effectively.
+
+Evaluate new models and tools against real production needs, balancing quality, controllability, speed, cost, licensing, scalability, and reliability.
+
+Build and maintain production systems with appropriate authentication, access control, logging, monitoring, error handling, and operational visibility.
+
+Apply responsible AI production practices, including appropriate handling of proprietary data, model and asset licensing, access permissions, and human review.
+
+Document systems, share knowledge, mentor team members, and help successful tools become part of everyday production.
+
+Measure impact through time saved, faster delivery, improved quality and consistency, reduced repetitive work, cost efficiency, and team adoption.
+
+Requirements
+
+Artistic Skills &amp; Creative Production
+
+
+
+- Professional experience in art, graphic design, animation, motion graphics, VFX, technical art, game art, or a closely related visual discipline
+- Strong foundations in composition, color, lighting, perspective, visual hierarchy, and storytelling
+- Practical experience with creative tools such as Photoshop, Illustrator, After Effects, Blender, Maya, or equivalent applications
+- Ability to translate art direction into repeatable systems while preserving character identity, visual style, and brand guidelines
+- Strong understanding of creative production pipelines, including ideation, feedback, revisions, delivery, integration, and technical constraints
+
+Programming &amp; Technical Development
+
+
+
+- Strong practical skills in Python and JavaScript, including Node.js, for automation, tooling, AI integration, and production workflows
+- Experience building tools, services, integrations, or applications using modern development technologies
+- Strong API, MCP, and CLI integration skills, including asynchronous jobs, batch processing, structured outputs, retries, and failure handling
+- Working knowledge of deploying and maintaining applications, including hosting, authentication, logging, monitoring, and troubleshooting
+- Comfortable with Git, GitHub, open-source repositories, dependency management, and shared production codebases
+- Ability to understand, review, debug, and maintain the code you ship, including code developed with AI assistance
+
+AI Models, Agents &amp; Automation
+
+
+
+- Proven experience building AI-powered tools, agents, automations, or workflows used in real production
+- Experience with agentic systems that use tools and APIs, manage multi-step tasks, validate results, and recover from failures
+- Strong experience with generative image, video, and audio AI models, such as GPT Image 2.5, Seedance 2.5, Kling 3, Nano Banana Pro, and ElevenLabs
+- Ability to evaluate and switch between commercial APIs, hosted services, and open-source models based on production needs
+- Strong prompt engineering skills, including system instructions, context management, prompt routing, and output validation, with the ability to get reliable, structured outputs from LLMs
+- Familiarity with open-source AI ecosystems and node-based generative workflows such as ComfyUI or equivalent systems
+- Proficiency with AI-assisted development tools such as OpenAI Codex, Claude Code, or equivalent systems, while maintaining ownership of code quality and technical decisions
+
+Experience &amp; Ownership
+
+
+
+- Typically 2+ years of relevant experience across technical art, creative technology, production tooling, software development for creative teams, or adjacent disciplines
+- Substantial recent experience applying AI and automation to creative or production workflows
+- A track record of taking ambiguous problems from exploration through prototype, deployment, adoption, and support
+- Evidence that you have built systems used by teams, not only personal tools or experiments
+- Ability to balance experimentation with production reliability and know when a workflow is ready to scale
+- Strong communication skills across creative, technical, production, and non-technical teams
+
+Exceptional candidates with less traditional tenure but strong evidence of production-scale impact, technical depth, artistic judgment, and ownership are encouraged to apply.
+
+Mindset
+
+
+
+- You are self-directed, curious, proactive, and constantly looking for meaningful ways to improve production
+- You maintain a high bar for both creative quality and technical quality
+- You are practical about automation and understand when AI adds real value - and when it does not
+- You care about adoption as much as invention. A technically impressive tool that nobody uses is not a successful production system
+
+Nice to Have
+
+You do not need to have every item below.
+
+
+
+- Experience creating plugins, extensions, or automation for tools such as Photoshop, After Effects, Blender, Maya, Unity, or similar applications
+- Experience with Unity scripting or game-engine pipeline development
+- Experience fine-tuning, adapting, or customizing generative models
+- Experience running GPU-based AI workloads or local/self-hosted models
+- Experience with cloud infrastructure, containers, model serving, queues, or scalable inference systems
+- Experience working in mobile games, live-service games, or high-volume creative production environments
+
+Benefits
+
+Why This Role Is Different
+
+
+
+- You'll build production tools used by a team of 30+ creatives across six live games
+- You'll have the ownership to rethink workflows from the ground up and see successful ideas become part of everyday production
+- You'll work directly across art, engineering, AI, and production
+- You'll solve real production challenges with direct feedback from the people using what you build
+- You'll help shape how we use AI as a creative organization - from the technologies we adopt to the standards and responsible practices behind them
+- Your success will be measured by production impact, not simply by the number of prototypes you create
+
+What Success Looks Like
+
+Within your first year, we expect you to have:
+
+
+
+- Shipped AI-powered or automated workflows that are actively used in production
+- Reduced meaningful production bottlenecks or repetitive creative work
+- Demonstrated measurable improvements in speed, quality, consistency, cost, or team capability
+- Established reusable systems or approaches that can scale across multiple teams, games, or creative disciplines
+
+Show Us What You've Built
+
+We want to see both your creative judgment and technical thinking.
+
+Alongside your CV, please share a portfolio and two or three relevant projects. These might include production tools, AI agents, automated workflows, creative applications, model pipelines, custom integrations, or other systems you have built.
+
+For each project, please tell us:
+
+
+
+- What problem were you solving?
+- What did you personally design or build?
+- What did the final output or workflow look like?
+- How did it improve the work or production process?
+
+We're especially interested in projects that moved beyond experimentation and were used by real people in production.
+
+Demos, workflow breakdowns, before-and-after examples, architecture diagrams, code samples, evaluation approaches, and examples of real production use are all welcome.","Full-time","4486126833","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/ai-artist-at-tamatem-games-4486126833?position=7&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=WZCQEtG2ETVPIVn3zCpRAg%3D%3D","Amman, Amman, Jordan","2026-11-02","1 week ago","APPszeqiIMa0vo0yOj0Obg==","","Not Applicable","AI Artist","WZCQEtG2ETVPIVn3zCpRAg=="
+"182","","JO","Amman",,,"Issam Ajlouni Street","PostalAddress","Acabes for Financial Technology provides software development support and services to businesses across Arab Bank and its Affiliates and Subsidiaries globally. We are committed to delivering innovative end-to-end business solutions in Financial Technology and relevant functions. Working collaboratively in the banking industry, ACABES leverages technology innovation and operational excellence to ensure exceptional outcomes for our clients by adopting and building innovative solution platforms.   
+
+This global capability center will deliver best-in-class technology services and we are committed to providing value for its clients and their customers, business partners, ecosystems, and communities we serve.","270","https://jo.linkedin.com/company/acabesjordan?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQH1GRf39AS5OQ/company-logo_100_100/B4DZxhbYkhKYAQ-/0/1771161094911/acabes_jordan_logo?e=2147483647&v=beta&t=kVpeTK0bLpWJrxwdrwZIb2SSnkxqUV50ehe74xZhvv8","Acabes Jordan","For Financial Technology","http://www.acabes.com/","<p>ROLE SUMMARY</p><p><br></p><p>The Senior AI Architect will lead the technical direction of the Arab Bank's AI initiatives. The role is responsible for reviewing business requirements, assessing their feasibility, value, and risk, and recommending the most suitable solution. The incumbent will design secure, compliant, and production-ready AI systems and serve as the primary technical advisor to Business, IT, Risk, and Compliance on all AI-related matters.</p><p><br></p><p>KEY RESPONSIBILITIES</p><p><br></p><p>1. Business Requirements Review &amp; Advisory</p><p> • Review business requirements and use cases for AI initiatives and identify gaps, ambiguities, risks, and dependencies.</p><p> • Determine the most appropriate approach (Generative AI, Machine Learning, rules-based automation, or conventional solutions).</p><p> • Provide formal recommendations covering the proposed approach, alternatives, risks, effort, cost, and expected business value.</p><p> • Support the prioritization of AI use cases based on business impact, feasibility, and regulatory risk.</p><p> • Escalate issues proactively and present clear options and trade-offs to stakeholders and management.</p><p><br></p><p>2. Solution Architecture &amp; Design</p><p> • Design end-to-end AI solutions, including LLM applications, Retrieval-Augmented Generation (RAG), AI agents, document intelligence, and predictive models.</p><p> • Define reference architectures, design standards, and reusable components for the Bank's AI platform.</p><p> • Select appropriate models and platforms based on accuracy, performance, cost, data residency, and security requirements.</p><p> • Design integrations with core banking, CRM, document management, data platforms, and enterprise APIs.</p><p> • Produce architecture documentation (HLD/LLD) and present solutions to the Architecture Review Board.</p><p><br></p><p>3. Governance, Risk &amp; Compliance</p><p> • Ensure all AI solutions comply with Central Bank regulations, data protection laws, and internal policies, aligned with recognized frameworks (e.g., NIST AI RMF, ISO/IEC 42001).</p><p> • Partner with Risk, Compliance, Information Security, and Legal on AI risk assessments, model risk management, explainability, and bias testing.</p><p> • Define Generative AI guardrails, including PII protection, prompt-injection prevention, hallucination controls, and human-in-the-loop review.</p><p><br></p><p>4. Delivery &amp; Technical Leadership</p><p> • Provide technical leadership to engineering, data science, and vendor teams from proof of concept through production.</p><p> • Review designs and solution quality to ensure security, scalability, and performance.</p><p> • Establish MLOps/LLMOps practices, including deployment pipelines, model versioning, evaluation, monitoring, and rollback.</p><p> • Evaluate vendors and technologies and support RFPs and technical due diligence.</p><p><br></p><p>5. Strategy &amp; Innovation</p><p> • Contribute to the Bank's AI strategy and roadmap.</p><p> • Monitor emerging AI technologies and assess their relevance to the banking sector.</p><p> • Mentor team members and promote AI best practices across the organization.</p><p><br></p><p>QUALIFICATIONS &amp; EXPERIENCE</p><p><br></p><p>Required:</p><p> • Bachelor's or master's degree in computer science, Software Engineering, Artificial Intelligence, or a related field.</p><p> • 10+ years of experience in software or solution architecture, including at least 4 years delivering AI/ML solutions in production.</p><p> • Proven hands-on experience with Generative AI (LLMs, RAG, vector databases, AI agents, evaluation frameworks).</p><p> • Strong knowledge of Machine Learning and Natural Language Processing.</p><p> • Experience with at least one major cloud AI platform (Azure, AWS, or GCP) as well as on-premises/open-source models.</p><p> • Solid understanding of enterprise architecture, APIs, microservices, Kubernetes, and security architecture.</p><p> • Experience in regulated industries, preferably banking or financial services.</p><p><br></p><p>Preferred:</p><p> • Experience with banking use cases such as KYC/AML, fraud detection, credit scoring, customer service automation, and document processing.</p><p> • Knowledge of model risk management and AI governance frameworks.</p><p> • Experience in Arabic NLP and bilingual (Arabic/English) AI solutions.</p><p><br></p><p>CORE COMPETENCIES</p><p> • Strong advisory mindset with the ability to give clear, well-reasoned recommendations.</p><p> • Excellent communication skills with both technical and executive audiences.</p><p> • High risk awareness, balancing innovation with security and compliance.</p><p> • Strong ownership and accountability from concept to delivery.</p><p> • Effective collaboration across business, technology, risk, and vendor teams.</p>","
+ROLE SUMMARY
+
+
+The Senior AI Architect will lead the technical direction of the Arab Bank's AI initiatives. The role is responsible for reviewing business requirements, assessing their feasibility, value, and risk, and recommending the most suitable solution. The incumbent will design secure, compliant, and production-ready AI systems and serve as the primary technical advisor to Business, IT, Risk, and Compliance on all AI-related matters.
+
+
+KEY RESPONSIBILITIES
+
+
+1. Business Requirements Review &amp; Advisory
+ • Review business requirements and use cases for AI initiatives and identify gaps, ambiguities, risks, and dependencies.
+ • Determine the most appropriate approach (Generative AI, Machine Learning, rules-based automation, or conventional solutions).
+ • Provide formal recommendations covering the proposed approach, alternatives, risks, effort, cost, and expected business value.
+ • Support the prioritization of AI use cases based on business impact, feasibility, and regulatory risk.
+ • Escalate issues proactively and present clear options and trade-offs to stakeholders and management.
+
+
+2. Solution Architecture &amp; Design
+ • Design end-to-end AI solutions, including LLM applications, Retrieval-Augmented Generation (RAG), AI agents, document intelligence, and predictive models.
+ • Define reference architectures, design standards, and reusable components for the Bank's AI platform.
+ • Select appropriate models and platforms based on accuracy, performance, cost, data residency, and security requirements.
+ • Design integrations with core banking, CRM, document management, data platforms, and enterprise APIs.
+ • Produce architecture documentation (HLD/LLD) and present solutions to the Architecture Review Board.
+
+
+3. Governance, Risk &amp; Compliance
+ • Ensure all AI solutions comply with Central Bank regulations, data protection laws, and internal policies, aligned with recognized frameworks (e.g., NIST AI RMF, ISO/IEC 42001).
+ • Partner with Risk, Compliance, Information Security, and Legal on AI risk assessments, model risk management, explainability, and bias testing.
+ • Define Generative AI guardrails, including PII protection, prompt-injection prevention, hallucination controls, and human-in-the-loop review.
+
+
+4. Delivery &amp; Technical Leadership
+ • Provide technical leadership to engineering, data science, and vendor teams from proof of concept through production.
+ • Review designs and solution quality to ensure security, scalability, and performance.
+ • Establish MLOps/LLMOps practices, including deployment pipelines, model versioning, evaluation, monitoring, and rollback.
+ • Evaluate vendors and technologies and support RFPs and technical due diligence.
+
+
+5. Strategy &amp; Innovation
+ • Contribute to the Bank's AI strategy and roadmap.
+ • Monitor emerging AI technologies and assess their relevance to the banking sector.
+ • Mentor team members and promote AI best practices across the organization.
+
+
+QUALIFICATIONS &amp; EXPERIENCE
+
+
+Required:
+ • Bachelor's or master's degree in computer science, Software Engineering, Artificial Intelligence, or a related field.
+ • 10+ years of experience in software or solution architecture, including at least 4 years delivering AI/ML solutions in production.
+ • Proven hands-on experience with Generative AI (LLMs, RAG, vector databases, AI agents, evaluation frameworks).
+ • Strong knowledge of Machine Learning and Natural Language Processing.
+ • Experience with at least one major cloud AI platform (Azure, AWS, or GCP) as well as on-premises/open-source models.
+ • Solid understanding of enterprise architecture, APIs, microservices, Kubernetes, and security architecture.
+ • Experience in regulated industries, preferably banking or financial services.
+
+
+Preferred:
+ • Experience with banking use cases such as KYC/AML, fraud detection, credit scoring, customer service automation, and document processing.
+ • Knowledge of model risk management and AI governance frameworks.
+ • Experience in Arabic NLP and bilingual (Arabic/English) AI solutions.
+
+
+CORE COMPETENCIES
+ • Strong advisory mindset with the ability to give clear, well-reasoned recommendations.
+ • Excellent communication skills with both technical and executive audiences.
+ • High risk awareness, balancing innovation with security and compliance.
+ • Strong ownership and accountability from concept to delivery.
+ • Effective collaboration across business, technology, risk, and vendor teams.","Full-time","4479984268","Banking, Financial Services, and Artificial Intelligence","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/senior-ai-architect-at-acabes-jordan-4479984268?position=8&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=x0%2B0clk9Xugt5D8%2Fy9v53w%3D%3D","Amman, Jordan","2026-10-19","3 weeks ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","Senior AI Architect","x0+0clk9Xugt5D8/y9v53w=="
+"141","","US","Houston","Texas",,"1400 Broadfield Blvd., suite 310","PostalAddress","INTECH Automation & Intelligence is a globally renowned industrial automation & digitalization technology company. For nearly 30 years we have helped major oil & gas companies resolve their most pressing issues of instrumentation, control, and electrical automation. INTECH’s diversiﬁed automation solution portfolio, technical skills, knowledge, and expertise on equipment from all major OEMs, and our asset-application speciﬁc approach to solution design are what differentiates us from a typical system integrator.
+
+As part of our promise of helping businesses evolve in the Industry 4.0 era, we have focused on building up our expertise on Industrial IoT and related digitalization solutions. We are gradually shifting from a project-based solution provider to a partnership-based solution provider. We have started working closely with our technology and platform partners as well as clients to build long-term relationships where we work together to solve problems and provide solutions that are cost-efficient, time-efficient, and bring the best of what everyone can offer.
+
+For more information, please visit: www.intechww.com","957","https://www.linkedin.com/company/intech-automation-and-intelligence?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C4D0BAQF4RC_XMh-xrQ/company-logo_100_100/company-logo_100_100/0/1630459878245/intech_process_automation_logo?e=2147483647&v=beta&t=Pa-RYFUdYGYkW23AgA5Akxx5nMI3qEmRRlGIz8NHDts","INTECH Automation & Intelligence","Automation & Digital Solutions for Industrial Enterprises","http://www.intechww.com","<strong>About The Job<br><br></strong>Join our Team - Your career journey starts here – not just a job, but a future.<br><br><strong>Our Potential Opportunity <br><br></strong>INTECH Automation Intelligence is seeking a <strong>Big Data Engineer</strong> to join our dynamic team. This role is pivotal in supporting Industrial Digitalization Solutions across industries such as Oil &amp; Gas, Petrochemicals, Utilities, and Manufacturing. <strong>Design and operate end-to-end big data and analytics solutions building scalable ETL/ELT pipelines, integrating industrial and enterprise data, optimizing Hadoop/Cloudera platforms, and delivering real-time, predictive dashboards that drive operational efficiency, safety, compliance, and data-driven decision-making.</strong> INTECH’s commitment to providing cutting-edge Digital Solutions ensures you will contribute to transformative projects that enhance operational efficiency and productivity.<br><br>Our <strong>Digital Solutions</strong> are a testament to our dedication to driving innovation and optimizing industrial processes, reflecting our focus on excellence, reliability, and overcoming industry challenges.<br><br><strong>What You’ll Lead And Deliver<br><br></strong><ul><li>Design, develop, and maintain robust ETL/ELT pipelines for both pre-production and production environments.</li><li>Ingest data from diverse sources, including industrial sensors (pumps, boilers, storage tanks), relational databases (SQL, Oracle), and enterprise applications.</li><li>Implement data integration and transformation logic using Scala, PySpark, Sqoop, and Apache NiFi within the Cloudera/Hadoop ecosystem.</li><li>Manage and schedule data workflows using Oozie or similar orchestration tools.</li><li>Optimize data storage and query performance using Hive, Impala, and HDFS for efficient analytics.</li><li>Develop interactive and real-time dashboards in Power BI and Tableau to monitor critical business and operational KPIs.</li><li>Translate complex technical datasets into user-friendly visualizations for stakeholders, enabling data-driven decision-making.</li><li>Design dashboards for specific use cases such as:<br><br></li></ul>i) Real-time monitoring of sensor data (pumps, boilers) to improve plant uptime and save costs.<br><br>ii) Track safety permits (ESWP), monitor workplace hazards (SHER, risk scores), and perform root-cause analysis on incidents.<br><br><ul><li>Support the development of predictive models, such as Hazard Prediction dashboards, by preparing and engineering the necessary data features.</li><li>Perform data analysis and ad-hoc reporting to answer complex business questions related to plant manufacturing, energy, and safety.</li><li>Ensure data accuracy, consistency, and reliability across all reporting and analytics platforms.</li><li>Assist in the maintenance, configuration, and performance tuning of the Big Data platform (Cloudera) and BI servers (Tableau/Power BI).</li><li>Collaborate on the integration of industrial systems (e.g., OSI PI System) with the big data lake for advanced analytics.<br><br></li></ul>Requirements:<br><br><strong>To Be Successful in This Role, You Must Have:<br><br></strong><ul><li>Bachelor’s or Master’s degree in Computer Science, Electrical Engineering, Telecommunication, or a related field.</li><li>5+ years of experience in data engineering, big data development, or business intelligence.</li><li>Strong hands-on experience with the Apache Hadoop ecosystem (Cloudera distribution preferred) including HDFS, Hive, Impala, and Oozie.</li><li>Expert-level proficiency in PySpark and Scala for building data pipelines. Experience with real-time data ingestion tools like Apache NiFi and data migration tools like Sqoop.</li><li>Strong SQL skills and experience with relational databases (e.g., Microsoft SQL, Oracle, IBM DB2, Amazon RDS).</li><li>Proficiency in Power BI and Tableau, including dashboard design, server administration, and performance optimization.</li><li>Working knowledge of Python for data analysis and scripting.</li><li>Cloud (Optional but beneficial): Experience with AWS data services (Amazon RDS, Glue, Redshift) is a plus.</li><li>Industrial Systems (Optional but beneficial): Familiarity with OSI PI System for sensor data integration.<br><br></li></ul>Local <strong>Saudi Nationals</strong> would be preferred for this role.<br><br><strong>We Offer Competitive Benefits:<br><br></strong><ul><li>Global Exposure: Opportunities to work on international projects and collaborate with global teams. </li><li>Competitive Compensation: A salary package that recognizes your expertise and contributions. </li><li>Annual Bonus: Performance-driven rewards based on your gross pay to celebrate your achievements and contributions. </li><li>Health &amp; Wellness: Comprehensive medical insurance for you and your dependents. </li><li>Learning Opportunities: Access to training programs, workshops, and certifications to enhance your skills. </li><li>Work-Life Balance: Paid time off, including annual leave and holidays. </li><li>Inclusive Environment: A workplace that celebrates diversity and fosters collaboration. <br><br></li></ul><strong>Why Join INTECH Automation Intelligence?<br><br></strong>At INTECH, you will have the opportunity to work with a globally renowned industrial automation and digitalization technology company. For nearly 30 years, INTECH has partnered with major oil and gas global giants to deliver innovative solutions. As we continue to lead in the Industry 4.0 era, you will be at the forefront of transformative technologies that solve real-world challenges.<br><br><strong>What to Expect After Applying?<br><br></strong>Explore how INTECH’s Talent Acquisition team ensures a seamless hiring journey. From embracing talent with a passion for innovation to fostering a culture of continuous learning and growth, we’re dedicated to finding and supporting the best minds in the industry.<br><br>Click Here to learn more about our hiring process and discover your path to success with us.<br><br>Our hiring process is designed to assess your skills and potential in a fair and inclusive manner. After applying, you will be guided through a structured evaluation process to ensure mutual alignment.<br><br><strong>INTECH Automation Intelligence</strong> is an equal opportunity employer committed to fostering an inclusive hiring environment where qualified individuals with disabilities are encouraged to apply.","About The Job
+
+Join our Team - Your career journey starts here – not just a job, but a future.
+
+Our Potential Opportunity 
+
+INTECH Automation Intelligence is seeking a Big Data Engineer to join our dynamic team. This role is pivotal in supporting Industrial Digitalization Solutions across industries such as Oil &amp; Gas, Petrochemicals, Utilities, and Manufacturing. Design and operate end-to-end big data and analytics solutions building scalable ETL/ELT pipelines, integrating industrial and enterprise data, optimizing Hadoop/Cloudera platforms, and delivering real-time, predictive dashboards that drive operational efficiency, safety, compliance, and data-driven decision-making. INTECH’s commitment to providing cutting-edge Digital Solutions ensures you will contribute to transformative projects that enhance operational efficiency and productivity.
+
+Our Digital Solutions are a testament to our dedication to driving innovation and optimizing industrial processes, reflecting our focus on excellence, reliability, and overcoming industry challenges.
+
+What You’ll Lead And Deliver
+
+
+
+- Design, develop, and maintain robust ETL/ELT pipelines for both pre-production and production environments.
+- Ingest data from diverse sources, including industrial sensors (pumps, boilers, storage tanks), relational databases (SQL, Oracle), and enterprise applications.
+- Implement data integration and transformation logic using Scala, PySpark, Sqoop, and Apache NiFi within the Cloudera/Hadoop ecosystem.
+- Manage and schedule data workflows using Oozie or similar orchestration tools.
+- Optimize data storage and query performance using Hive, Impala, and HDFS for efficient analytics.
+- Develop interactive and real-time dashboards in Power BI and Tableau to monitor critical business and operational KPIs.
+- Translate complex technical datasets into user-friendly visualizations for stakeholders, enabling data-driven decision-making.
+- Design dashboards for specific use cases such as:
+
+i) Real-time monitoring of sensor data (pumps, boilers) to improve plant uptime and save costs.
+
+ii) Track safety permits (ESWP), monitor workplace hazards (SHER, risk scores), and perform root-cause analysis on incidents.
+
+
+
+- Support the development of predictive models, such as Hazard Prediction dashboards, by preparing and engineering the necessary data features.
+- Perform data analysis and ad-hoc reporting to answer complex business questions related to plant manufacturing, energy, and safety.
+- Ensure data accuracy, consistency, and reliability across all reporting and analytics platforms.
+- Assist in the maintenance, configuration, and performance tuning of the Big Data platform (Cloudera) and BI servers (Tableau/Power BI).
+- Collaborate on the integration of industrial systems (e.g., OSI PI System) with the big data lake for advanced analytics.
+
+Requirements:
+
+To Be Successful in This Role, You Must Have:
+
+
+
+- Bachelor’s or Master’s degree in Computer Science, Electrical Engineering, Telecommunication, or a related field.
+- 5+ years of experience in data engineering, big data development, or business intelligence.
+- Strong hands-on experience with the Apache Hadoop ecosystem (Cloudera distribution preferred) including HDFS, Hive, Impala, and Oozie.
+- Expert-level proficiency in PySpark and Scala for building data pipelines. Experience with real-time data ingestion tools like Apache NiFi and data migration tools like Sqoop.
+- Strong SQL skills and experience with relational databases (e.g., Microsoft SQL, Oracle, IBM DB2, Amazon RDS).
+- Proficiency in Power BI and Tableau, including dashboard design, server administration, and performance optimization.
+- Working knowledge of Python for data analysis and scripting.
+- Cloud (Optional but beneficial): Experience with AWS data services (Amazon RDS, Glue, Redshift) is a plus.
+- Industrial Systems (Optional but beneficial): Familiarity with OSI PI System for sensor data integration.
+
+Local Saudi Nationals would be preferred for this role.
+
+We Offer Competitive Benefits:
+
+
+
+- Global Exposure: Opportunities to work on international projects and collaborate with global teams. 
+- Competitive Compensation: A salary package that recognizes your expertise and contributions. 
+- Annual Bonus: Performance-driven rewards based on your gross pay to celebrate your achievements and contributions. 
+- Health &amp; Wellness: Comprehensive medical insurance for you and your dependents. 
+- Learning Opportunities: Access to training programs, workshops, and certifications to enhance your skills. 
+- Work-Life Balance: Paid time off, including annual leave and holidays. 
+- Inclusive Environment: A workplace that celebrates diversity and fosters collaboration. 
+
+Why Join INTECH Automation Intelligence?
+
+At INTECH, you will have the opportunity to work with a globally renowned industrial automation and digitalization technology company. For nearly 30 years, INTECH has partnered with major oil and gas global giants to deliver innovative solutions. As we continue to lead in the Industry 4.0 era, you will be at the forefront of transformative technologies that solve real-world challenges.
+
+What to Expect After Applying?
+
+Explore how INTECH’s Talent Acquisition team ensures a seamless hiring journey. From embracing talent with a passion for innovation to fostering a culture of continuous learning and growth, we’re dedicated to finding and supporting the best minds in the industry.
+
+Click Here to learn more about our hiring process and discover your path to success with us.
+
+Our hiring process is designed to assess your skills and potential in a fair and inclusive manner. After applying, you will be guided through a structured evaluation process to ensure mutual alignment.
+
+INTECH Automation Intelligence is an equal opportunity employer committed to fostering an inclusive hiring environment where qualified individuals with disabilities are encouraged to apply.","Full-time","4376569542","Automation Machinery Manufacturing","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/big-data-engineer-at-intech-automation-intelligence-4376569542?position=10&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=u7ADleM4YCFJ2tc14T89XQ%3D%3D","Jubail, Balqa, Jordan","2026-02-23","8 months ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","Big Data Engineer","u7ADleM4YCFJ2tc14T89XQ=="
+"25","","SA","Riyadh","Riyadh",,,"PostalAddress","webook.com is a global technology platform for live events, sports, entertainment and travel, connecting millions of people with experiences while providing organizers, venues, promoters and businesses with the technology to power them.
+
+For consumers, webook.com is one place to discover and book event tickets, sports, concerts, entertainment, attractions and experiences, alongside flights and hotels. From finding something to do to planning the trip around it, webook.com brings entertainment and travel together in one platform.
+
+For businesses, webook.com provides ticketing and event technology for event organizers, sports organizations, venues, promoters, entertainment destinations and major brands. Our technology supports high-demand ticket sales, event discovery, fan engagement, access management and white-label ticketing solutions, helping partners operate and grow experiences at scale.
+
+Built in Saudi Arabia and operating internationally, webook.com's technology is engineered for some of the world's most demanding live entertainment and sporting environments, with infrastructure designed for high-volume ticketing, secure transactions, fraud prevention and large-scale event operations.
+
+Whether you're looking to buy tickets, find things to do, book a flight or hotel, sell tickets, launch an event, manage a venue, build a white-label ticketing platform or improve the fan experience, webook.com brings the technology, audience and infrastructure together.
+
+Discover. Book. Experience. Power it with webook.com.","281","https://sa.linkedin.com/company/webookcom?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHztYwPs9UjQg/company-logo_100_100/B4DZmlTC_QJIAQ-/0/1759414858134/webookcom_logo?e=2147483647&v=beta&t=AAS5gIwT8YI1p-YkW9UIf7ww8zPzvKo-itKbdIpXcpE","webook.com","The go-to global platform for live events, sports, entertainment, ticketing and travel.","https://webook.com","Do you want to love what you do at work? Do you want to make a difference, an impact, and transform peoples lives? Do you want to work with a team that believes in disrupting the normal, boring, and average?<br><br>If yes, then this is the job you are looking for , <strong>webook.com</strong> is Saudi's #1 event ticketing and experience booking platform in terms of technology, features, agility, revenue serving some of the largest mega events in the Kingdom surpassing over 2 billion in sales.<br><br><strong>Role Overview<br><br></strong>Design high-quality prompts, system instructions, and tooling that make our LLM features accurate, safe, and cost-effective. You'll own evaluation, prompt versioning, and continuous improvement.<br><br><strong>Key Responsibilities</strong>:<br><br><ul><li>Author, refactor, and chain prompts (system/tool/policy) for varied tasks</li><li>Create offline/online evaluation harnesses (rubrics, golden sets, metrics)</li><li>Build prompt libraries with versioning, A/B testing, and telemetry</li><li>Reduce hallucinations via verification, constrained decoding, and tool use</li><li>Implement safety: jailbreak/prompt-injection tests, content policy checks, PII handling</li><li>Partner with engineers to integrate prompts into production features<br><br></li></ul><strong>Requirements<br><br></strong><ul><li>Demonstrated prompt design across multiple task types and models</li><li>Experience building eval datasets and automated scoring (e.g., accuracy, faithfulness, utility, cost/latency)</li><li>Familiarity with retrieval-augmented generation concepts and tool/function calling</li><li>Strong scripting (Python/TypeScript) for data prep, evals, and analysis</li><li>Clear writing; ability to translate business goals into measurable prompt specs<br><br></li></ul><strong>Nice-to-Haves<br><br></strong><ul><li>Experience with LangChain/LLM orchestration, vector stores, and rerankers</li><li>Knowledge of safety tooling and red-teaming techniques</li><li>Experiment platforms (feature flags, A/B tests), analytics</li></ul>","Do you want to love what you do at work? Do you want to make a difference, an impact, and transform peoples lives? Do you want to work with a team that believes in disrupting the normal, boring, and average?
+
+If yes, then this is the job you are looking for , webook.com is Saudi's #1 event ticketing and experience booking platform in terms of technology, features, agility, revenue serving some of the largest mega events in the Kingdom surpassing over 2 billion in sales.
+
+Role Overview
+
+Design high-quality prompts, system instructions, and tooling that make our LLM features accurate, safe, and cost-effective. You'll own evaluation, prompt versioning, and continuous improvement.
+
+Key Responsibilities:
+
+
+
+- Author, refactor, and chain prompts (system/tool/policy) for varied tasks
+- Create offline/online evaluation harnesses (rubrics, golden sets, metrics)
+- Build prompt libraries with versioning, A/B testing, and telemetry
+- Reduce hallucinations via verification, constrained decoding, and tool use
+- Implement safety: jailbreak/prompt-injection tests, content policy checks, PII handling
+- Partner with engineers to integrate prompts into production features
+
+Requirements
+
+
+
+- Demonstrated prompt design across multiple task types and models
+- Experience building eval datasets and automated scoring (e.g., accuracy, faithfulness, utility, cost/latency)
+- Familiarity with retrieval-augmented generation concepts and tool/function calling
+- Strong scripting (Python/TypeScript) for data prep, evals, and analysis
+- Clear writing; ability to translate business goals into measurable prompt specs
+
+Nice-to-Haves
+
+
+
+- Experience with LangChain/LLM orchestration, vector stores, and rerankers
+- Knowledge of safety tooling and red-teaming techniques
+- Experiment platforms (feature flags, A/B tests), analytics","Full-time","4477672121","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/prompt-engineer-llm-systems-evals-safety-at-webook-com-4477672121?position=9&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=fVJIpVvNJTmrwnWE2OxylQ%3D%3D","Amman, Amman, Jordan","2026-10-09","1 month ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","Prompt Engineer (LLM Systems, Evals & Safety)","fVJIpVvNJTmrwnWE2OxylQ=="
+"25","","US","Seattle","Washington",,,"PostalAddress","Blackstone eIT is a leading System Integrator (SI) and Independent Software Vendor (ISV), globally dedicated to engineering transformative enterprise solutions and intelligent design. Our core focus is on delivering innovative, customized technology that enables clients to evolve into digital-first, data-informed, and AI-enabled organizations.
+
+Ultimately, we are driven by a singular vision: a world where technology seamlessly integrates across all business processes and government services, thereby empowering both businesses and communities to thrive in an increasingly digitized world.
+
+Our mission is to empower customers to harness the full potential of intelligent technologies, fundamentally transforming their operations across various industries. This success is driven by our commitment to helping clients build and implement reliable, cost-effective, and scalable solutions designed to optimize business operations, enhance customer experience, and accelerate sustained business growth.","329","https://www.linkedin.com/company/blackstoneeit?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQF52S0w9gFfhg/company-logo_100_100/B4EZ8itOwVJIAI-/0/1782993710341/blackstoneeit_logo?e=2147483647&v=beta&t=P6K0qBWOwSyBA7sjet1HMRP97i_M1o50MemO0K7p4uk","BlackStone eIT","A global team who's passionate about transformative enterprise solutions & intelligent design","http://www.blackstoneeit.com","BlackStone eIT is actively looking for a dedicated AI Team Lead to spearhead our Artificial Intelligence initiatives. This role involves leading a talented team of AI professionals to create innovative AI-driven solutions that align with the company's vision. You will play a crucial part in strategizing, developing, and deploying AI technologies that enhance our products and services while maintaining the highest standards of excellence.<br><br><strong><strong>Responsibilities:<br><br></strong></strong><ul><li>Lead the AI team in designing, developing, and implementing AI models and systems</li><li>Collaborate with stakeholders to identify AI opportunities that drive business value</li><li>Guide the team to effectively use machine learning frameworks and tools</li><li>Oversee project lifecycle from research and prototyping to production deployment</li><li>Maintain knowledge of latest trends and advancements in AI and machine learning</li><li>Establish best practices and foster a culture of continuous improvement and innovation<br><br></li></ul><strong>Requirements<br><br></strong><ul><li>Experience: 6+ years of hands-on experience in Machine Learning, Deep Learning, or AI Engineering</li><ul><li>3+ years of experience in a technical leadership or mentoring role</li></ul><li>Programming &amp; Frameworks: Expert-level proficiency in Python and deep learning frameworks (PyTorch is strongly preferred, or TensorFlow)</li><li>Cloud Infrastructure: Extensive, hands-on experience with Microsoft Azure, specifically building training and deployment pipelines using Azure ML workspace, MLflow, and container orchestration (Docker/Kubernetes)</li><li>NLP Expertise: Deep understanding of modern NLP architectures (Transformers, BERT, GPT variants), tokenization, vector databases, and libraries like Hugging Face and Lang Chain/Lang Graph</li><li>CV Expertise: Strong mathematical foundation in image processing and experience building custom models using OpenCV, YOLO architectures, and PyTorch Vision</li><li>MLOps: Proven ability to build CI/CD pipelines for machine learning models, manage model registries, and monitor model drift in production</li><li>Experience with building and deploying Autonomous AI Agents (e.g., using Langchain,langgraph,Crew ai )</li><li>Background in edge deployment for Computer Vision models (TensorRT, ONNX)</li></ul>","BlackStone eIT is actively looking for a dedicated AI Team Lead to spearhead our Artificial Intelligence initiatives. This role involves leading a talented team of AI professionals to create innovative AI-driven solutions that align with the company's vision. You will play a crucial part in strategizing, developing, and deploying AI technologies that enhance our products and services while maintaining the highest standards of excellence.
+
+Responsibilities:
+
+
+
+- Lead the AI team in designing, developing, and implementing AI models and systems
+- Collaborate with stakeholders to identify AI opportunities that drive business value
+- Guide the team to effectively use machine learning frameworks and tools
+- Oversee project lifecycle from research and prototyping to production deployment
+- Maintain knowledge of latest trends and advancements in AI and machine learning
+- Establish best practices and foster a culture of continuous improvement and innovation
+
+Requirements
+
+
+
+- Experience: 6+ years of hands-on experience in Machine Learning, Deep Learning, or AI Engineering
+
+- 3+ years of experience in a technical leadership or mentoring role
+- Programming &amp; Frameworks: Expert-level proficiency in Python and deep learning frameworks (PyTorch is strongly preferred, or TensorFlow)
+- Cloud Infrastructure: Extensive, hands-on experience with Microsoft Azure, specifically building training and deployment pipelines using Azure ML workspace, MLflow, and container orchestration (Docker/Kubernetes)
+- NLP Expertise: Deep understanding of modern NLP architectures (Transformers, BERT, GPT variants), tokenization, vector databases, and libraries like Hugging Face and Lang Chain/Lang Graph
+- CV Expertise: Strong mathematical foundation in image processing and experience building custom models using OpenCV, YOLO architectures, and PyTorch Vision
+- MLOps: Proven ability to build CI/CD pipelines for machine learning models, manage model registries, and monitor model drift in production
+- Experience with building and deploying Autonomous AI Agents (e.g., using Langchain,langgraph,Crew ai )
+- Background in edge deployment for Computer Vision models (TensorRT, ONNX)","Full-time","4482089832","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/ai-team-lead-at-blackstone-eit-4482089832?position=6&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=osCpN0TMRL1UA244f4sDBw%3D%3D","Amman, Amman, Jordan","2026-10-21","2 weeks ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","AI Team Lead","osCpN0TMRL1UA244f4sDBw=="
+"25","","LB","Beirut",,,,"PostalAddress","Dar is one of the world’s leading consultancies, providing design, planning, engineering, sustainability consulting, digital solutions and services, project management, and facilities management for buildings, cities, transportation, civil infrastructure, water, and the environment.
+
+We are a global community of talented and innovative engineers, planners, economists, architects, sustainability specialists, digital experts, designers, project management specialists, construction management professionals, and multidisciplinary experts. Together, we take on the world’s most exciting and ambitious projects in order to nurture sustainable development, empower and connect communities, create more and better opportunities, and enhance lives.
+
+Dar has over 10,000 professionals in 60 offices across the Middle East, Africa, Asia, UK, and Europe. Collectively, our teams have delivered over 4,500 projects, worth more than US$540 billion, for more than 950 clients around the world.
+
+Dar is the founding member of Sidara, a global collective of the world’s brightest and best planners, designers, engineers, and consultants who have come together on a shared mission: to advocate for the world as we would for our own home.
+
+For us, that means taking on projects with courage and resilience, bravely setting up a home where others won’t go, intertwining ourselves with the communities we create for, and navigating immense complexity and ambiguity to empower our clients, craft solutions for the world’s most critical challenges, and deliver projects that elevate how people live, connect communities, and inspire global impact, all while showcasing and honoring the unique cultures we serve.
+
+Dar and its sister companies under the Sidara Collaborative can offer a broad and integrated range of highly specialised and world-class services—from architecture and design, engineering, and project management to digital strategy, sustainability consulting, and energy innovation - under one umbrella. ","14228","https://lb.linkedin.com/company/dar-al-handasah?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQGFGG74vL05LA/company-logo_100_100/B4DZ_5yTvbJAAI-/0/1786602142970/dar_al_handasah_logo?e=2147483647&v=beta&t=CcOBNXwnxhJpsNtPzksR3kUN0R0LJP4BbhGC9mK_f9M","Dar","We plan, design, and manage the world’s most exciting projects. ","https://dar.com/","<p>Dar, the founding member of the Sidara group, is an international multidisciplinary consulting organization specializing in engineering, architecture, planning, environment, project management, facilities management, and economics. Sidara operates in 60 countries with 20,500 professionals, Dar connects people, places, and communities through innovative solutions to the world's most complex challenges. We deliver projects from inception through completion, embracing challenges to empower communities worldwide. Learn more at www.dar.com.</p><p><br></p><p><strong><u>Our Vision and Values:</u></strong></p><p>We aspire to be the chosen home of those with a gift for crafting solutions that empower people and an unwavering passion for learning and innovation. Our core values shape our culture and guide our decision-making. We are committed to:</p><ul><li>Excellence</li><li>Responsibility</li><li>Empowerment</li><li>Connectivity</li><li>Courage</li></ul><p><br></p><p><strong><u>About the Role:</u></strong></p><p>We are seeking a Senior MLOps Engineer to design, deploy, and operate reliable, scalable ML and AI platforms for enterprise solutions. Reporting to the ML Lead, you will own production MLOps capabilities and collaborate with ML, Agentic AI, DevOps, and engineering teams to move models from experimentation into secure, monitored production environments.</p><p>This is a hands-on engineering role requiring strong software and cloud platform expertise, sound technical judgment, and practical experience supporting production machine learning systems.</p><p><br></p><p><strong><u>Roles and Responsibilities:</u></strong></p><p><strong>MLOps Platform &amp; Model Lifecycle</strong></p><ul><li>Build and maintain ML pipelines for experimentation, training, versioning, deployment, and model lifecycle management.</li><li>Develop reusable automation, CI/CD workflows, model registries, and deployment standards.</li><li>Support reliable batch and real-time model serving across cloud and hybrid environments.</li></ul><p><br></p><p><strong>Production Infrastructure &amp; Operations</strong></p><ul><li>Deploy and operate scalable AI services using containers, Kubernetes, cloud infrastructure, and Infrastructure as Code.</li><li>Implement monitoring, logging, tracing, model performance and drift detection, alerting, and incident response.</li><li>Improve system availability, security, performance, and operational cost.</li></ul><p><br></p><p><strong>AI Platform Collaboration &amp; Governance</strong></p><ul><li>Provide shared serving, deployment, evaluation, and observability capabilities for ML and LLM-powered applications.</li><li>Collaborate with Agentic AI teams on LLMOps and AgentOps platform needs, while application and agent logic remain with those teams.</li><li>Apply security, access control, auditability, documentation, and engineering best practices; support technical reviews and mentoring.</li></ul><p><br></p><p><strong><u>Must Have:</u></strong></p><ul><li>8+ years of experience in software, platform, DevOps/SRE, data, or ML engineering, including hands-on production MLOps experience.</li><li>Strong Python skills and experience with ML pipelines, model registries, model serving, and monitoring.</li><li>Proficiency with Docker, Kubernetes, CI/CD, Git, and Infrastructure as Code.</li><li>Experience with Azure, AWS, or GCP and ML platforms such as MLflow, Azure ML, SageMaker, Vertex AI, or equivalent.</li><li>Understanding of ML workflows, model evaluation, drift, observability, security, and production troubleshooting.</li><li>Strong collaboration, problem-solving, and technical communication skills.</li></ul><p><br></p><p><strong><u>Good to Have:</u></strong></p><ul><li>Experience with LLMOps, AgentOps, model gateways, and AI evaluation/observability tooling.</li><li>Experience with GPU infrastructure, distributed workloads, or optimized model inference.</li><li>Experience with regulated, hybrid, or on-premises enterprise deployments.</li></ul><p><br></p><p><strong><u>What we are looking for:</u></strong></p><p>A proactive senior engineer who takes ownership of production AI reliability, builds reusable platforms, and helps ML and Agentic AI teams deliver secure, maintainable solutions at scale.</p><p><br></p><p><strong><u>Qualifications:</u></strong></p><ul><li>Bachelor’s degree in Computer Science, Software Engineering, or a related field (or equivalent experience).</li><li>8+ years of relevant professional engineering experience with a track record of production ML deployments.</li></ul><p><br></p><p><em>* While we carefully review all applications, only candidates meeting the specified requirements will be contacted for further consideration. We appreciate your understanding and thank all applicants for their interest.</em></p>","
+Dar, the founding member of the Sidara group, is an international multidisciplinary consulting organization specializing in engineering, architecture, planning, environment, project management, facilities management, and economics. Sidara operates in 60 countries with 20,500 professionals, Dar connects people, places, and communities through innovative solutions to the world's most complex challenges. We deliver projects from inception through completion, embracing challenges to empower communities worldwide. Learn more at www.dar.com.
+
+
+Our Vision and Values:
+We aspire to be the chosen home of those with a gift for crafting solutions that empower people and an unwavering passion for learning and innovation. Our core values shape our culture and guide our decision-making. We are committed to:
+
+- Excellence
+- Responsibility
+- Empowerment
+- Connectivity
+- Courage
+
+
+About the Role:
+We are seeking a Senior MLOps Engineer to design, deploy, and operate reliable, scalable ML and AI platforms for enterprise solutions. Reporting to the ML Lead, you will own production MLOps capabilities and collaborate with ML, Agentic AI, DevOps, and engineering teams to move models from experimentation into secure, monitored production environments.
+This is a hands-on engineering role requiring strong software and cloud platform expertise, sound technical judgment, and practical experience supporting production machine learning systems.
+
+
+Roles and Responsibilities:
+MLOps Platform &amp; Model Lifecycle
+
+- Build and maintain ML pipelines for experimentation, training, versioning, deployment, and model lifecycle management.
+- Develop reusable automation, CI/CD workflows, model registries, and deployment standards.
+- Support reliable batch and real-time model serving across cloud and hybrid environments.
+
+
+Production Infrastructure &amp; Operations
+
+- Deploy and operate scalable AI services using containers, Kubernetes, cloud infrastructure, and Infrastructure as Code.
+- Implement monitoring, logging, tracing, model performance and drift detection, alerting, and incident response.
+- Improve system availability, security, performance, and operational cost.
+
+
+AI Platform Collaboration &amp; Governance
+
+- Provide shared serving, deployment, evaluation, and observability capabilities for ML and LLM-powered applications.
+- Collaborate with Agentic AI teams on LLMOps and AgentOps platform needs, while application and agent logic remain with those teams.
+- Apply security, access control, auditability, documentation, and engineering best practices; support technical reviews and mentoring.
+
+
+Must Have:
+
+- 8+ years of experience in software, platform, DevOps/SRE, data, or ML engineering, including hands-on production MLOps experience.
+- Strong Python skills and experience with ML pipelines, model registries, model serving, and monitoring.
+- Proficiency with Docker, Kubernetes, CI/CD, Git, and Infrastructure as Code.
+- Experience with Azure, AWS, or GCP and ML platforms such as MLflow, Azure ML, SageMaker, Vertex AI, or equivalent.
+- Understanding of ML workflows, model evaluation, drift, observability, security, and production troubleshooting.
+- Strong collaboration, problem-solving, and technical communication skills.
+
+
+Good to Have:
+
+- Experience with LLMOps, AgentOps, model gateways, and AI evaluation/observability tooling.
+- Experience with GPU infrastructure, distributed workloads, or optimized model inference.
+- Experience with regulated, hybrid, or on-premises enterprise deployments.
+
+
+What we are looking for:
+A proactive senior engineer who takes ownership of production AI reliability, builds reusable platforms, and helps ML and Agentic AI teams deliver secure, maintainable solutions at scale.
+
+
+Qualifications:
+
+- Bachelor’s degree in Computer Science, Software Engineering, or a related field (or equivalent experience).
+- 8+ years of relevant professional engineering experience with a track record of production ML deployments.
+
+
+* While we carefully review all applications, only candidates meeting the specified requirements will be contacted for further consideration. We appreciate your understanding and thank all applicants for their interest.","Full-time","4489447028","Design Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan","Diala Sharabi","https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2","https://jo.linkedin.com/in/dialasharabi","Talent Acquisition Associate","https://jo.linkedin.com/jobs/view/senior-mlops-engineer-at-dar-4489447028?position=4&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=fxo4ZNWjLxzanYoJnped2Q%3D%3D","Amman, Jordan","2026-11-10","5 hours ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","Senior MLOps Engineer","fxo4ZNWjLxzanYoJnped2Q=="
+"59","","LB","Beirut",,,,"PostalAddress","Dar is one of the world’s leading consultancies, providing design, planning, engineering, sustainability consulting, digital solutions and services, project management, and facilities management for buildings, cities, transportation, civil infrastructure, water, and the environment.
+
+We are a global community of talented and innovative engineers, planners, economists, architects, sustainability specialists, digital experts, designers, project management specialists, construction management professionals, and multidisciplinary experts. Together, we take on the world’s most exciting and ambitious projects in order to nurture sustainable development, empower and connect communities, create more and better opportunities, and enhance lives.
+
+Dar has over 10,000 professionals in 60 offices across the Middle East, Africa, Asia, UK, and Europe. Collectively, our teams have delivered over 4,500 projects, worth more than US$540 billion, for more than 950 clients around the world.
+
+Dar is the founding member of Sidara, a global collective of the world’s brightest and best planners, designers, engineers, and consultants who have come together on a shared mission: to advocate for the world as we would for our own home.
+
+For us, that means taking on projects with courage and resilience, bravely setting up a home where others won’t go, intertwining ourselves with the communities we create for, and navigating immense complexity and ambiguity to empower our clients, craft solutions for the world’s most critical challenges, and deliver projects that elevate how people live, connect communities, and inspire global impact, all while showcasing and honoring the unique cultures we serve.
+
+Dar and its sister companies under the Sidara Collaborative can offer a broad and integrated range of highly specialised and world-class services—from architecture and design, engineering, and project management to digital strategy, sustainability consulting, and energy innovation - under one umbrella. ","14228","https://lb.linkedin.com/company/dar-al-handasah?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQGFGG74vL05LA/company-logo_100_100/B4DZ_5yTvbJAAI-/0/1786602142970/dar_al_handasah_logo?e=2147483647&v=beta&t=CcOBNXwnxhJpsNtPzksR3kUN0R0LJP4BbhGC9mK_f9M","Dar","We plan, design, and manage the world’s most exciting projects. ","https://dar.com/","<p>Dar, the founding member of the Sidara group, is an international multidisciplinary consulting organization specializing in engineering, architecture, planning, environment, project management, facilities management, and economics. Sidara operates in 60 countries with 20,500 professionals, Dar connects people, places, and communities through innovative solutions to the world's most complex challenges. We deliver projects from inception through completion, embracing challenges to empower communities worldwide. Learn more at www.dar.com.</p><p><br></p><p><strong><u>Our Vision and Values:</u></strong></p><p>We aspire to be the chosen home of those with a gift for crafting solutions that empower people and an unwavering passion for learning and innovation. Our core values shape our culture and guide our decision-making. We are committed to:</p><ul><li>Excellence</li><li>Responsibility</li><li>Empowerment</li><li>Connectivity</li><li>Courage</li></ul><p><br></p><p><strong><u>About the Role:</u></strong></p><p>We are seeking a Senior Agentic AI Solutions Engineer to join our growing practice delivering enterprise AI solutions to clients across industries. This is a hands-on senior engineering role focused on designing, building, deploying, and operating production-grade Agentic AI systems.</p><p>The majority of your work will focus on client engagements, translating business requirements into secure, scalable, and production-ready AI solutions. You will work closely with the Lead Agentic AI Solutions Engineer, solution architects, product owners, clients, and engineering teams, taking substantial ownership of assigned technical components and solutions from implementation through production support. You will also contribute to reusable accelerators, internal AI platforms, and engineering practices.</p><p>You should bring strong software engineering fundamentals, demonstrable experience with production Agentic AI systems, sound technical judgment, and the ability to collaborate effectively with technical and business stakeholders.</p><p><br></p><p><strong><u>Roles and Responsibilities:</u></strong></p><p><strong>Senior Engineering Contribution &amp; Collaboration</strong></p><ul><li>Independently deliver complex engineering workstreams and contribute to technical design decisions within the agreed solution architecture.</li><li>Collaborate with the Lead and other engineers to translate architectural designs into maintainable, production-ready implementations.</li><li>Participate in code reviews, design reviews, technical troubleshooting, and continuous improvement of engineering quality.</li><li>Mentor junior engineers through technical guidance, pairing, and constructive code-review feedback.</li><li>Contribute to reusable components, implementation patterns, documentation, and engineering accelerators.</li><li>Support client workshops, technical demonstrations, solution discussions, and estimation activities as required.</li></ul><p><br></p><p><strong>Agentic AI Solution Engineering &amp; Delivery</strong></p><ul><li>Design, develop, deploy, and maintain production-grade Agentic AI applications and services for assigned client solutions.</li><li>Implement intelligent agents with planning, workflow orchestration, structured decision-making, tool calling, and memory capabilities.</li><li>Build multi-agent workflows supporting collaboration, delegation, and coordination using A2A or equivalent approaches where appropriate.</li><li>Develop secure enterprise tool and system integrations using MCP or equivalent integration patterns.</li><li>Implement enterprise RAG pipelines including document ingestion, chunking, embeddings, hybrid retrieval, reranking, vector search, and graph-based retrieval where suitable.</li><li>Develop backend services, APIs, orchestration components, and event-driven integrations connecting AI capabilities to enterprise platforms.</li><li>Evaluate models, frameworks, and implementation approaches; communicate trade-offs involving accuracy, latency, security, maintainability, and cost.</li></ul><p><br></p><p><strong>Production Engineering Excellence</strong></p><ul><li>Build reliable, testable, maintainable services suitable for enterprise production environments.</li><li>Apply distributed systems fundamentals including asynchronous processing, messaging, caching, APIs, and event-driven patterns.</li><li>Instrument solutions with tracing, telemetry, prompt and token monitoring, latency measurements, cost analytics, and operational dashboards.</li><li>Implement automated and human-in-the-loop evaluations covering response quality, task completion, hallucinations, retrieval performance, and reliability.</li><li>Investigate production issues, diagnose root causes, and improve solution quality, performance, resilience, and operational efficiency.</li><li>Apply CI/CD, automated testing, containerization, documentation, release practices, and deployment controls in coordination with platform and DevOps teams.</li></ul><p><br></p><p><strong>Security &amp; Responsible AI</strong></p><ul><li>Implement security, privacy, and governance requirements defined for each solution.</li><li>Apply secure authentication, authorization, identity integration, and secrets management practices.</li><li>Implement safeguards against prompt injection, data leakage, unauthorized tool execution, insecure integrations, and model misuse.</li><li>Support explainability, transparency, human oversight, auditability, evaluation, and ongoing monitoring in deployed AI solutions.</li><li>Work with technical leads and relevant stakeholders to meet organizational, regulatory, and client security requirements.</li></ul><p><br></p><p><strong><u>Must Have:</u></strong></p><ul><li>7+ years of professional software engineering experience in backend engineering, distributed systems, platform engineering, or related disciplines.</li><li>Minimum 2 years of hands-on experience building and deploying production Agentic AI systems, with concrete examples of personal contributions, technical decisions, and outcomes.</li><li>Strong experience developing enterprise applications using APIs, distributed services, asynchronous processing, messaging, caching, and cloud-native patterns.</li><li>Strong understanding of Agentic AI concepts including planning, workflow orchestration, tool calling, memory, multi-agent workflows, and agent orchestration.</li><li>Hands-on experience with MCP or equivalent agent integration patterns and familiarity with A2A or equivalent multi-agent coordination approaches.</li><li>Practical experience with at least one modern Agentic AI framework.</li><li>Experience with enterprise AI platforms such as Azure AI Foundry, Azure OpenAI, AWS Bedrock, Google Vertex AI, or equivalent.</li><li>Strong Python development experience; Java, C#, or Node.js experience is advantageous.</li><li>Hands-on RAG implementation experience including embeddings, semantic and hybrid search, reranking, vector databases, chunking, and document ingestion.</li><li>Experience implementing AI evaluations using automated benchmarks, human review, or model-based evaluation.</li><li>Experience with AI observability or LLMOps tools such as LangSmith, Langfuse, Arize Phoenix, or equivalent.</li><li>Working knowledge of Git, Docker, Kubernetes fundamentals, CI/CD, monitoring, and cloud deployment practices.</li></ul><p><br></p><p><strong><u>Good to Have:</u></strong></p><ul><li>Experience mentoring junior engineers or serving as a senior technical contributor on client engagements.</li><li>Experience with knowledge graphs, GraphRAG, graph-based retrieval, and advanced semantic ranking.</li><li>Experience delivering AI solutions in regulated environments, sovereign cloud, or on-premises deployments.</li><li>Experience with Kubernetes, Infrastructure as Code, and production operations.</li><li>Familiarity with MLOps, LLMOps, model lifecycle management, and AI governance tooling.</li><li>Experience with event streaming, message brokers, and complex enterprise integration patterns.</li><li>Relevant certifications in AI, cloud platforms, or software engineering.</li></ul><p><br></p><p><strong><u>What we are looking for:</u></strong></p><p>We are looking for a strong hands-on engineer who can independently solve complex technical problems and deliver reliable enterprise Agentic AI solutions. You should be comfortable implementing distributed services, integrating AI into enterprise environments, reviewing code, collaborating on architectural decisions, and explaining technical trade-offs.</p><p>Success in this role requires consistent delivery ownership, attention to quality and security, effective collaboration with technical leads and clients, and a pragmatic approach to balancing engineering excellence with project timelines. Experience contributing to multiple enterprise client engagements in agile environments is highly desirable.</p><p><br></p><p><strong><u>Qualifications:</u></strong></p><ul><li>Bachelor’s degree (or equivalent experience) in Computer Science, Software Engineering, or a related discipline.</li><li>7+ years of professional software engineering experience.</li><li>Minimum 2 years of proven hands-on experience building, deploying, and supporting production Agentic AI systems.</li></ul><p><br></p><p><em>* While we carefully review all applications, only candidates meeting the specified requirements will be contacted for further consideration. We appreciate your understanding and thank all applicants for their interest</em></p>","
+Dar, the founding member of the Sidara group, is an international multidisciplinary consulting organization specializing in engineering, architecture, planning, environment, project management, facilities management, and economics. Sidara operates in 60 countries with 20,500 professionals, Dar connects people, places, and communities through innovative solutions to the world's most complex challenges. We deliver projects from inception through completion, embracing challenges to empower communities worldwide. Learn more at www.dar.com.
+
+
+Our Vision and Values:
+We aspire to be the chosen home of those with a gift for crafting solutions that empower people and an unwavering passion for learning and innovation. Our core values shape our culture and guide our decision-making. We are committed to:
+
+- Excellence
+- Responsibility
+- Empowerment
+- Connectivity
+- Courage
+
+
+About the Role:
+We are seeking a Senior Agentic AI Solutions Engineer to join our growing practice delivering enterprise AI solutions to clients across industries. This is a hands-on senior engineering role focused on designing, building, deploying, and operating production-grade Agentic AI systems.
+The majority of your work will focus on client engagements, translating business requirements into secure, scalable, and production-ready AI solutions. You will work closely with the Lead Agentic AI Solutions Engineer, solution architects, product owners, clients, and engineering teams, taking substantial ownership of assigned technical components and solutions from implementation through production support. You will also contribute to reusable accelerators, internal AI platforms, and engineering practices.
+You should bring strong software engineering fundamentals, demonstrable experience with production Agentic AI systems, sound technical judgment, and the ability to collaborate effectively with technical and business stakeholders.
+
+
+Roles and Responsibilities:
+Senior Engineering Contribution &amp; Collaboration
+
+- Independently deliver complex engineering workstreams and contribute to technical design decisions within the agreed solution architecture.
+- Collaborate with the Lead and other engineers to translate architectural designs into maintainable, production-ready implementations.
+- Participate in code reviews, design reviews, technical troubleshooting, and continuous improvement of engineering quality.
+- Mentor junior engineers through technical guidance, pairing, and constructive code-review feedback.
+- Contribute to reusable components, implementation patterns, documentation, and engineering accelerators.
+- Support client workshops, technical demonstrations, solution discussions, and estimation activities as required.
+
+
+Agentic AI Solution Engineering &amp; Delivery
+
+- Design, develop, deploy, and maintain production-grade Agentic AI applications and services for assigned client solutions.
+- Implement intelligent agents with planning, workflow orchestration, structured decision-making, tool calling, and memory capabilities.
+- Build multi-agent workflows supporting collaboration, delegation, and coordination using A2A or equivalent approaches where appropriate.
+- Develop secure enterprise tool and system integrations using MCP or equivalent integration patterns.
+- Implement enterprise RAG pipelines including document ingestion, chunking, embeddings, hybrid retrieval, reranking, vector search, and graph-based retrieval where suitable.
+- Develop backend services, APIs, orchestration components, and event-driven integrations connecting AI capabilities to enterprise platforms.
+- Evaluate models, frameworks, and implementation approaches; communicate trade-offs involving accuracy, latency, security, maintainability, and cost.
+
+
+Production Engineering Excellence
+
+- Build reliable, testable, maintainable services suitable for enterprise production environments.
+- Apply distributed systems fundamentals including asynchronous processing, messaging, caching, APIs, and event-driven patterns.
+- Instrument solutions with tracing, telemetry, prompt and token monitoring, latency measurements, cost analytics, and operational dashboards.
+- Implement automated and human-in-the-loop evaluations covering response quality, task completion, hallucinations, retrieval performance, and reliability.
+- Investigate production issues, diagnose root causes, and improve solution quality, performance, resilience, and operational efficiency.
+- Apply CI/CD, automated testing, containerization, documentation, release practices, and deployment controls in coordination with platform and DevOps teams.
+
+
+Security &amp; Responsible AI
+
+- Implement security, privacy, and governance requirements defined for each solution.
+- Apply secure authentication, authorization, identity integration, and secrets management practices.
+- Implement safeguards against prompt injection, data leakage, unauthorized tool execution, insecure integrations, and model misuse.
+- Support explainability, transparency, human oversight, auditability, evaluation, and ongoing monitoring in deployed AI solutions.
+- Work with technical leads and relevant stakeholders to meet organizational, regulatory, and client security requirements.
+
+
+Must Have:
+
+- 7+ years of professional software engineering experience in backend engineering, distributed systems, platform engineering, or related disciplines.
+- Minimum 2 years of hands-on experience building and deploying production Agentic AI systems, with concrete examples of personal contributions, technical decisions, and outcomes.
+- Strong experience developing enterprise applications using APIs, distributed services, asynchronous processing, messaging, caching, and cloud-native patterns.
+- Strong understanding of Agentic AI concepts including planning, workflow orchestration, tool calling, memory, multi-agent workflows, and agent orchestration.
+- Hands-on experience with MCP or equivalent agent integration patterns and familiarity with A2A or equivalent multi-agent coordination approaches.
+- Practical experience with at least one modern Agentic AI framework.
+- Experience with enterprise AI platforms such as Azure AI Foundry, Azure OpenAI, AWS Bedrock, Google Vertex AI, or equivalent.
+- Strong Python development experience; Java, C#, or Node.js experience is advantageous.
+- Hands-on RAG implementation experience including embeddings, semantic and hybrid search, reranking, vector databases, chunking, and document ingestion.
+- Experience implementing AI evaluations using automated benchmarks, human review, or model-based evaluation.
+- Experience with AI observability or LLMOps tools such as LangSmith, Langfuse, Arize Phoenix, or equivalent.
+- Working knowledge of Git, Docker, Kubernetes fundamentals, CI/CD, monitoring, and cloud deployment practices.
+
+
+Good to Have:
+
+- Experience mentoring junior engineers or serving as a senior technical contributor on client engagements.
+- Experience with knowledge graphs, GraphRAG, graph-based retrieval, and advanced semantic ranking.
+- Experience delivering AI solutions in regulated environments, sovereign cloud, or on-premises deployments.
+- Experience with Kubernetes, Infrastructure as Code, and production operations.
+- Familiarity with MLOps, LLMOps, model lifecycle management, and AI governance tooling.
+- Experience with event streaming, message brokers, and complex enterprise integration patterns.
+- Relevant certifications in AI, cloud platforms, or software engineering.
+
+
+What we are looking for:
+We are looking for a strong hands-on engineer who can independently solve complex technical problems and deliver reliable enterprise Agentic AI solutions. You should be comfortable implementing distributed services, integrating AI into enterprise environments, reviewing code, collaborating on architectural decisions, and explaining technical trade-offs.
+Success in this role requires consistent delivery ownership, attention to quality and security, effective collaboration with technical leads and clients, and a pragmatic approach to balancing engineering excellence with project timelines. Experience contributing to multiple enterprise client engagements in agile environments is highly desirable.
+
+
+Qualifications:
+
+- Bachelor’s degree (or equivalent experience) in Computer Science, Software Engineering, or a related discipline.
+- 7+ years of professional software engineering experience.
+- Minimum 2 years of proven hands-on experience building, deploying, and supporting production Agentic AI systems.
+
+
+* While we carefully review all applications, only candidates meeting the specified requirements will be contacted for further consideration. We appreciate your understanding and thank all applicants for their interest","Full-time","4489437351","Design Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan","Diala Sharabi","https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2","https://jo.linkedin.com/in/dialasharabi","Talent Acquisition Associate","https://jo.linkedin.com/jobs/view/senior-agentic-ai-solutions-engineer-at-dar-4489437351?position=3&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=IJJMgvKY0gycLx1QAWrTPA%3D%3D","Amman, Jordan","2026-11-10","5 hours ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","Senior Agentic AI Solutions Engineer","IJJMgvKY0gycLx1QAWrTPA=="
+"200","","JO","Amman",,,"Digital Gates , Building 10, Business Park","PostalAddress","Digital Gates is a Microsoft Solutions Partner delivering software engineering and technology expertise through staff augmentation and team extension models.
+
+We help businesses scale their delivery capacity by embedding experienced engineers, testers, and specialists directly into client teams — providing the flexibility to grow fast without long-term overhead. Alongside this, we support system integration and full-cycle software development when projects require end-to-end ownership.
+
+Our teams combine strong technical depth, real-world delivery experience, and a practical, results-driven approach — enabling clients to modernize systems, integrate platforms, and execute digital initiatives with confidence.
+
+Whether you need to extend your team, accelerate delivery, or take on complex technical challenges, Digital Gates provides the people and expertise to get it done — reliably and at scale.","46","https://jo.linkedin.com/company/digitalgates?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C4E0BAQEKj733-qZAyg/company-logo_100_100/company-logo_100_100/0/1630612643133/digitalgates_logo?e=2147483647&v=beta&t=Qz9hz_w6_8lqf0czZcYXJTaFlwnRWpVDP_yQJKdqxCc","DIGITAL GATES","Extending your team with world-class engineering talent","https://www.digitalgates.net","<p><strong>Exciting Opportunity for a Senior AI Engineer!</strong></p><p><br></p><p><strong>About Us:</strong></p><p>Digital Gates is a leading technology company, specializing in innovative digital solutions for businesses worldwide. We're committed to excellence and delivering outstanding results for our clients.</p><p><br></p><p><strong>Job Description:</strong></p><p>Your mission is to turn AI capabilities into practical solutions that solve real-world problems and create meaningful value. You’ll work across the full AI/ML lifecycle, from exploring ideas and developing solutions to deploying, evaluating, and improving them in production. You’ll have the opportunity to work on impactful AI applications and see your work reach users at scale.</p><p><br></p><p><strong>Responsibilities:</strong></p><ul><li>Building AI-powered applications using LLMs, agent-based systems, and machine learning models.</li><li>Lead the full AI lifecycle, from data preparation and model development to deployment and optimization of secure, scalable AI services.</li><li>Analyze large datasets to identify patterns, trends, and opportunities.</li><li>Collaborate with software engineers, product managers, and stakeholders to deliver AI-driven solutions.</li><li>Optimize model performance, accuracy, and scalability.</li><li>Monitor and maintain deployed AI systems.</li></ul><p><br></p><p><strong>Qualifications:</strong></p><ul><li>Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Engineering, or a related field (or equivalent experience).</li><li>3+ years of experience with machine learning, deep learning, and AI development.</li><li>Proficiency in common AI/ML libraries and frameworks.</li><li>Understanding of data structures, algorithms, and software engineering principles.</li><li>Experience working with databases and data processing tools.</li><li>Knowledge of model training, evaluation, and deployment practices.</li><li>Strong analytical and problem-solving skills.</li><li>Excellent communication and teamwork abilities.</li></ul><p><br></p><p><strong>What We Offer:</strong></p><ul><li>Competitive salary and benefits package.</li><li>Opportunities for professional growth and learning.</li><li>Collaborative and innovative work environment.</li><li>Access to cutting-edge AI technologies and tools.</li><li>Flexible working arrangements.</li></ul><p><br></p><p><strong>How to Apply:</strong></p><p>If you're ready to make an impact as an AI Engineer, apply through LinkedIn by submitting your updated CV.</p><p>#AIJobs #ComputerVision #AIEngineer #MachineLearning #DeepLearning #Hiring #TechCareers #AmmanJobs</p>","
+Exciting Opportunity for a Senior AI Engineer!
+
+
+About Us:
+Digital Gates is a leading technology company, specializing in innovative digital solutions for businesses worldwide. We're committed to excellence and delivering outstanding results for our clients.
+
+
+Job Description:
+Your mission is to turn AI capabilities into practical solutions that solve real-world problems and create meaningful value. You’ll work across the full AI/ML lifecycle, from exploring ideas and developing solutions to deploying, evaluating, and improving them in production. You’ll have the opportunity to work on impactful AI applications and see your work reach users at scale.
+
+
+Responsibilities:
+
+- Building AI-powered applications using LLMs, agent-based systems, and machine learning models.
+- Lead the full AI lifecycle, from data preparation and model development to deployment and optimization of secure, scalable AI services.
+- Analyze large datasets to identify patterns, trends, and opportunities.
+- Collaborate with software engineers, product managers, and stakeholders to deliver AI-driven solutions.
+- Optimize model performance, accuracy, and scalability.
+- Monitor and maintain deployed AI systems.
+
+
+Qualifications:
+
+- Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Engineering, or a related field (or equivalent experience).
+- 3+ years of experience with machine learning, deep learning, and AI development.
+- Proficiency in common AI/ML libraries and frameworks.
+- Understanding of data structures, algorithms, and software engineering principles.
+- Experience working with databases and data processing tools.
+- Knowledge of model training, evaluation, and deployment practices.
+- Strong analytical and problem-solving skills.
+- Excellent communication and teamwork abilities.
+
+
+What We Offer:
+
+- Competitive salary and benefits package.
+- Opportunities for professional growth and learning.
+- Collaborative and innovative work environment.
+- Access to cutting-edge AI technologies and tools.
+- Flexible working arrangements.
+
+
+How to Apply:
+If you're ready to make an impact as an AI Engineer, apply through LinkedIn by submitting your updated CV.
+#AIJobs #ComputerVision #AIEngineer #MachineLearning #DeepLearning #Hiring #TechCareers #AmmanJobs","Full-time","4485945662","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/senior-ai-engineer-at-digital-gates-4485945662?position=1&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=yl1YAvV6ZDsIf%2B0Y9g%2Fztg%3D%3D","Amman, Jordan","2026-11-01","1 week ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","Senior AI Engineer","yl1YAvV6ZDsIf+0Y9g/ztg=="
+"25","","AE","Dubai",,"11180","Boutique villa #7, knowledge village, media city","PostalAddress","Altibbi is the Arab region’s largest digital health platform, delivering instant access to licensed doctors through audio calls and chat. Millions of users rely on Altibbi for trusted medical information and fast, high-quality care in Arabic.
+
+With more than 400 million people in the region lacking consistent access to essential healthcare, Altibbi advances medical accessibility by providing evidence-based content, AI health tools, and remote consultations. Our services reduce unnecessary clinic visits and ease pressure on national healthcare systems.
+
+Altibbi has been recognized globally, including the Schwab Foundation for Social Entrepreneurship Award and the World Summit Award for Best Digital Health Content.
+
+Altibbi for Business
+For partnerships, enterprise services and employee wellness solutions: partnerships@altibbi.com","252","https://ae.linkedin.com/company/altibbi?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQFY6uIeqxj85g/company-logo_100_100/B4EZVBELIiHUAQ-/0/1740553369930?e=2147483647&v=beta&t=t5vztG7vQ9sV7dhdV_4F1lNtSuMT5iedqgWpssO3z_E","Altibbi","A home filled with joy","https://altibbi.com","<strong>Experience:</strong> 3–7 Years<br><br><strong>Department:</strong> AI / LLM Product Engineering<br><br><strong>Location:</strong> Amman, Jordan<br><br><strong>Reporting To:</strong> Head of AI<br><br><strong>Employment Type:</strong> Full-time<br><br><strong>Work Type:</strong> On-site<br><br><strong>About The Role<br><br></strong>We are looking for an experienced <strong>AI Engineer</strong> to design, build, deploy, and scale AI-powered product capabilities. The ideal candidate has hands-on experience with modern <strong>AI/LLM systems, agentic workflows, Retrieval-Augmented Generation (RAG), and AI-assisted software development</strong>.<br><br>You will work closely with our Engineering, Product, Data, and AI teams to turn AI concepts and prototypes into reliable, scalable, and production-ready solutions.<br><br>Key Responsibilities<br><br><ul><li> AI Systems Integration: Build and integrate AI/LLM capabilities using cloud platforms and services such as AWS Bedrock and Azure OpenAI. </li><li> Agentic Workflows &amp; Orchestration: Design and implement agentic and LLM-driven features using LangGraph, LangChain, or equivalent frameworks. </li><li> RAG &amp; Retrieval Pipelines: Develop RAG pipelines, vector embeddings, retrieval and grounding mechanisms, prompt engineering, and tool/function-calling workflows. </li><li> Production Engineering: Transform AI prototypes and experimental concepts into scalable, secure, maintainable, and well-tested production systems. </li><li> AI-Assisted Development: Leverage modern development tools such as GitHub Copilot, Claude Code, Cursor, or equivalent tools while ensuring generated code meets quality, security, and performance standards. </li><li> Cross-Functional Collaboration: Partner with Product Managers, Data Engineers, Software Engineers, and AI Researchers to solve complex technical challenges. </li><li> Quality &amp; Evaluation: Evaluate and improve AI models and workflows using relevant quality, reliability, latency, and performance metrics. <br><br></li></ul><strong>Qualifications &amp; Requirements<br><br></strong><ul><li> Experience: 3–7 years of professional experience in AI Engineering, Machine Learning Engineering, or Software Engineering with strong hands-on AI/ML experience. </li><li> AI/LLM Expertise: Practical experience developing AI/LLM-powered applications, intelligent features, prompt engineering, tool/function calling, and LLM orchestration. </li><li> AI Frameworks: Hands-on experience with LangGraph, LangChain, or comparable AI orchestration frameworks. </li><li> Programming: Strong Python skills with solid software engineering fundamentals, including OOP, design patterns, and clean code practices. </li><li> Production Engineering: Experience working with REST/gRPC APIs, data processing, debugging, unit and integration testing, CI/CD, and Git. </li><li> Problem Solving: Strong analytical and problem-solving skills, with the ability to work independently and effectively within distributed, cross-functional teams. <br><br></li></ul>Good to Have<br><br><ul><li>Hands-on experience with AWS or Azure.</li><li>Experience with vector databases such as Milvus, Pinecone, or Qdrant.</li><li>Knowledge of knowledge graphs and retrieval systems.</li><li>Exposure to multimodal AI.</li><li>Experience with Docker, Kubernetes, and modern CI/CD practices.</li><li>Experience with AI evaluation and observability frameworks such as LangSmith or Phoenix.</li><li>Familiarity with LLM monitoring and production AI observability.</li><li>Open-source contributions, technical publications, or a strong portfolio of AI projects.</li></ul>","Experience: 3–7 Years
+
+Department: AI / LLM Product Engineering
+
+Location: Amman, Jordan
+
+Reporting To: Head of AI
+
+Employment Type: Full-time
+
+Work Type: On-site
+
+About The Role
+
+We are looking for an experienced AI Engineer to design, build, deploy, and scale AI-powered product capabilities. The ideal candidate has hands-on experience with modern AI/LLM systems, agentic workflows, Retrieval-Augmented Generation (RAG), and AI-assisted software development.
+
+You will work closely with our Engineering, Product, Data, and AI teams to turn AI concepts and prototypes into reliable, scalable, and production-ready solutions.
+
+Key Responsibilities
+
+
+
+-  AI Systems Integration: Build and integrate AI/LLM capabilities using cloud platforms and services such as AWS Bedrock and Azure OpenAI. 
+-  Agentic Workflows &amp; Orchestration: Design and implement agentic and LLM-driven features using LangGraph, LangChain, or equivalent frameworks. 
+-  RAG &amp; Retrieval Pipelines: Develop RAG pipelines, vector embeddings, retrieval and grounding mechanisms, prompt engineering, and tool/function-calling workflows. 
+-  Production Engineering: Transform AI prototypes and experimental concepts into scalable, secure, maintainable, and well-tested production systems. 
+-  AI-Assisted Development: Leverage modern development tools such as GitHub Copilot, Claude Code, Cursor, or equivalent tools while ensuring generated code meets quality, security, and performance standards. 
+-  Cross-Functional Collaboration: Partner with Product Managers, Data Engineers, Software Engineers, and AI Researchers to solve complex technical challenges. 
+-  Quality &amp; Evaluation: Evaluate and improve AI models and workflows using relevant quality, reliability, latency, and performance metrics. 
+
+Qualifications &amp; Requirements
+
+
+
+-  Experience: 3–7 years of professional experience in AI Engineering, Machine Learning Engineering, or Software Engineering with strong hands-on AI/ML experience. 
+-  AI/LLM Expertise: Practical experience developing AI/LLM-powered applications, intelligent features, prompt engineering, tool/function calling, and LLM orchestration. 
+-  AI Frameworks: Hands-on experience with LangGraph, LangChain, or comparable AI orchestration frameworks. 
+-  Programming: Strong Python skills with solid software engineering fundamentals, including OOP, design patterns, and clean code practices. 
+-  Production Engineering: Experience working with REST/gRPC APIs, data processing, debugging, unit and integration testing, CI/CD, and Git. 
+-  Problem Solving: Strong analytical and problem-solving skills, with the ability to work independently and effectively within distributed, cross-functional teams. 
+
+Good to Have
+
+
+
+- Hands-on experience with AWS or Azure.
+- Experience with vector databases such as Milvus, Pinecone, or Qdrant.
+- Knowledge of knowledge graphs and retrieval systems.
+- Exposure to multimodal AI.
+- Experience with Docker, Kubernetes, and modern CI/CD practices.
+- Experience with AI evaluation and observability frameworks such as LangSmith or Phoenix.
+- Familiarity with LLM monitoring and production AI observability.
+- Open-source contributions, technical publications, or a strong portfolio of AI projects.","Full-time","4466264401","Health and Human Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/ai-engineer-at-altibbi-4466264401?position=2&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=OgJWWRh8vyFRWwareMaOdw%3D%3D","Amman, Amman, Jordan","2026-09-17","1 month ago","APPszeqiIMa0vo0yOj0Obg==","","Mid-Senior level","AI Engineer","OgJWWRh8vyFRWwareMaOdw=="
+"198","","AE","Dubai",,,,"PostalAddress","ClearGrid is reshaping debt resolution with AI-driven, customer-first solutions. We empower lenders to maximize recovery while giving borrowers tailored, flexible options that prioritize financial stability and trust. Committed to transparency and regulatory compliance, ClearGrid is the go-to digital platform for smart, efficient debt collection in today’s fast-evolving financial landscape.","104","https://ae.linkedin.com/company/cleargrid-ai?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHJTfFH6SYnkw/company-logo_100_100/B4DaCLgpn5IYAI-/0/1789046987465/cleargrid_ai_logo?e=2147483647&v=beta&t=jYqmUsJXCmds13-GE55gPDT16QWH9fic14yXg4kR-rM","ClearGrid","Debt Resolution Platform Powered by AI","https://cleargrid.ai/","<strong>About ClearGrid<br><br></strong>ClearGrid is on a mission to <strong>revolutionize the debt resolution industry</strong>. We’re using <strong>AI, automation, and real-time data</strong> to completely rethink how debt collection works, unlocking better outcomes for institutions and individuals alike. Think of us as rebuilding the collections —starting from scratch, with modern tools.<br><br>We're a fast-growing startup with ambitious goals, and we’re looking for builders who are hungry to make a real dent in a space with massive untapped potential.<br><br><strong>About The Role<br><br></strong>This is a hands-on, technical role that sits at the intersection of AI, language, and financial services. You will design and own AI agents that handle real customer conversations in Arabic and English, operating under strict compliance requirements set by our lender partners. The role demands equal parts linguistic precision, technical understanding of how LLMs work, and deep familiarity with financial services norms.<br><br><strong>What You’ll Do<br><br></strong><strong>Agent Design &amp; Prompt Engineering<br><br></strong><ul><li>Write and own system instructions for AI voice agents end-to-end: persona definition, tone calibration, identity verification scripts, and dialect-specific behaviour for Gulf Arabic audiences.</li><li>Manage agents across the full customer contact lifecycle, from early-stage reminder agents through to payment arrangement, broken promise, and compliance-focused agents.</li><li>Encode lender-specific rules directly into system instructions.</li><li>Inject dynamic customer and account variables provided by the data team to personalise each agent interaction.<br><br></li></ul><strong>Daily Testing &amp; Quality Assurance<br><br></strong><ul><li>Run daily test calls to address a wide range of real-world scenarios.</li><li>Listen to live and recorded calls to identify bugs, off-script responses, or compliance gaps, and ship hotfixes quickly.</li><li>Work within a structured QA feedback loop, acting on review comments to improve agent quality before deployment.</li><li>Coordinate with cross-functional teams to align on call triggers, variable feeds, and product rules.<br><br></li></ul><strong>Voice &amp; Speech Optimisation<br><br></strong><ul><li>Develop new agent voices and evaluate them for naturalness, clarity, and suitability per lender and dialect.</li><li>Tune STT/ASR (speech-to-text), TTS (text-to-speech), and latency parameters to maintain call quality.</li><li>Control temperature and model parameters to keep agents within compliant, predictable behaviour, preventing hallucination and manipulation attempts.<br><br></li></ul><strong>Continuous Improvement<br><br></strong><ul><li>Monitor developments in AI tooling, voice technology, and LLM capabilities and assess their relevance to the agent stack.</li><li>Study real customer call dynamics alongside the operations team and use those insights to improve agent realism and effectiveness.</li><li>Maintain detailed documentation for each prompt version across all client projects.<br><br></li></ul><strong>Required<br><br></strong><strong>What We’re Looking For<br><br></strong><ul><li>Native or near-native Arabic speakers.</li><li>Demonstrated experience in AI prompt engineering or training AI/LLM models in a professional setting.</li><li>Working knowledge of voice AI stack: STT/ASR, TTS, latency management, hallucination mitigation.</li><li>Understanding of how LLMs think - temperature, constraints, failure modes, and manipulation resistance.</li><li>Experience or background in banking, debt collection, fintech, or financial services.</li><li>Ability to produce structured, unambiguous written prompts in both English and Arabic.</li><li>High attention to detail and comfort with repetitive testing and incremental iteration.<br><br></li></ul><strong>Nice to Have<br><br></strong><ul><li>Hands-on experience with voice cloning tools and multi-voice agent pipelines.</li><li>Familiarity with debt collection workflows: bucket segmentation, PTP cycles, RPC scripts, and lender compliance requirements.</li><li>Prior exposure to Gulf-based financial institutions or BNPL platforms.</li><li>Experience coordinating with QA teams and managing structured feedback loops.</li></ul>","About ClearGrid
+
+ClearGrid is on a mission to revolutionize the debt resolution industry. We’re using AI, automation, and real-time data to completely rethink how debt collection works, unlocking better outcomes for institutions and individuals alike. Think of us as rebuilding the collections —starting from scratch, with modern tools.
+
+We're a fast-growing startup with ambitious goals, and we’re looking for builders who are hungry to make a real dent in a space with massive untapped potential.
+
+About The Role
+
+This is a hands-on, technical role that sits at the intersection of AI, language, and financial services. You will design and own AI agents that handle real customer conversations in Arabic and English, operating under strict compliance requirements set by our lender partners. The role demands equal parts linguistic precision, technical understanding of how LLMs work, and deep familiarity with financial services norms.
+
+What You’ll Do
+
+Agent Design &amp; Prompt Engineering
+
+
+
+- Write and own system instructions for AI voice agents end-to-end: persona definition, tone calibration, identity verification scripts, and dialect-specific behaviour for Gulf Arabic audiences.
+- Manage agents across the full customer contact lifecycle, from early-stage reminder agents through to payment arrangement, broken promise, and compliance-focused agents.
+- Encode lender-specific rules directly into system instructions.
+- Inject dynamic customer and account variables provided by the data team to personalise each agent interaction.
+
+Daily Testing &amp; Quality Assurance
+
+
+
+- Run daily test calls to address a wide range of real-world scenarios.
+- Listen to live and recorded calls to identify bugs, off-script responses, or compliance gaps, and ship hotfixes quickly.
+- Work within a structured QA feedback loop, acting on review comments to improve agent quality before deployment.
+- Coordinate with cross-functional teams to align on call triggers, variable feeds, and product rules.
+
+Voice &amp; Speech Optimisation
+
+
+
+- Develop new agent voices and evaluate them for naturalness, clarity, and suitability per lender and dialect.
+- Tune STT/ASR (speech-to-text), TTS (text-to-speech), and latency parameters to maintain call quality.
+- Control temperature and model parameters to keep agents within compliant, predictable behaviour, preventing hallucination and manipulation attempts.
+
+Continuous Improvement
+
+
+
+- Monitor developments in AI tooling, voice technology, and LLM capabilities and assess their relevance to the agent stack.
+- Study real customer call dynamics alongside the operations team and use those insights to improve agent realism and effectiveness.
+- Maintain detailed documentation for each prompt version across all client projects.
+
+Required
+
+What We’re Looking For
+
+
+
+- Native or near-native Arabic speakers.
+- Demonstrated experience in AI prompt engineering or training AI/LLM models in a professional setting.
+- Working knowledge of voice AI stack: STT/ASR, TTS, latency management, hallucination mitigation.
+- Understanding of how LLMs think - temperature, constraints, failure modes, and manipulation resistance.
+- Experience or background in banking, debt collection, fintech, or financial services.
+- Ability to produce structured, unambiguous written prompts in both English and Arabic.
+- High attention to detail and comfort with repetitive testing and incremental iteration.
+
+Nice to Have
+
+
+
+- Hands-on experience with voice cloning tools and multi-voice agent pipelines.
+- Familiarity with debt collection workflows: bucket segmentation, PTP cycles, RPC scripts, and lender compliance requirements.
+- Prior exposure to Gulf-based financial institutions or BNPL platforms.
+- Experience coordinating with QA teams and managing structured feedback loops.","Full-time","4478811991","Financial Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=AI+Engineer&location=Amman%2C+Jordan",,,,,"https://jo.linkedin.com/jobs/view/ai-prompt-engineer-at-cleargrid-4478811991?position=5&pageNum=0&refId=APPszeqiIMa0vo0yOj0Obg%3D%3D&trackingId=tIz9TwT0nIZi0YXwIwRMmA%3D%3D","Amman, Amman, Jordan","2026-10-15","3 weeks ago","APPszeqiIMa0vo0yOj0Obg==","","Not Applicable","AI Prompt Engineer","tIz9TwT0nIZi0YXwIwRMmA=="

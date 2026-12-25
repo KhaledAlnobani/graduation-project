@@ -1,0 +1,1389 @@
+﻿"applicantsCount","applyUrl","companyLinkedinUrl","companyLogo","companyName","descriptionHtml","descriptionText","employmentType","id","industries","inputUrl","jobFunction","jobPosterName","jobPosterPhoto","jobPosterProfileUrl","jobPosterTitle","link","location","postedAt","refId","salary","seniorityLevel","title","trackingId"
+"121","","https://ch.linkedin.com/company/sita?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQEct2bplOS3Uw/company-logo_100_100/company-logo_100_100/0/1713242143215/sita_logo?e=2147483647&v=beta&t=-LX3bXxbUr6yY93vt-_FgHfTZvIJ4FCWggo6WjTR1Yg","SITA","<strong>Overview<br><br></strong>WELCOME TO SITA<br><br>At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.<br><br>You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a <strong>Great Place to Work</strong>® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.<br><br>Are you ready to love your job?<br><br>The adventure begins right here, with you, at SITA.<br><br><strong>About The Role &amp; Team<br><br></strong><strong> <br><br></strong>Site Reliability Engineer/ Expert/ Specialist you will be responsible for the proactive support of products so that there is high product performance that is continuously improved. Responsible for identifying and resolving the root causes of operational incidents, implementing solutions to improve stability and prevent recurrence. Manages the creation and maintenance of the event catalog to trigger events and develop both manual remediation approaches and automated workflows to resolve alerts. Oversee the deployment of IT services and solutions ensuring successful integration with minimal disruption. Focuses on operational automation and integration to enhance efficiency and collaboration between development and operations within service operations.<br><br><strong> <br><br></strong><strong>What You Will Do<br><br></strong><ul><li>Define, build, and maintain support systems to ensure high availability and performance.</li><li>Handle complex cases for the PSO.</li><li>Implement automation for system provisioning, self-healing, auto-recovery, deployment, and monitoring.</li><li>Perform incident response and root cause analysis (RCA) for critical system failures.</li><li>Monitor system performance and establish Service-Level Indicators (SLIs) and Service-Level Objectives (SLOs).</li><li>Collaborate with Development and Operations to integrate reliability best practices, including zero-downtime architecture.</li><li>Proactively identify and remediate performance issues.</li><li>Work closely with Product T&amp;E, ICE, and Service Architects for new product productization as SGS technical expert.</li><li>Coordinate with internal and external stakeholders to improve service performance and ensure high availability.</li><li>Ensure Operations readiness to support new products.</li><li>Accountable within SGS for in-scope product availability and performance.</li><li>Problem Management</li><li>Conduct thorough problem investigations and root cause analyses to diagnose recurring incidents and service disruptions.</li><li>Coordinate with Incident Management teams and collaborate with PSOs and Engineering/Product teams to implement permanent solutions.</li><li>Monitor effectiveness of problem resolution activities and provide regular reporting to ensure continuous improvement.</li><li>Event Management</li><li>Define, build, and maintain an event catalog specifying active events, thresholds, and remediation actions; optimize it for efficiency.</li><li>Develop event response protocols, provide training, and ensure efficient incident handling.</li><li>Customer &amp; Operational Support</li><li>Collaborate with Customer Success Managers to implement initiatives that enhance customer satisfaction and retention.</li><li>Prepare reports, documentation, and communication materials covering customer metrics, updates, and product changes.</li><li>Identify and implement improvements in internal processes and workflows.</li><li>Contribute to knowledge management resources such as FAQs and training materials.</li><li>Data Steward Responsibilities</li><li>Implement data governance policies defined by the Data Owner and ensure adherence to standards.</li><li>Monitor data quality, consistency, and compliance on an ongoing basis.</li><li>Act as a Subject Matter Expert (SME) for data within the assigned area, providing guidance and answering queries.<br><br></li></ul><strong> <br><br></strong><strong>Who You Are<br><br></strong><ul><li>Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field.</li><li>5+ years of experience in IT operations, service management, or infrastructure management, including roles such as Site Reliability Engineer, Problem Manager, or DevOps Manager.</li><li>Proven experience managing high-availability systems and ensuring operational reliability.</li><li>Extensive experience in root cause analysis (RCA), incident management, and developing permanent solutions for recurring service disruptions.</li><li>Hands-on experience with CI/CD pipelines, automation, system performance monitoring, and infrastructure as code (IaC).</li><li>Strong background in collaborating with cross-functional teams (Development, Operations, Engineering, etc.) to improve operational processes and service delivery.</li><li>Experience managing deployments, conducting risk assessments, and optimizing event and problem management processes.</li><li>Familiarity with cloud technologies, containerization, and scalable architectures, including zero-downtime deployment strategies.<br><br></li></ul><strong>Technical Skills (Must-to-Have)<br><br></strong><ul><li>Strong AKS &amp; On prem K8s skills and experience.</li><li>Scripting (Ansible &amp; Bash, Python - combination of anything would be great),</li><li>Automation,</li><li>CI/CD pipeline,</li><li>Terraform exposure,</li><li>Azure (or) AWS skill. </li><li>Basic DB skills.</li><li>Strong problem-solving skills &amp; quick learner.</li><li>SRE mindset.<br><br></li></ul><strong>Qualifications<br><br></strong>WHAT WE OFFER<br><br>We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.<br><br>🏡 <strong>Flex Week:</strong> Work from home up to 2 days/week (depending on your team's needs)<br><br>⏰ <strong>Flex Day:</strong> Make your workday suit your life and plans.<br><br>🌎 <strong>Flex-Location:</strong> Take up to 30 days a year to work from any location in the world.<br><br>🌿 <strong>Employee Wellbeing:</strong> We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.<br><br>🚀 <strong>Professional Development:</strong> At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From <strong> LinkedIn Learning, Microsoft's Enterprise Skills Initiative, </strong> and <strong>Airport Council International </strong> -available to all employees-to specialized solutions like <strong> Pluralsight </strong> for technology upskilling, <strong> Harvard Business Publishing </strong>for people leadership, <strong> Stanford </strong> for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.<br><br>🙌 <strong>Competitive Benefits:</strong> Competitive benefits that make sense with both your local market and employment status.<br><br><em>SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.</em>","Overview
+
+WELCOME TO SITA
+
+At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.
+
+You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a Great Place to Work® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.
+
+Are you ready to love your job?
+
+The adventure begins right here, with you, at SITA.
+
+About The Role &amp; Team
+
+ 
+
+Site Reliability Engineer/ Expert/ Specialist you will be responsible for the proactive support of products so that there is high product performance that is continuously improved. Responsible for identifying and resolving the root causes of operational incidents, implementing solutions to improve stability and prevent recurrence. Manages the creation and maintenance of the event catalog to trigger events and develop both manual remediation approaches and automated workflows to resolve alerts. Oversee the deployment of IT services and solutions ensuring successful integration with minimal disruption. Focuses on operational automation and integration to enhance efficiency and collaboration between development and operations within service operations.
+
+ 
+
+What You Will Do
+
+
+
+- Define, build, and maintain support systems to ensure high availability and performance.
+- Handle complex cases for the PSO.
+- Implement automation for system provisioning, self-healing, auto-recovery, deployment, and monitoring.
+- Perform incident response and root cause analysis (RCA) for critical system failures.
+- Monitor system performance and establish Service-Level Indicators (SLIs) and Service-Level Objectives (SLOs).
+- Collaborate with Development and Operations to integrate reliability best practices, including zero-downtime architecture.
+- Proactively identify and remediate performance issues.
+- Work closely with Product T&amp;E, ICE, and Service Architects for new product productization as SGS technical expert.
+- Coordinate with internal and external stakeholders to improve service performance and ensure high availability.
+- Ensure Operations readiness to support new products.
+- Accountable within SGS for in-scope product availability and performance.
+- Problem Management
+- Conduct thorough problem investigations and root cause analyses to diagnose recurring incidents and service disruptions.
+- Coordinate with Incident Management teams and collaborate with PSOs and Engineering/Product teams to implement permanent solutions.
+- Monitor effectiveness of problem resolution activities and provide regular reporting to ensure continuous improvement.
+- Event Management
+- Define, build, and maintain an event catalog specifying active events, thresholds, and remediation actions; optimize it for efficiency.
+- Develop event response protocols, provide training, and ensure efficient incident handling.
+- Customer &amp; Operational Support
+- Collaborate with Customer Success Managers to implement initiatives that enhance customer satisfaction and retention.
+- Prepare reports, documentation, and communication materials covering customer metrics, updates, and product changes.
+- Identify and implement improvements in internal processes and workflows.
+- Contribute to knowledge management resources such as FAQs and training materials.
+- Data Steward Responsibilities
+- Implement data governance policies defined by the Data Owner and ensure adherence to standards.
+- Monitor data quality, consistency, and compliance on an ongoing basis.
+- Act as a Subject Matter Expert (SME) for data within the assigned area, providing guidance and answering queries.
+
+ 
+
+Who You Are
+
+
+
+- Bachelor’s degree in Computer Science, Information Technology, Engineering, or a related field.
+- 5+ years of experience in IT operations, service management, or infrastructure management, including roles such as Site Reliability Engineer, Problem Manager, or DevOps Manager.
+- Proven experience managing high-availability systems and ensuring operational reliability.
+- Extensive experience in root cause analysis (RCA), incident management, and developing permanent solutions for recurring service disruptions.
+- Hands-on experience with CI/CD pipelines, automation, system performance monitoring, and infrastructure as code (IaC).
+- Strong background in collaborating with cross-functional teams (Development, Operations, Engineering, etc.) to improve operational processes and service delivery.
+- Experience managing deployments, conducting risk assessments, and optimizing event and problem management processes.
+- Familiarity with cloud technologies, containerization, and scalable architectures, including zero-downtime deployment strategies.
+
+Technical Skills (Must-to-Have)
+
+
+
+- Strong AKS &amp; On prem K8s skills and experience.
+- Scripting (Ansible &amp; Bash, Python - combination of anything would be great),
+- Automation,
+- CI/CD pipeline,
+- Terraform exposure,
+- Azure (or) AWS skill. 
+- Basic DB skills.
+- Strong problem-solving skills &amp; quick learner.
+- SRE mindset.
+
+Qualifications
+
+WHAT WE OFFER
+
+We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.
+
+🏡 Flex Week: Work from home up to 2 days/week (depending on your team's needs)
+
+⏰ Flex Day: Make your workday suit your life and plans.
+
+🌎 Flex-Location: Take up to 30 days a year to work from any location in the world.
+
+🌿 Employee Wellbeing: We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.
+
+🚀 Professional Development: At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From  LinkedIn Learning, Microsoft's Enterprise Skills Initiative,  and Airport Council International  -available to all employees-to specialized solutions like  Pluralsight  for technology upskilling,  Harvard Business Publishing for people leadership,  Stanford  for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.
+
+🙌 Competitive Benefits: Competitive benefits that make sense with both your local market and employment status.
+
+SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.","Full-time","4442347922","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Engineering and Information Technology",,,,,"https://jo.linkedin.com/jobs/view/site-reliability-engineer-expert-specialist-devops-eng-at-sita-4442347922?position=18&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=ztfXxFp7DKu%2F9e6FmKk1Qw%3D%3D","Amman, Amman, Jordan","2026-07-26","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Site Reliability Engineer/ Expert/ Specialist (DevOps Eng)","ztfXxFp7DKu/9e6FmKk1Qw=="
+"52","","https://ae.linkedin.com/company/managed-services-mss?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C4E0BAQG9ZLuPYEf6PA/company-logo_100_100/company-logo_100_100/0/1677744412589/managed_services_mss_logo?e=2147483647&v=beta&t=KZikMDa86nvJBV26BGTOPP9_bSS-gNMi5O6xDv_TlX4","Managed Services (MSS)","<ul><li>Jobs</li><li>Cloud Engineer<br><br></li></ul>Apply Now!<br><br>Cloud Engineer<br><br>Amman, Jordan<br><br>We are seeking a skilled Cloud Engineer to design, implement, and manage cloud-based infrastructure to support our organization’s goals. The ideal candidate will possess expertise in cloud platforms, have a strong background in DevOps, and demonstrate the ability to develop and maintain scalable, secure, and efficient cloud solutions.<br><br>Communication Skills<br><br>Personal Evolution<br><br>Autonomy<br><br>Technical Expertise<br><br><strong>Responsibilities<br><br></strong><ul><li>Architect, deploy, and maintain cloud solutions on platforms such as OCI, AWS, Azure, or Google Cloud Platform (GCP).</li><li>Ensure scalability, security, and performance of cloud environments.</li><li>Understanding of DevSecOps and how it works on Cloud</li><li>Implement and enforce security best practices, including identity and access management (IAM), encryption, and network security.<br><br></li></ul>Must Have<br><br><ul><li>Bachelor Degree in Computer Science</li><li>5+ years of Experience in Cloud</li><li>1+ years of Experience on OCI Cloud</li><li>Deep understanding of cloud concepts such as (Compute, VCNs, Firewalls, Load Balancers, Security Lists, Cloud Governance, containers etc.)<br><br></li></ul>Nice to have<br><br><ul><li>Able to improve security mission-critical cloud solutions</li><li>Participate in building DevSecOps CI/CD pipeline</li><li>Strong analytical skills</li><li> Perfect written English<br><br></li></ul>Apply Now!","
+
+- Jobs
+- Cloud Engineer
+
+Apply Now!
+
+Cloud Engineer
+
+Amman, Jordan
+
+We are seeking a skilled Cloud Engineer to design, implement, and manage cloud-based infrastructure to support our organization’s goals. The ideal candidate will possess expertise in cloud platforms, have a strong background in DevOps, and demonstrate the ability to develop and maintain scalable, secure, and efficient cloud solutions.
+
+Communication Skills
+
+Personal Evolution
+
+Autonomy
+
+Technical Expertise
+
+Responsibilities
+
+
+
+- Architect, deploy, and maintain cloud solutions on platforms such as OCI, AWS, Azure, or Google Cloud Platform (GCP).
+- Ensure scalability, security, and performance of cloud environments.
+- Understanding of DevSecOps and how it works on Cloud
+- Implement and enforce security best practices, including identity and access management (IAM), encryption, and network security.
+
+Must Have
+
+
+
+- Bachelor Degree in Computer Science
+- 5+ years of Experience in Cloud
+- 1+ years of Experience on OCI Cloud
+- Deep understanding of cloud concepts such as (Compute, VCNs, Firewalls, Load Balancers, Security Lists, Cloud Governance, containers etc.)
+
+Nice to have
+
+
+
+- Able to improve security mission-critical cloud solutions
+- Participate in building DevSecOps CI/CD pipeline
+- Strong analytical skills
+-  Perfect written English
+
+Apply Now!","Full-time","4444860215","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Engineering and Information Technology",,,,,"https://jo.linkedin.com/jobs/view/cloud-engineer-at-managed-services-mss-4444860215?position=16&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=XZbACy7ilyA9pX6pCTXTKg%3D%3D","Amman, Amman, Jordan","2026-07-26","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Cloud Engineer","XZbACy7ilyA9pX6pCTXTKg=="
+"44","","https://sa.linkedin.com/company/rubix.sa?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQFDfn5WbzeVpQ/company-logo_100_100/B4DZ2QpJO1HMAQ-/0/1776248202414/rubix_consult_logo?e=2147483647&v=beta&t=LYFKuLfDZMN1siddO59FY1OJq6KnLbZkabacoyE-hgQ","Rubix","<p><strong>Senior AI Engineer</strong></p><p><strong>Location:</strong> Amman, Jordan</p><p><strong>Employment Type:</strong> Full-time</p><p><strong>Experience:</strong> 5–8 years</p><p><strong>About the Role</strong></p><p>Rubix Studio is looking for a hands-on Senior AI Engineer to develop, integrate, and deploy AI capabilities across its technology products.</p><p>This is a practical software development role. The selected candidate must be able to write production-quality code and convert AI use cases into reliable, deployable product features.</p><p><strong>Key Responsibilities</strong></p><ul><li>Develop and maintain AI-powered applications using Python.</li><li>Integrate existing AI and machine learning models into Rubix Studio products.</li><li>Build backend services and APIs using FastAPI, Flask, or similar frameworks.</li><li>Develop solutions involving LLM applications, RAG, AI agents, computer vision, OCR, document intelligence, or predictive machine learning.</li><li>Prepare and process data for model development and evaluation.</li><li>Convert prototypes into production-ready features.</li><li>Deploy and monitor AI services in cloud or on-premise environments.</li><li>Collaborate with software developers, product teams, and technical specialists.</li><li>Evaluate solution accuracy, performance, reliability, and operating cost.</li></ul><p><strong>Required Qualifications</strong></p><ul><li>Bachelor’s degree in Computer Science, Software Engineering, Computer Engineering, Artificial Intelligence, Data Science, or a related field.</li><li>5–8 years of relevant professional experience.</li><li>At least 4 years of practical experience developing or deploying AI or machine learning solutions.</li><li>Strong Python programming skills.</li><li>Strong software development experience, including APIs, databases, testing, Git, and clean code practices.</li><li>Experience with PyTorch, TensorFlow, Scikit-learn, or similar frameworks.</li><li>Experience with Docker and deploying production applications.</li><li>Practical experience in at least two of the following:</li><li>LLM applications, RAG, embeddings, vector search, or AI agents.</li><li>Computer vision and image or video analysis.</li><li>OCR, document intelligence, classification, and information extraction.</li><li>Predictive machine learning applications.</li><li>Ability to translate business requirements into working technical solutions.</li><li>Good English communication skills and fluency in Arabic.</li></ul><p><strong>Preferred Qualifications</strong></p><ul><li>Experience with OpenAI, Azure OpenAI, Gemini, Claude, Hugging Face, or open-source models.</li><li>Experience with LangChain, LangGraph, LlamaIndex, or similar frameworks.</li><li>Experience with vector databases such as pgvector, Qdrant, Pinecone, or FAISS.</li><li>Familiarity with cloud platforms, CI/CD, MLOps, and model monitoring.</li></ul><p><br></p>","
+Senior AI Engineer
+Location: Amman, Jordan
+Employment Type: Full-time
+Experience: 5–8 years
+About the Role
+Rubix Studio is looking for a hands-on Senior AI Engineer to develop, integrate, and deploy AI capabilities across its technology products.
+This is a practical software development role. The selected candidate must be able to write production-quality code and convert AI use cases into reliable, deployable product features.
+Key Responsibilities
+
+- Develop and maintain AI-powered applications using Python.
+- Integrate existing AI and machine learning models into Rubix Studio products.
+- Build backend services and APIs using FastAPI, Flask, or similar frameworks.
+- Develop solutions involving LLM applications, RAG, AI agents, computer vision, OCR, document intelligence, or predictive machine learning.
+- Prepare and process data for model development and evaluation.
+- Convert prototypes into production-ready features.
+- Deploy and monitor AI services in cloud or on-premise environments.
+- Collaborate with software developers, product teams, and technical specialists.
+- Evaluate solution accuracy, performance, reliability, and operating cost.
+Required Qualifications
+
+- Bachelor’s degree in Computer Science, Software Engineering, Computer Engineering, Artificial Intelligence, Data Science, or a related field.
+- 5–8 years of relevant professional experience.
+- At least 4 years of practical experience developing or deploying AI or machine learning solutions.
+- Strong Python programming skills.
+- Strong software development experience, including APIs, databases, testing, Git, and clean code practices.
+- Experience with PyTorch, TensorFlow, Scikit-learn, or similar frameworks.
+- Experience with Docker and deploying production applications.
+- Practical experience in at least two of the following:
+- LLM applications, RAG, embeddings, vector search, or AI agents.
+- Computer vision and image or video analysis.
+- OCR, document intelligence, classification, and information extraction.
+- Predictive machine learning applications.
+- Ability to translate business requirements into working technical solutions.
+- Good English communication skills and fluency in Arabic.
+Preferred Qualifications
+
+- Experience with OpenAI, Azure OpenAI, Gemini, Claude, Hugging Face, or open-source models.
+- Experience with LangChain, LangGraph, LlamaIndex, or similar frameworks.
+- Experience with vector databases such as pgvector, Qdrant, Pinecone, or FAISS.
+- Familiarity with cloud platforms, CI/CD, MLOps, and model monitoring.
+
+","Full-time","4446649418","IT System Custom Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000",,,,,,"https://jo.linkedin.com/jobs/view/senior-ai-engineer-at-rubix-4446649418?position=17&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=nS2i6NftSoisbi8P0P5t3A%3D%3D","Amman, Jordan","2026-08-04","OAdP/1LBT6TglwGBOhe0Fg==","","Director","Senior AI Engineer","nS2i6NftSoisbi8P0P5t3A=="
+"25","","https://ro.linkedin.com/company/it-genetics-romania?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQH_wffG5Bx83w/company-logo_100_100/B4DZ1HvM3tJMAU-/0/1775025049474/it_genetics_romania_logo?e=2147483647&v=beta&t=CKr1gLSUJnk8-r7Q017hPgUkxskHb0s1-tLwSkFNApY","IT Genetics Romania","What will you do?<br><br>ML Workflow Automation &amp; Infrastructure<br><br><ul><li> Design end-to-end architecture for the automated training of ML models</li><li> Create data pipelines to build relevant datasets and data annotation flows</li><li> Monitor ML model performance and data drift</li><li> Handle versioning, deployment, and integration with the software team<br><br></li></ul>Model Deployment &amp; Lifecycle Management<br><br><ul><li> Develop and manage CI/CD pipelines for building, testing, and deploying models</li><li> Apply best practices for model versioning, rollback, and A/B testing to ensure reliable and accurate production releases<br><br></li></ul>System Monitoring &amp; Troubleshooting<br><br><ul><li> Set up a robust monitoring system and develop automated alerting solutions to proactively identify issues in data pipelines, model training, validation, and data variation</li><li> Promote MLOps best practices (Infrastructure as Code, reproducibility, security) and continuously improve internal processes to increase reliability and efficiency<br><br></li></ul>Research &amp; Innovation<br><br><ul><li> Research and implement cutting-edge technologies to improve training efficiency (e.g., distributed training, HPC, multi-GPU strategies) for the research team</li><li> Explore future MLOps frameworks and GPU-based cloud solutions as part of the scalability roadmap</li><li> Collaborate with product managers and software engineers to identify AI/ML opportunities and develop innovative solutions<br><br></li></ul>What are we looking for?<br><br><ul><li> University degree, preferably in engineering (software, industrial, mechanical, process) or a related field</li><li> Over 5 years of experience in MLOps or machine learning engineering, with a focus on deploying and managing deep learning models at scale</li><li> Strong skills in Python, CI/CD pipelines, and ML frameworks (e.g., PyTorch, TensorFlow, OpenCV) for automating and scaling ML workflows</li><li> Expertise in monitoring and alert automation for ML workflows, including data pipelines, training processes, and model performance (e.g., Prometheus, Grafana)</li><li> Familiarity with distributed training techniques, multi-GPU strategies, and hardware optimization for deep learning</li><li> Strong communication and interpersonal skills<br><br></li></ul>What are we offering?<br><br><ul><li> Meal tickets – for your well-deserved breaks.</li><li> A place where your voice truly matters – your ideas are heard and put into action.</li><li> Performance bonuses – we value work done with passion.</li><li> A day off on your birthday – celebrate it your way.</li><li> Private medical subscription – for your health and your family’s well-being.</li><li> Trainings and learning resources – we invest in your continuous development.</li><li> Hybrid work model – real balance between work and personal life.</li><li> Bookster subscription – get your favorite books delivered for free.</li><li> A friendly, passionate, and solution-oriented team.</li><li> Opportunities to grow or change your role within the company.<br><br></li></ul>Apply for this job!","What will you do?
+
+ML Workflow Automation &amp; Infrastructure
+
+
+
+-  Design end-to-end architecture for the automated training of ML models
+-  Create data pipelines to build relevant datasets and data annotation flows
+-  Monitor ML model performance and data drift
+-  Handle versioning, deployment, and integration with the software team
+
+Model Deployment &amp; Lifecycle Management
+
+
+
+-  Develop and manage CI/CD pipelines for building, testing, and deploying models
+-  Apply best practices for model versioning, rollback, and A/B testing to ensure reliable and accurate production releases
+
+System Monitoring &amp; Troubleshooting
+
+
+
+-  Set up a robust monitoring system and develop automated alerting solutions to proactively identify issues in data pipelines, model training, validation, and data variation
+-  Promote MLOps best practices (Infrastructure as Code, reproducibility, security) and continuously improve internal processes to increase reliability and efficiency
+
+Research &amp; Innovation
+
+
+
+-  Research and implement cutting-edge technologies to improve training efficiency (e.g., distributed training, HPC, multi-GPU strategies) for the research team
+-  Explore future MLOps frameworks and GPU-based cloud solutions as part of the scalability roadmap
+-  Collaborate with product managers and software engineers to identify AI/ML opportunities and develop innovative solutions
+
+What are we looking for?
+
+
+
+-  University degree, preferably in engineering (software, industrial, mechanical, process) or a related field
+-  Over 5 years of experience in MLOps or machine learning engineering, with a focus on deploying and managing deep learning models at scale
+-  Strong skills in Python, CI/CD pipelines, and ML frameworks (e.g., PyTorch, TensorFlow, OpenCV) for automating and scaling ML workflows
+-  Expertise in monitoring and alert automation for ML workflows, including data pipelines, training processes, and model performance (e.g., Prometheus, Grafana)
+-  Familiarity with distributed training techniques, multi-GPU strategies, and hardware optimization for deep learning
+-  Strong communication and interpersonal skills
+
+What are we offering?
+
+
+
+-  Meal tickets – for your well-deserved breaks.
+-  A place where your voice truly matters – your ideas are heard and put into action.
+-  Performance bonuses – we value work done with passion.
+-  A day off on your birthday – celebrate it your way.
+-  Private medical subscription – for your health and your family’s well-being.
+-  Trainings and learning resources – we invest in your continuous development.
+-  Hybrid work model – real balance between work and personal life.
+-  Bookster subscription – get your favorite books delivered for free.
+-  A friendly, passionate, and solution-oriented team.
+-  Opportunities to grow or change your role within the company.
+
+Apply for this job!","Full-time","4449451080","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Engineering and Information Technology",,,,,"https://jo.linkedin.com/jobs/view/senior-mlops-engineer-at-it-genetics-romania-4449451080?position=13&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=Ia8Z4vAaC8M9%2BVhTGA2WHw%3D%3D","District 6, Mafraq, Jordan","2026-08-05","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Senior MLOps Engineer","Ia8Z4vAaC8M9+VhTGA2WHw=="
+"95","","https://ca.linkedin.com/company/neomatix-llc?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D560BAQHVbpl5G9RnJA/company-logo_100_100/company-logo_100_100/0/1731948948472?e=2147483647&v=beta&t=2u0XrchgllWPTZap7QOr3bbE-0DkIJE-Ytt-fPf9QuQ","Neomatix","Follow us<br><br>Book a Consultation<br><br><ul><li>Home</li><li>About Us</li><li>Services</li><li>Products</li><li>Methodology</li><li>Blog</li><li>Careers</li><li>Contact Us<br><br></li></ul>BI &amp; Data Analyst Senior Specialist<br><br><ul><li>Home</li><li>Careers</li><li>BI &amp; Data Analyst Senior Specialist<br><br></li></ul>Jordan<br><br>BI &amp; Data Analyst Senior Specialist<br><br>Check out the full job description and requirements below to find the suitable job for your skills.<br><br>Job brief<br><br>We are seeking a highly skilled BI &amp; Data Analyst Senior Specialist to analyze complex data sets, generate actionable insights, and support data-driven decision-making. You will design and develop business intelligence reports, dashboards, and visualizations while collaborating with stakeholders to meet business goals. This role requires a strong understanding of data analytics, reporting tools, and business processes.<br><br>What is the Role of a BI &amp; Data Analyst Sr. Specialist?<br><br>A BI &amp; Data Analyst Senior Specialist is responsible for transforming raw data into meaningful insights to guide business strategies. They work closely with various teams to understand their data needs, design reports, create dashboards, and ensure data accuracy and integrity. This role bridges the gap between data and business goals, enabling informed decision-making.<br><br><strong>Responsibilities<br><br></strong><ul><li>Collect, analyze, and interpret complex data to generate actionable insights.</li><li>Develop and maintain dashboards, reports, and visualizations using BI tools (e.g., Power BI, Tableau).</li><li>Collaborate with stakeholders to understand business requirements and translate them into data solutions.</li><li>Ensure data accuracy, consistency, and integrity across systems and reports.</li><li>Identify trends, patterns, and opportunities for business growth and efficiency.</li><li>Develop predictive models and perform advanced analytics as needed.</li><li>Document processes, methodologies, and data models for transparency and scalability.</li><li>Stay updated on industry trends and best practices in business intelligence and analytics.</li><li>Provide training and support to team members on BI tools and data usage.<br><br></li></ul><strong>Requirements<br><br></strong><ul><li>Proven experience as a BI Analyst, Data Analyst, or similar role.</li><li>Strong knowledge of BI tools (e.g., Power BI, Tableau, Qlik).</li><li>Proficiency in data querying languages (e.g., SQL).</li><li>Experience with data modeling, ETL processes, and data warehousing.</li><li>Understanding of statistical analysis and predictive modeling techniques.</li><li>Excellent analytical and problem-solving skills.</li><li>Strong communication skills to present findings to non-technical stakeholders.</li><li>Experience with programming languages for data analysis (e.g., Python, R) is a plus.</li><li>Bachelor’s degree in Data Science, Computer Science, Business Analytics, or a related field.<br><br></li></ul>Apply Now<br><br>Position<br><br><strong>BI &amp; Data Analyst Senior Specialist<br><br></strong>Full Name as ID *0 / 50<br><br>Email *<br><br>Mobile *<br><br>Upload CV *<br><br>No file chosen<br><br>NeoMatix specializes in delivering expert-driven digital healthcare solutions, leveraging AI and predictive analytics to build connected, patient-centric ecosystems across MEA.<br><br><ul><li>About Us</li><li>Services</li><li>Products</li><li>Methodology</li><li>Blog</li><li>Careers</li><li>Contact Us<br><br></li></ul>Email<br><br>© 2024 NeoMatix. All Rights Reserved.<br><br><strong>Follow Us On<br><br></strong>TOP","Follow us
+
+Book a Consultation
+
+
+
+- Home
+- About Us
+- Services
+- Products
+- Methodology
+- Blog
+- Careers
+- Contact Us
+
+BI &amp; Data Analyst Senior Specialist
+
+
+
+- Home
+- Careers
+- BI &amp; Data Analyst Senior Specialist
+
+Jordan
+
+BI &amp; Data Analyst Senior Specialist
+
+Check out the full job description and requirements below to find the suitable job for your skills.
+
+Job brief
+
+We are seeking a highly skilled BI &amp; Data Analyst Senior Specialist to analyze complex data sets, generate actionable insights, and support data-driven decision-making. You will design and develop business intelligence reports, dashboards, and visualizations while collaborating with stakeholders to meet business goals. This role requires a strong understanding of data analytics, reporting tools, and business processes.
+
+What is the Role of a BI &amp; Data Analyst Sr. Specialist?
+
+A BI &amp; Data Analyst Senior Specialist is responsible for transforming raw data into meaningful insights to guide business strategies. They work closely with various teams to understand their data needs, design reports, create dashboards, and ensure data accuracy and integrity. This role bridges the gap between data and business goals, enabling informed decision-making.
+
+Responsibilities
+
+
+
+- Collect, analyze, and interpret complex data to generate actionable insights.
+- Develop and maintain dashboards, reports, and visualizations using BI tools (e.g., Power BI, Tableau).
+- Collaborate with stakeholders to understand business requirements and translate them into data solutions.
+- Ensure data accuracy, consistency, and integrity across systems and reports.
+- Identify trends, patterns, and opportunities for business growth and efficiency.
+- Develop predictive models and perform advanced analytics as needed.
+- Document processes, methodologies, and data models for transparency and scalability.
+- Stay updated on industry trends and best practices in business intelligence and analytics.
+- Provide training and support to team members on BI tools and data usage.
+
+Requirements
+
+
+
+- Proven experience as a BI Analyst, Data Analyst, or similar role.
+- Strong knowledge of BI tools (e.g., Power BI, Tableau, Qlik).
+- Proficiency in data querying languages (e.g., SQL).
+- Experience with data modeling, ETL processes, and data warehousing.
+- Understanding of statistical analysis and predictive modeling techniques.
+- Excellent analytical and problem-solving skills.
+- Strong communication skills to present findings to non-technical stakeholders.
+- Experience with programming languages for data analysis (e.g., Python, R) is a plus.
+- Bachelor’s degree in Data Science, Computer Science, Business Analytics, or a related field.
+
+Apply Now
+
+Position
+
+BI &amp; Data Analyst Senior Specialist
+
+Full Name as ID *0 / 50
+
+Email *
+
+Mobile *
+
+Upload CV *
+
+No file chosen
+
+NeoMatix specializes in delivering expert-driven digital healthcare solutions, leveraging AI and predictive analytics to build connected, patient-centric ecosystems across MEA.
+
+
+
+- About Us
+- Services
+- Products
+- Methodology
+- Blog
+- Careers
+- Contact Us
+
+Email
+
+© 2024 NeoMatix. All Rights Reserved.
+
+Follow Us On
+
+TOP","Full-time","4440625991","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/bi-data-analyst-senior-specialist-at-neomatix-4440625991?position=12&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=SbQ544m7zHcDaMFFWb%2FJHw%3D%3D","District 11, Mafraq, Jordan","2026-07-16","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","BI & Data Analyst Senior Specialist","SbQ544m7zHcDaMFFWb/JHw=="
+"175","","https://ae.linkedin.com/company/dori-app?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHnsCEZ2njFbw/company-logo_100_100/B4DZarL4H_HwAY-/0/1746628739929/dori_app_logo?e=2147483647&v=beta&t=WZjuZpShcuD4HfVvp-SXWbaePadyIdaxpAGQQjayjE0","DORI App","<p><strong>Exciting Opportunity for an AI Engineer!</strong></p><p><br></p><p><strong>About Us:</strong></p><p>DORI App is a smart appointment booking and business management platform designed to simplify how business owners manage their businesses and how customers book services.</p><p><br></p><p><strong>Job Description:</strong></p><p>Your mission is to is to develop and apply new AI features into our app using industry standard AI services to enable business owners manage their businesses more efficiently. You’ll own the end-to-end ML lifecycle, from ideation to production, and see your models used by thousands of business users every day.</p><p><br></p><p><strong>Responsibilities:</strong></p><ul><li>Building AI-powered applications using LLMs, agent-based systems, and machine learning models.</li><li>Lead the full AI lifecycle, from data preparation and model development to deployment and optimization of secure, scalable AI services.</li><li>Analyze large datasets to identify patterns, trends, and opportunities.</li><li>Collaborate with software engineers, product managers, and stakeholders to deliver AI-driven solutions.</li><li>Optimize model performance, accuracy, and scalability.</li><li>Monitor and maintain deployed AI systems.</li></ul><p><br></p><p><br></p><p><strong>Qualifications:</strong></p><ul><li>Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Engineering, or a related field (or equivalent experience).</li><li>1+ years of experience with machine learning, deep learning, and AI development.</li><li>Proficiency in common AI/ML libraries and frameworks.</li><li>Understanding of data structures, algorithms, and software engineering principles.</li><li>Experience working with databases and data processing tools.</li><li>Knowledge of model training, evaluation, and deployment practices.</li><li>Strong analytical and problem-solving skills.</li><li>Excellent communication and teamwork abilities.</li></ul><p><br></p><p><br></p><p><strong>What We Offer:</strong></p><ul><li>Competitive salary and benefits package.</li><li>Opportunities for professional growth and learning.</li><li>Collaborative and innovative work environment.</li><li>Access to cutting-edge AI technologies and tools.</li><li>Flexible working arrangements.</li></ul><p><br></p><p><br></p><p><strong>How to Apply:</strong></p><p>If you're ready to make an impact as an AI Engineer, apply through LinkedIn by submitting your updated CV.</p><p>#AIJobs #ComputerVision #AIEngineer #MachineLearning #DeepLearning #Hiring #TechCareers #AmmanJobs</p>","
+Exciting Opportunity for an AI Engineer!
+
+
+About Us:
+DORI App is a smart appointment booking and business management platform designed to simplify how business owners manage their businesses and how customers book services.
+
+
+Job Description:
+Your mission is to is to develop and apply new AI features into our app using industry standard AI services to enable business owners manage their businesses more efficiently. You’ll own the end-to-end ML lifecycle, from ideation to production, and see your models used by thousands of business users every day.
+
+
+Responsibilities:
+
+- Building AI-powered applications using LLMs, agent-based systems, and machine learning models.
+- Lead the full AI lifecycle, from data preparation and model development to deployment and optimization of secure, scalable AI services.
+- Analyze large datasets to identify patterns, trends, and opportunities.
+- Collaborate with software engineers, product managers, and stakeholders to deliver AI-driven solutions.
+- Optimize model performance, accuracy, and scalability.
+- Monitor and maintain deployed AI systems.
+
+
+
+
+Qualifications:
+
+- Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Engineering, or a related field (or equivalent experience).
+- 1+ years of experience with machine learning, deep learning, and AI development.
+- Proficiency in common AI/ML libraries and frameworks.
+- Understanding of data structures, algorithms, and software engineering principles.
+- Experience working with databases and data processing tools.
+- Knowledge of model training, evaluation, and deployment practices.
+- Strong analytical and problem-solving skills.
+- Excellent communication and teamwork abilities.
+
+
+
+
+What We Offer:
+
+- Competitive salary and benefits package.
+- Opportunities for professional growth and learning.
+- Collaborative and innovative work environment.
+- Access to cutting-edge AI technologies and tools.
+- Flexible working arrangements.
+
+
+
+
+How to Apply:
+If you're ready to make an impact as an AI Engineer, apply through LinkedIn by submitting your updated CV.
+#AIJobs #ComputerVision #AIEngineer #MachineLearning #DeepLearning #Hiring #TechCareers #AmmanJobs","Full-time","4448184475","Software Development","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/ai-engineer-at-dori-app-4448184475?position=14&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=4Ofwalc%2F6ofQXTUsa%2FlomQ%3D%3D","Amman, Jordan","2026-08-03","OAdP/1LBT6TglwGBOhe0Fg==","","Associate","AI Engineer","4Ofwalc/6ofQXTUsa/lomQ=="
+"25","","https://ae.linkedin.com/company/cfi-financial-group?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQEHBYe5yoOSqw/company-logo_100_100/B4DZqg87pOG8AQ-/0/1763636919338/cfi_financial_group_logo?e=2147483647&v=beta&t=dnZgJ4EtKY54qEOCdS-_2FROoB2OwFT528NZFOAHSho","CFI Financial Group","<p><strong>Who are we?</strong></p><p>CFI Financial Group is an award-winning trading provider, possessing more than 25 years of experience with multiple offices around the world including London, Larnaca, Beirut, Amman, Dubai, Kuwait, Port Louis, and others.</p><p>Check out more about <strong>CFI</strong> here.</p><p>CFI is hiring! Make your mark in the online trading industry.</p><p>Are you looking to pursue a career in finance? Do you want to work with a dynamic and growing team in the exciting world of online trading and investing? If you answered yes, then we have some amazing opportunities for you!</p><p><br></p><p><strong>Description:</strong></p><p>We are seeking a highly skilled DevOps Engineer with expertise in infrastructure monitoring, observability, and dashboard development. The ideal candidate will be responsible for designing, implementing, and maintaining robust monitoring systems that ensure the reliability, performance, and scalability of our infrastructure and applications.</p><p><br></p><p><strong>Key Responsibilities:</strong></p><p><br></p><p> Monitoring &amp; Observability</p><ul><li>Design, deploy, and manage monitoring solutions using tools such as Prometheus, Grafana, Datadog, ELK, Zabbix, or New Relic.</li><li>Develop custom dashboards and visualization panels to track system health, application performance, and service-level indicators (SLIs).</li><li>Implement alerting strategies to proactively detect and address system anomalies.</li><li>Work closely with Dev, QA, and Ops teams to ensure all critical services are properly instrumented and observable.</li></ul><p>Automation &amp; Infrastructure</p><ul><li>Automate monitoring and alerting configuration through Infrastructure-as-Code (IaC) tools (e.g., Terraform).</li><li>Integrate monitoring pipelines into CI/CD workflows to ensure continuous visibility during deployments.</li><li>Maintain and optimize monitoring infrastructure for performance and cost efficiency.</li></ul><p>Incident Response</p><ul><li>Support incident management processes by providing accurate telemetry and actionable insights.</li><li>Develop and document runbooks and playbooks to standardize issue resolution.</li><li>Participate in on-call rotations and post-incident reviews to improve observability coverage.</li></ul><p>Collaboration &amp; Continuous Improvement</p><ul><li>Work with developers to define metrics, logs, and traces for new services.</li><li>Continuously assess and improve monitoring frameworks to align with evolving business and technical needs.</li><li>Provide training and documentation for internal teams on using dashboards and interpreting metrics.</li></ul><p><br></p><p><strong>Requirements:</strong></p><ul><li>Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).</li><li>3+ years of experience in a DevOps, SRE, or infrastructure engineering role.</li><li>Proven experience with monitoring and visualization tools such as Grafana, Prometheus, Loki, ELK Stack, Datadog, or CloudWatch.</li><li>Strong understanding of Linux systems, networking fundamentals, and cloud environments (AWS).</li><li>Familiarity with containerization and orchestration technologies like Docker and Kubernetes.</li><li>Knowledge of logging, tracing, and metrics best practices within observability stacks.</li></ul><p><br></p><p><strong>Why join CFI?</strong></p><p>· We’re a fast-growing, multinational company</p><p>· Competitive salaries and benefits</p><p>· Work and learn with industry professions</p><p>· Supportive and collaborative environment</p><p>· Unlimited opportunities for growth and development</p><p></p>","
+Who are we?
+CFI Financial Group is an award-winning trading provider, possessing more than 25 years of experience with multiple offices around the world including London, Larnaca, Beirut, Amman, Dubai, Kuwait, Port Louis, and others.
+Check out more about CFI here.
+CFI is hiring! Make your mark in the online trading industry.
+Are you looking to pursue a career in finance? Do you want to work with a dynamic and growing team in the exciting world of online trading and investing? If you answered yes, then we have some amazing opportunities for you!
+
+
+Description:
+We are seeking a highly skilled DevOps Engineer with expertise in infrastructure monitoring, observability, and dashboard development. The ideal candidate will be responsible for designing, implementing, and maintaining robust monitoring systems that ensure the reliability, performance, and scalability of our infrastructure and applications.
+
+
+Key Responsibilities:
+
+
+ Monitoring &amp; Observability
+
+- Design, deploy, and manage monitoring solutions using tools such as Prometheus, Grafana, Datadog, ELK, Zabbix, or New Relic.
+- Develop custom dashboards and visualization panels to track system health, application performance, and service-level indicators (SLIs).
+- Implement alerting strategies to proactively detect and address system anomalies.
+- Work closely with Dev, QA, and Ops teams to ensure all critical services are properly instrumented and observable.
+Automation &amp; Infrastructure
+
+- Automate monitoring and alerting configuration through Infrastructure-as-Code (IaC) tools (e.g., Terraform).
+- Integrate monitoring pipelines into CI/CD workflows to ensure continuous visibility during deployments.
+- Maintain and optimize monitoring infrastructure for performance and cost efficiency.
+Incident Response
+
+- Support incident management processes by providing accurate telemetry and actionable insights.
+- Develop and document runbooks and playbooks to standardize issue resolution.
+- Participate in on-call rotations and post-incident reviews to improve observability coverage.
+Collaboration &amp; Continuous Improvement
+
+- Work with developers to define metrics, logs, and traces for new services.
+- Continuously assess and improve monitoring frameworks to align with evolving business and technical needs.
+- Provide training and documentation for internal teams on using dashboards and interpreting metrics.
+
+
+Requirements:
+
+- Bachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).
+- 3+ years of experience in a DevOps, SRE, or infrastructure engineering role.
+- Proven experience with monitoring and visualization tools such as Grafana, Prometheus, Loki, ELK Stack, Datadog, or CloudWatch.
+- Strong understanding of Linux systems, networking fundamentals, and cloud environments (AWS).
+- Familiarity with containerization and orchestration technologies like Docker and Kubernetes.
+- Knowledge of logging, tracing, and metrics best practices within observability stacks.
+
+
+Why join CFI?
+· We’re a fast-growing, multinational company
+· Competitive salaries and benefits
+· Work and learn with industry professions
+· Supportive and collaborative environment
+· Unlimited opportunities for growth and development
+","Full-time","4447907317","Financial Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/devops-engineer-at-cfi-financial-group-4447907317?position=11&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=1igOWlJqlECKVieITmWYBw%3D%3D","Amman, Jordan","2026-08-03","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","DevOps Engineer","1igOWlJqlECKVieITmWYBw=="
+"25","","https://fr.linkedin.com/company/devoteam?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQEloqEBLHUukg/company-logo_100_100/company-logo_100_100/0/1630631081923/devoteam_logo?e=2147483647&v=beta&t=LBqvR3TmYNjKTnvS5pVV6-Zixs9BEnKp9eUrqImnWUg","Devoteam","<strong>Tech for People Unlocks the Future<br><br></strong>At Devoteam, we believe that technology, combined with strong human values, can actively drive change for the better. Discover how Tech for People is shaping the future, creating a positive impact on individuals and the world around us.<br><br>With over 25 years of passion for technology and a presence in 18+ countries across EMEA and beyond, we are committed to leveraging innovation, expertise, and human-centric values to make a difference.<br><br><strong>Devoteam Culture &amp; Values:<br><br></strong>True innovation is born from a powerful culture, fused with meaningful values.<br><br><strong>Culture:<br><br></strong><ul><li>Fair and courageous Everyone is treated fairly – this fuels bravery. At Devoteam, we always make fair decisions. We listen and are willing to be challenged, taking courageous decisions as a result. We help our employees to progress at every step and congratulate those who deserve it. </li><li>Ambition and results Ambition is nurtured at every step – this drives results. We are ambitious entrepreneurs with a taste for performance, growth and celebrating success. Commitments are always kept as we seek to achieve profitable growth to create value and employment. We aim to bring as much value as possible to our clients, at every touchpoint. </li><li>Learning and innovating Curiosity and learning are at our core – this stimulates innovation. At Devoteam, we are curious. We learn and embrace innovation constantly to meet challenges and build partnerships of excellence. </li><li>Caring and sharing A caring attitude is infused into our culture – this encourages sharing. We believe in the power of teams, we promote support and collaboration. At Devoteam, we care about our teams and want to work in a positive, productive environment. We support the development of talent and careers, knowing that success is the result of collaboration. <br><br><br></li></ul><strong>Because alone, we go faster – but together, we go further.<br><br></strong><strong>Values:<br><br></strong><ul><li>Respect</li><li>Frankness</li><li>Passion<br><br><br></li></ul><strong>To know more about us, please visit: www.devoteam.com<br><br></strong><strong>Level:<br><br></strong>Mid-Senior level<br><br><strong>Business Unit: <br><br></strong>Google Cloud<br><br><strong>Join Devoteam and be part of a dynamic, innovative team driving technology solutions that make a real impact<br><br></strong><strong>Job Description<br><br></strong>The Database Administrator is responsible for designing, implementing, migrating, securing, and optimizing databases in cloud environments. The role ensures high availability, performance, and security of database platforms supporting cloud-native and modernized applications.<br><br>The Cloud DBA works closely with Cloud Architects, DevOps engineers, and application teams to ensure database solutions align with cloud best practices, scalability requirements, and operational standards.<br><br><strong>Roles and responsibilities:<br><br></strong><ul><li>Lead the design, configuration, and optimization of managed cloud databases (e.g., Cloud SQL, Amazon RDS, Azure SQL) as well as traditional RDBMS in Cloud Environment with a primary focus on Microsoft SQL Server, as well as other platforms like Oracle, MySQL, and/or PostgreSQL. </li><li>Architect and implement DB clustering, multi-region failover, and high availability (HA) / disaster recovery (DR) strategies. </li><li>Support database migration and modernization initiatives from on-premise to cloud platforms</li><li>Execute heterogeneous DB migrations utilizing native and third-party cloud migration tools. </li><li>Perform schema migration and refactoring of legacy databases to ensure cloud-native compatibility and optimized storage performance. </li><li>Collaborate with development, DevOps, and infrastructure teams to support database architecture, scalability, and integration in cloud or hybrid environments</li><li>cloud environments. </li><li>Manage cloud-native backup and recovery procedures, ensuring data protection and minimal downtime. </li><li>Enforce database governance, security hardening, access control, encryption, and auditing. </li><li>Support presales, readiness assessments, and architectural discussions by providing expert input on database modernization strategies. <br><br><br></li></ul><strong>Qualifications<br><br></strong><ul><li>Bachelor’s degree in Computer Science, Information Technology, or related field</li><li>4+ years of hands-on experience as a Database Administrator, with increasing levels of responsibility</li><li>Expert-level knowledge of Microsoft SQL Server, along with a strong understanding of at least one other major RDBMS platform (e.g., Oracle, PostgreSQL, MySQL). </li><li>Proven experience with backup and recovery, HA/DR design, and replication strategies</li><li>In-depth understanding of database security, access control, and compliance best practices. </li><li>Ability to handle complex database environments with multiple integrations and high transaction volume. </li><li>Excellent communication and leadership skills with a proven ability to mentor and lead technical teams<br><br><br></li></ul><strong>Preferred Qualifications:<br><br></strong><ul><li>Certifications in AWS, Azure, or GCP database services, as well as Microsoft database services. </li><li>Experience with cloud-native databases and managed services such as Amazon RDS, Azure SQL Database, or Google Cloud SQL</li><li>Familiarity with NoSQL and distributed databases (e.g., MongoDB, Cassandra, Redis)</li><li>Experience working in DevOps or SRE environments, integrating databases into CI/CD pipelines</li><li>Scripting or automation experience in Python, PowerShell, Shell, or similar</li><li>Familiarity with infrastructure-as-code tools like Terraform, especially for deploying and managing cloud database services</li><li>Experience with Kubernetes-based deployments for containerized databases</li><li>Knowledge of data privacy regulations and compliance frameworks (GDPR, HIPAA, ..)</li><li>Knowledge of local and international compliance and regulatory frameworks (NCA, SAMA, ISO 27001)</li></ul>","Tech for People Unlocks the Future
+
+At Devoteam, we believe that technology, combined with strong human values, can actively drive change for the better. Discover how Tech for People is shaping the future, creating a positive impact on individuals and the world around us.
+
+With over 25 years of passion for technology and a presence in 18+ countries across EMEA and beyond, we are committed to leveraging innovation, expertise, and human-centric values to make a difference.
+
+Devoteam Culture &amp; Values:
+
+True innovation is born from a powerful culture, fused with meaningful values.
+
+Culture:
+
+
+
+- Fair and courageous Everyone is treated fairly – this fuels bravery. At Devoteam, we always make fair decisions. We listen and are willing to be challenged, taking courageous decisions as a result. We help our employees to progress at every step and congratulate those who deserve it. 
+- Ambition and results Ambition is nurtured at every step – this drives results. We are ambitious entrepreneurs with a taste for performance, growth and celebrating success. Commitments are always kept as we seek to achieve profitable growth to create value and employment. We aim to bring as much value as possible to our clients, at every touchpoint. 
+- Learning and innovating Curiosity and learning are at our core – this stimulates innovation. At Devoteam, we are curious. We learn and embrace innovation constantly to meet challenges and build partnerships of excellence. 
+- Caring and sharing A caring attitude is infused into our culture – this encourages sharing. We believe in the power of teams, we promote support and collaboration. At Devoteam, we care about our teams and want to work in a positive, productive environment. We support the development of talent and careers, knowing that success is the result of collaboration. 
+
+
+Because alone, we go faster – but together, we go further.
+
+Values:
+
+
+
+- Respect
+- Frankness
+- Passion
+
+
+To know more about us, please visit: www.devoteam.com
+
+Level:
+
+Mid-Senior level
+
+Business Unit: 
+
+Google Cloud
+
+Join Devoteam and be part of a dynamic, innovative team driving technology solutions that make a real impact
+
+Job Description
+
+The Database Administrator is responsible for designing, implementing, migrating, securing, and optimizing databases in cloud environments. The role ensures high availability, performance, and security of database platforms supporting cloud-native and modernized applications.
+
+The Cloud DBA works closely with Cloud Architects, DevOps engineers, and application teams to ensure database solutions align with cloud best practices, scalability requirements, and operational standards.
+
+Roles and responsibilities:
+
+
+
+- Lead the design, configuration, and optimization of managed cloud databases (e.g., Cloud SQL, Amazon RDS, Azure SQL) as well as traditional RDBMS in Cloud Environment with a primary focus on Microsoft SQL Server, as well as other platforms like Oracle, MySQL, and/or PostgreSQL. 
+- Architect and implement DB clustering, multi-region failover, and high availability (HA) / disaster recovery (DR) strategies. 
+- Support database migration and modernization initiatives from on-premise to cloud platforms
+- Execute heterogeneous DB migrations utilizing native and third-party cloud migration tools. 
+- Perform schema migration and refactoring of legacy databases to ensure cloud-native compatibility and optimized storage performance. 
+- Collaborate with development, DevOps, and infrastructure teams to support database architecture, scalability, and integration in cloud or hybrid environments
+- cloud environments. 
+- Manage cloud-native backup and recovery procedures, ensuring data protection and minimal downtime. 
+- Enforce database governance, security hardening, access control, encryption, and auditing. 
+- Support presales, readiness assessments, and architectural discussions by providing expert input on database modernization strategies. 
+
+
+Qualifications
+
+
+
+- Bachelor’s degree in Computer Science, Information Technology, or related field
+- 4+ years of hands-on experience as a Database Administrator, with increasing levels of responsibility
+- Expert-level knowledge of Microsoft SQL Server, along with a strong understanding of at least one other major RDBMS platform (e.g., Oracle, PostgreSQL, MySQL). 
+- Proven experience with backup and recovery, HA/DR design, and replication strategies
+- In-depth understanding of database security, access control, and compliance best practices. 
+- Ability to handle complex database environments with multiple integrations and high transaction volume. 
+- Excellent communication and leadership skills with a proven ability to mentor and lead technical teams
+
+
+Preferred Qualifications:
+
+
+
+- Certifications in AWS, Azure, or GCP database services, as well as Microsoft database services. 
+- Experience with cloud-native databases and managed services such as Amazon RDS, Azure SQL Database, or Google Cloud SQL
+- Familiarity with NoSQL and distributed databases (e.g., MongoDB, Cassandra, Redis)
+- Experience working in DevOps or SRE environments, integrating databases into CI/CD pipelines
+- Scripting or automation experience in Python, PowerShell, Shell, or similar
+- Familiarity with infrastructure-as-code tools like Terraform, especially for deploying and managing cloud database services
+- Experience with Kubernetes-based deployments for containerized databases
+- Knowledge of data privacy regulations and compliance frameworks (GDPR, HIPAA, ..)
+- Knowledge of local and international compliance and regulatory frameworks (NCA, SAMA, ISO 27001)","Full-time","4379859197","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Consulting",,,,,"https://jo.linkedin.com/jobs/view/database-administrator-cloud-dba-at-devoteam-4379859197?position=10&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=Qxxo%2BTLQNKTi7yy5mjisYw%3D%3D","Amman, Amman, Jordan","2026-08-02","OAdP/1LBT6TglwGBOhe0Fg==","","Associate","Database Administrator (Cloud DBA)","Qxxo+TLQNKTi7yy5mjisYw=="
+"200","","https://www.linkedin.com/company/deloitte?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQGNtpblgQpJoQ/company-logo_100_100/company-logo_100_100/0/1662120928214/deloitte_logo?e=2147483647&v=beta&t=OSF8M5LreT0Sf2F-JcNk6XMT0ArCuPfDmRR-knCC4HY","Deloitte","<strong>About Deloitte:</strong> When you work for us, you commit to a career at one of the largest and most prestigious professional services firms in the world. We have received numerous awards over the last few years, including Best Employer in the Middle East, and Best Consulting Firm, and the Middle East Training &amp; Development Excellence Award.<br><br><strong>Our Purpose<br><br></strong>Deloitte makes an impact that matters. Every day we challenge ourselves to do what matters most—for clients, for our people, and for society. We serve clients distinctively, bringing innovative insights, solving complex challenges and unlocking sustainable growth. We inspire our talented professionals to deliver outstanding value to clients, providing an exceptional career experience and an inclusive and collaborative culture. We contribute to society, building confidence and trust in the markets, upholding the integrity of organizations and supporting our communities.<br><br><strong>Our shared values guide the way we behave to make a positive, enduring impact:<br><br></strong><ul><li> Lead the way</li><li> Serve with integrity</li><li> Take care of each other</li><li> Foster inclusion</li><li> Collaborate for measurable impact<br><br></li></ul><strong>Technical Capabilities<br><br></strong><ul><li> Proven detailed knowledge of at least one industry standard for data management such as DAMA, DCAM, CDMP, CMMI’s DMM or NDMO.</li><li> Hands-on experience in designing at least 3 data management capabilities such as data governance, metadata management, data quality management, reference &amp; master data management, data architecture or open data.</li><li> Hands-on proven experience in developing key data management artefacts such as data governance operating models, data policies, data standards, data processes, data catalogues, business glossaries, data dictionaries or data models tailored to clients’ specific requirements.</li><li> Hands-on proven experience in implementing key data artefacts on at least one of the leading data management tools and Platforms such as Informatica, Oracle, IBM, or any other cloud hyperscaler (AWS, Azure, etc.)</li><li> Ability to collaborate with architects, data scientists, data engineers, and business stakeholders to understand requirements and translate them into technical solutions.<br><br></li></ul><strong>Functional Capabilities<br><br></strong><ul><li> Strong analytical skills with the ability to interpret data analysis results and convert them into insightful client value.</li><li> Creative problem solver who has the ability to be innovative when solving complex problems and can inspire others.</li><li> Produce a high-quality work product and collaborate with others to deliver a superior client experience.</li><li> Understand how business functions operate and how sector trends impact a client’s business</li><li> Identifies opportunities to improve the efficiency and effectiveness of key processes within a business function.</li><li> Maintain composure through conflict and sensitive situations, escalating issues to engagement/account leadership when appropriate<br><br></li></ul><strong>Leadership Capabilities<br><br></strong><ul><li> Identifies and embraces our purpose and values and puts these into practice in their professional life</li><li> Develops self by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador</li><li> Seeks opportunities to challenge self; teams with others across businesses and borders to deliver and takes accountability for own and team results</li><li> Builds relationships and communicates effectively in order to positively influence peers and other stakeholders</li><li> Understands objectives for clients and Deloitte, aligns own work to objectives and sets personal priorities</li><li> Excellent communication and people skills, with a strong emphasis on team working</li><li> Strong administrative and numeracy skills and ability to analyze complex data with good attention to details<br><br></li></ul><strong>Required Qualifications<br><br></strong><ul><li> Undergraduate or Postgraduate Degree in Computer Science, Mathematics, or other Science Major</li><li> 3-6 years of hands-on experience in designing at least 3 data management capabilities such as data governance, metadata management, data quality management, reference &amp; master data management, data architecture or open data.</li><li> Good command of written and spoken English</li><li> Ability to handle multiple task and responsibilities in a deadline-oriented environment and flexible work hours</li><li> Willingness to travel across GCC region (50-75% of time)</li><li> Experienced in Data Governance and Data Management</li><li> Experienced in the development of Data Governance Policies, Processes &amp; Operating Model (Preferred)</li><li> Knowledgeable of DAMA and NDMO framework</li><li> Experience in Data Management Implementation: e.g. Data Quality, Data Engineering (Preferred)<br><br></li></ul><strong>Additional Preferred Qualifications<br><br></strong><ul><li> Experience in Leading Consulting Firms or in Global System Integrators is a plus.</li><li> Arabic language is a plus.</li><li> Professional Certification in DAMA, DCAM, CDMP or CMMI’s DMM is a plus</li><li> Data Engineering design experience is a plus i.e. designing data engineering pipelines, ETL frameworks, physical data models (dimensional and relational), data pipeline orchestration and other data engineering related activities as per technical capabilities on the previous section.</li></ul>","About Deloitte: When you work for us, you commit to a career at one of the largest and most prestigious professional services firms in the world. We have received numerous awards over the last few years, including Best Employer in the Middle East, and Best Consulting Firm, and the Middle East Training &amp; Development Excellence Award.
+
+Our Purpose
+
+Deloitte makes an impact that matters. Every day we challenge ourselves to do what matters most—for clients, for our people, and for society. We serve clients distinctively, bringing innovative insights, solving complex challenges and unlocking sustainable growth. We inspire our talented professionals to deliver outstanding value to clients, providing an exceptional career experience and an inclusive and collaborative culture. We contribute to society, building confidence and trust in the markets, upholding the integrity of organizations and supporting our communities.
+
+Our shared values guide the way we behave to make a positive, enduring impact:
+
+
+
+-  Lead the way
+-  Serve with integrity
+-  Take care of each other
+-  Foster inclusion
+-  Collaborate for measurable impact
+
+Technical Capabilities
+
+
+
+-  Proven detailed knowledge of at least one industry standard for data management such as DAMA, DCAM, CDMP, CMMI’s DMM or NDMO.
+-  Hands-on experience in designing at least 3 data management capabilities such as data governance, metadata management, data quality management, reference &amp; master data management, data architecture or open data.
+-  Hands-on proven experience in developing key data management artefacts such as data governance operating models, data policies, data standards, data processes, data catalogues, business glossaries, data dictionaries or data models tailored to clients’ specific requirements.
+-  Hands-on proven experience in implementing key data artefacts on at least one of the leading data management tools and Platforms such as Informatica, Oracle, IBM, or any other cloud hyperscaler (AWS, Azure, etc.)
+-  Ability to collaborate with architects, data scientists, data engineers, and business stakeholders to understand requirements and translate them into technical solutions.
+
+Functional Capabilities
+
+
+
+-  Strong analytical skills with the ability to interpret data analysis results and convert them into insightful client value.
+-  Creative problem solver who has the ability to be innovative when solving complex problems and can inspire others.
+-  Produce a high-quality work product and collaborate with others to deliver a superior client experience.
+-  Understand how business functions operate and how sector trends impact a client’s business
+-  Identifies opportunities to improve the efficiency and effectiveness of key processes within a business function.
+-  Maintain composure through conflict and sensitive situations, escalating issues to engagement/account leadership when appropriate
+
+Leadership Capabilities
+
+
+
+-  Identifies and embraces our purpose and values and puts these into practice in their professional life
+-  Develops self by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador
+-  Seeks opportunities to challenge self; teams with others across businesses and borders to deliver and takes accountability for own and team results
+-  Builds relationships and communicates effectively in order to positively influence peers and other stakeholders
+-  Understands objectives for clients and Deloitte, aligns own work to objectives and sets personal priorities
+-  Excellent communication and people skills, with a strong emphasis on team working
+-  Strong administrative and numeracy skills and ability to analyze complex data with good attention to details
+
+Required Qualifications
+
+
+
+-  Undergraduate or Postgraduate Degree in Computer Science, Mathematics, or other Science Major
+-  3-6 years of hands-on experience in designing at least 3 data management capabilities such as data governance, metadata management, data quality management, reference &amp; master data management, data architecture or open data.
+-  Good command of written and spoken English
+-  Ability to handle multiple task and responsibilities in a deadline-oriented environment and flexible work hours
+-  Willingness to travel across GCC region (50-75% of time)
+-  Experienced in Data Governance and Data Management
+-  Experienced in the development of Data Governance Policies, Processes &amp; Operating Model (Preferred)
+-  Knowledgeable of DAMA and NDMO framework
+-  Experience in Data Management Implementation: e.g. Data Quality, Data Engineering (Preferred)
+
+Additional Preferred Qualifications
+
+
+
+-  Experience in Leading Consulting Firms or in Global System Integrators is a plus.
+-  Arabic language is a plus.
+-  Professional Certification in DAMA, DCAM, CDMP or CMMI’s DMM is a plus
+-  Data Engineering design experience is a plus i.e. designing data engineering pipelines, ETL frameworks, physical data models (dimensional and relational), data pipeline orchestration and other data engineering related activities as per technical capabilities on the previous section.","Full-time","4429021922","Business Consulting and Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/ai-data-data-management-consultant-senior-consultant-at-deloitte-4429021922?position=9&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=J0ZFYePnhk%2B00jriyFl6jw%3D%3D","Amman, Amman, Jordan","2026-08-01","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","AI & Data | Data Management | Consultant/Senior Consultant","J0ZFYePnhk+00jriyFl6jw=="
+"200","","https://uk.linkedin.com/company/ernstandyoung?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C510BAQGpRhkpxp5A9A/company-logo_100_100/company-logo_100_100/0/1630570672166/ernstandyoung_logo?e=2147483647&v=beta&t=b0upZAfAhCLoq3ru166xwEzp681OHwS_p2jRguRs5Fo","EY","We are the AI Hub delivering advisory services focused on data architecture and data-driven transformation.<br><br>We work closely with client and internal stakeholders, including cybersecurity and data protection teams, data analysts, and data scientists to ensure use cases have a solid foundation and deliverables meet expectations.<br><br>We support organizations in designing and delivering next-generation data platforms to accelerate analytics, decision-making, and innovation. Our work typically includes assessing architecture maturity, defining target-state data platform blueprints, and building pragmatic roadmaps that cover governance, protection, migration, and cloud enablement. We deliver in a consulting environment that requires strong stakeholder management, delivery discipline, compliance with regulatory requirements, and coordination across service lines when integrated delivery is needed.<br><br>Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.<br><br><strong>The opportunity<br><br></strong>This role sits within our AI Hub and focuses on data architecture advisory. You will help clients design and deliver modern data platforms that enable data-driven transformation.<br><br>You will assess current-state architecture, identify gaps and strategic goals, and define a clear improvement roadmap across topics such as data governance, data protection, data migration, and cloud journey.<br><br><strong>Your Key Responsibilities<br><br></strong>You will manage up to two projects in parallel, working closely with senior business leaders (Directors and Partners) to ensure delivery quality, manage risk, and meet client expectations on outcomes and timelines.<br><br>In this fast-moving space, you are also expected to contribute to business development by identifying opportunities and helping grow our work in the market.<br><br><strong>Skills And Attributes For Success<br><br></strong><ul><li>Define and evolve end-to-end data architecture blueprints and target-state roadmaps aligned to business goals </li><li>Design modern data platforms (data lake, data warehouse, lakehouse patterns) and guide technology choices across cloud and big data ecosystems </li><li>Build and govern scalable ingestion and integration approaches (batch and streaming), including event-driven architecture awareness </li><li>Strong proficiency in SQL and working knowledge of NoSQL concepts and patterns </li><li>Experience working with Hive in big data environments </li><li>Hands-on familiarity with ETL/ELT design and delivery, including Informatica-based implementations </li><li>Establish and apply data management frameworks, including metadata management and end-to-end data lineage from source to consumption </li><li>Apply data governance and data protection principles, partnering with cybersecurity and data protection teams to embed privacy and security into platform design </li><li>Identify, assess, and manage data risks (data quality, access controls, retention, regulatory/compliance considerations) with a cautious, risk-aware approach </li><li>Awareness of modern architecture approaches such as data fabric and data mesh, and when federated models make sense </li><li>Lead delivery across project lifecycle phases (requirements definition, business re-engineering, application mapping), supervising teams and managing competing priorities </li><li>Ensure timely delivery and alignment with regulatory requirements while monitoring engagement performance against budget </li><li>Contribute to business development by identifying opportunities, shaping client conversations, and supporting growth in the market </li><li>Communicate effectively with technical and non-technical stakeholders and work across service lines to deliver integrated outcomes </li><li>Willingness to travel on short notice when required <br><br></li></ul><strong>To qualify for the role you must have<br><br></strong><ul><li>Bachelor’s degree and approximately 7+ years of related work experience </li><li>Data Architecture certifications are required and are a key differentiation factor in candidate selection </li><li>Demonstrated work experience of at least 5+ years in a global consulting firm handling a team of at least 4 people </li><li>Hands-on experience on big data and platforms such as Cloudera, Informatica, Databricks, and on cloud platforms such as Azure or AWS </li><li>Demonstrated ability to manage and supervise teams through all phases of the project lifecycle, including requirements definition, business re-engineering, and application mapping </li><li>Industry expertise in one or two domains: Government, Healthcare, Financial Services, Retail, Telecom </li><li>Flexibility and willingness to travel on short notice, as necessary <br><br></li></ul><strong>Ideally you’ll also have<br><br></strong><ul><li>Track record with a leading consulting firm </li><li>Proficiency in Arabic </li><li>Microsoft Certified: Azure Data Engineer Associate (or equivalent Azure data certification) </li><li>AWS certification relevant to data platforms (for example, AWS listed as a commonly requested certification for senior data architect profiles) </li><li>CDMP (Certified Data Management Professional) </li><li>TOGAF (architecture certification) </li><li>CISSP (security certification, useful for data security and risk-heavy programs) <br><br></li></ul><strong>What We Look For<br><br></strong>We are interested in entrepreneurs who have the confidence to develop and promote a brand new strategic vision both internally and externally. You will be business savvy with a passion for innovation as well as the motivation to create your own EY journey.<br><br><strong>What we offer<br><br></strong>We offer a competitive compensation package where you’ll be rewarded based on performance and recognized for the value you bring to our business. Plus, we offer:<br><br><ul><li>Continuous learning: You’ll develop the mindset and skills to navigate whatever comes next.</li><li>Success as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.</li><li>Transformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.</li><li>Diverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.<br><br></li></ul><strong>If you can demonstrate that you meet the criteria above, please contact us as soon as possible. <br><br></strong><strong>The Exceptional EY Experience. It’s Yours To Build.<br><br></strong><strong>EY | Building a better working world <br><br></strong>EY exists to build a better working world, helping to create long-term value for clients, people and society and build trust in the capital markets.<br><br>Enabled by data and technology, diverse EY teams in over 150 countries provide trust through assurance and help clients grow, transform and operate.<br><br>Working across assurance, consulting, law, strategy, tax and transactions, EY teams ask better questions to find new answers for the complex issues facing our world today.","We are the AI Hub delivering advisory services focused on data architecture and data-driven transformation.
+
+We work closely with client and internal stakeholders, including cybersecurity and data protection teams, data analysts, and data scientists to ensure use cases have a solid foundation and deliverables meet expectations.
+
+We support organizations in designing and delivering next-generation data platforms to accelerate analytics, decision-making, and innovation. Our work typically includes assessing architecture maturity, defining target-state data platform blueprints, and building pragmatic roadmaps that cover governance, protection, migration, and cloud enablement. We deliver in a consulting environment that requires strong stakeholder management, delivery discipline, compliance with regulatory requirements, and coordination across service lines when integrated delivery is needed.
+
+Sound interesting? Well this is just the beginning. Because whenever you join, however long you stay, the exceptional EY experience lasts a lifetime.
+
+The opportunity
+
+This role sits within our AI Hub and focuses on data architecture advisory. You will help clients design and deliver modern data platforms that enable data-driven transformation.
+
+You will assess current-state architecture, identify gaps and strategic goals, and define a clear improvement roadmap across topics such as data governance, data protection, data migration, and cloud journey.
+
+Your Key Responsibilities
+
+You will manage up to two projects in parallel, working closely with senior business leaders (Directors and Partners) to ensure delivery quality, manage risk, and meet client expectations on outcomes and timelines.
+
+In this fast-moving space, you are also expected to contribute to business development by identifying opportunities and helping grow our work in the market.
+
+Skills And Attributes For Success
+
+
+
+- Define and evolve end-to-end data architecture blueprints and target-state roadmaps aligned to business goals 
+- Design modern data platforms (data lake, data warehouse, lakehouse patterns) and guide technology choices across cloud and big data ecosystems 
+- Build and govern scalable ingestion and integration approaches (batch and streaming), including event-driven architecture awareness 
+- Strong proficiency in SQL and working knowledge of NoSQL concepts and patterns 
+- Experience working with Hive in big data environments 
+- Hands-on familiarity with ETL/ELT design and delivery, including Informatica-based implementations 
+- Establish and apply data management frameworks, including metadata management and end-to-end data lineage from source to consumption 
+- Apply data governance and data protection principles, partnering with cybersecurity and data protection teams to embed privacy and security into platform design 
+- Identify, assess, and manage data risks (data quality, access controls, retention, regulatory/compliance considerations) with a cautious, risk-aware approach 
+- Awareness of modern architecture approaches such as data fabric and data mesh, and when federated models make sense 
+- Lead delivery across project lifecycle phases (requirements definition, business re-engineering, application mapping), supervising teams and managing competing priorities 
+- Ensure timely delivery and alignment with regulatory requirements while monitoring engagement performance against budget 
+- Contribute to business development by identifying opportunities, shaping client conversations, and supporting growth in the market 
+- Communicate effectively with technical and non-technical stakeholders and work across service lines to deliver integrated outcomes 
+- Willingness to travel on short notice when required 
+
+To qualify for the role you must have
+
+
+
+- Bachelor’s degree and approximately 7+ years of related work experience 
+- Data Architecture certifications are required and are a key differentiation factor in candidate selection 
+- Demonstrated work experience of at least 5+ years in a global consulting firm handling a team of at least 4 people 
+- Hands-on experience on big data and platforms such as Cloudera, Informatica, Databricks, and on cloud platforms such as Azure or AWS 
+- Demonstrated ability to manage and supervise teams through all phases of the project lifecycle, including requirements definition, business re-engineering, and application mapping 
+- Industry expertise in one or two domains: Government, Healthcare, Financial Services, Retail, Telecom 
+- Flexibility and willingness to travel on short notice, as necessary 
+
+Ideally you’ll also have
+
+
+
+- Track record with a leading consulting firm 
+- Proficiency in Arabic 
+- Microsoft Certified: Azure Data Engineer Associate (or equivalent Azure data certification) 
+- AWS certification relevant to data platforms (for example, AWS listed as a commonly requested certification for senior data architect profiles) 
+- CDMP (Certified Data Management Professional) 
+- TOGAF (architecture certification) 
+- CISSP (security certification, useful for data security and risk-heavy programs) 
+
+What We Look For
+
+We are interested in entrepreneurs who have the confidence to develop and promote a brand new strategic vision both internally and externally. You will be business savvy with a passion for innovation as well as the motivation to create your own EY journey.
+
+What we offer
+
+We offer a competitive compensation package where you’ll be rewarded based on performance and recognized for the value you bring to our business. Plus, we offer:
+
+
+
+- Continuous learning: You’ll develop the mindset and skills to navigate whatever comes next.
+- Success as defined by you: We’ll provide the tools and flexibility, so you can make a meaningful impact, your way.
+- Transformative leadership: We’ll give you the insights, coaching and confidence to be the leader the world needs.
+- Diverse and inclusive culture: You’ll be embraced for who you are and empowered to use your voice to help others find theirs.
+
+If you can demonstrate that you meet the criteria above, please contact us as soon as possible. 
+
+The Exceptional EY Experience. It’s Yours To Build.
+
+EY | Building a better working world 
+
+EY exists to build a better working world, helping to create long-term value for clients, people and society and build trust in the capital markets.
+
+Enabled by data and technology, diverse EY teams in over 150 countries provide trust through assurance and help clients grow, transform and operate.
+
+Working across assurance, consulting, law, strategy, tax and transactions, EY teams ask better questions to find new answers for the complex issues facing our world today.","Full-time","4411330355","Professional Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Engineering and Information Technology",,,,,"https://jo.linkedin.com/jobs/view/data-architect-data-engineer-ai-hub-amman-at-ey-4411330355?position=7&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=yD72w3lnYQacWYTfZGUg8Q%3D%3D","Amman, Amman, Jordan","2026-08-01","OAdP/1LBT6TglwGBOhe0Fg==","","Mid-Senior level","Data Architect / Data Engineer (AI Hub) - Amman","yD72w3lnYQacWYTfZGUg8Q=="
+"111","","https://jo.linkedin.com/company/arab-bank?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQGvceTAfbeS-w/company-logo_100_100/B4DZpIimjMGkAQ-/0/1762153626982/arab_bank_logo?e=2147483647&v=beta&t=-BXTCyJgDNgKXyU7JvBFkoDyI5zB1ZKngJ_9wmYmrns","Arab Bank","<p>We are Looking for Data Operations Specialist, who will be responsible for designing, developing, and implementing business use cases in to data sets. </p><p>This role involves overseeing the development of ETL flows using SSIS (SQL Server Integration Services), Informatica, Pyspark tools, and fostering a data-driven culture across the bank. </p><p><br></p><p><strong>Main Duties &amp; Responsibilities:</strong></p><p><br></p><ul><li>Able to work in production environment and monitoring the flows.</li><li>Ability to work independently and as part of a team.</li><li>Prefers to have experience in working with banking domain.</li><li>Flexible to work with production support team.</li><li>Ability to work independently and as part of a team.</li><li>Able to enhance the etl flows based on the business requirement.</li><li>Resolve the issue faced on the production environment with in SLA’S.</li></ul><p><br></p><p><strong>Qualifications</strong></p><p><br></p><p><strong>Experience: </strong></p><p><br></p><ul><li>Minimum 3+ years of experience in data integration and ETL tools, DW concepts.</li><li>At least 3+ years of hands-on experience with big data ecosystem.</li><li>Proven experience designing and implementing business use cases into data sets &amp; models.</li><li>Strong background in shell scripting, SQL and PySpark.</li></ul><p><br></p><p><strong>Education, Skillsets &amp; Qualifications:</strong></p><p><br></p><ul><li>Bachelor's degree in computer science or equivalent.</li><li>Experience with ETL tools like SSIS, informatica or equivalent.</li><li>Deep knowledge of data warehousing concepts.</li><li>Exposure to big data components HDFS, HIVE, Impala, yarn is essential.</li><li>Knowledge of relational and NoSQL databases, data modelling, and database design .</li><li>Added advantage for python and pyspark.</li><li>Experience with Informatica Data Quality will be Plus.</li><li>Excellent problem-solving and analytical skills.</li><li>Strong communication and collaboration skills.</li><li>Ability to work independently and as part of a team.</li><li>Added advantage to have knowledge in go any where and sftp tools.</li></ul><p></p>","
+We are Looking for Data Operations Specialist, who will be responsible for designing, developing, and implementing business use cases in to data sets. 
+This role involves overseeing the development of ETL flows using SSIS (SQL Server Integration Services), Informatica, Pyspark tools, and fostering a data-driven culture across the bank. 
+
+
+Main Duties &amp; Responsibilities:
+
+
+
+- Able to work in production environment and monitoring the flows.
+- Ability to work independently and as part of a team.
+- Prefers to have experience in working with banking domain.
+- Flexible to work with production support team.
+- Ability to work independently and as part of a team.
+- Able to enhance the etl flows based on the business requirement.
+- Resolve the issue faced on the production environment with in SLA’S.
+
+
+Qualifications
+
+
+Experience: 
+
+
+
+- Minimum 3+ years of experience in data integration and ETL tools, DW concepts.
+- At least 3+ years of hands-on experience with big data ecosystem.
+- Proven experience designing and implementing business use cases into data sets &amp; models.
+- Strong background in shell scripting, SQL and PySpark.
+
+
+Education, Skillsets &amp; Qualifications:
+
+
+
+- Bachelor's degree in computer science or equivalent.
+- Experience with ETL tools like SSIS, informatica or equivalent.
+- Deep knowledge of data warehousing concepts.
+- Exposure to big data components HDFS, HIVE, Impala, yarn is essential.
+- Knowledge of relational and NoSQL databases, data modelling, and database design .
+- Added advantage for python and pyspark.
+- Experience with Informatica Data Quality will be Plus.
+- Excellent problem-solving and analytical skills.
+- Strong communication and collaboration skills.
+- Ability to work independently and as part of a team.
+- Added advantage to have knowledge in go any where and sftp tools.
+","Full-time","4445840311","Banking and IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/data-operations-specialist-at-arab-bank-4445840311?position=5&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=nU5FyHQU1jjblrxdDLvn8g%3D%3D","Amman, Jordan","2026-08-02","OAdP/1LBT6TglwGBOhe0Fg==","","Mid-Senior level","Data Operations Specialist","nU5FyHQU1jjblrxdDLvn8g=="
+"200","","https://www.linkedin.com/company/deloitte?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C560BAQGNtpblgQpJoQ/company-logo_100_100/company-logo_100_100/0/1662120928214/deloitte_logo?e=2147483647&v=beta&t=OSF8M5LreT0Sf2F-JcNk6XMT0ArCuPfDmRR-knCC4HY","Deloitte","<strong>AI &amp; Data | </strong><strong> AI Insights and engagement</strong><strong> | Consultant / Senior Consultant<br><br></strong>Looking for a rewarding career? Take a closer look at Deloitte &amp; Touche. When you work for us, you commit to a career at one of the largest and most prestigious professional services firms in the world. We have received numerous awards over the last few years, including Best Employer in the Middle East, and Best Consulting Firm, and the Middle East Training &amp; Development Excellence Award.<br><br><strong>Our Purpose<br><br></strong>Deloitte makes an impact that matters. Every day we challenge ourselves to do what matters most—for clients, for our people, and for society. We serve clients distinctively, bringing innovative insights, solving complex challenges, and unlocking sustainable growth. We inspire our talented professionals to deliver outstanding value to clients, providing an exceptional career experience and an inclusive and collaborative culture. We contribute to society, building confidence and trust in the markets, upholding the integrity of organizations, and supporting our communities.<br><br>Our shared values guide the way we behave to make a positive, enduring impact:<br><br><ul><li> Integrity</li><li> Outstanding value to markets and clients</li><li> Commitment to each other</li><li> Strength from cultural diversity<br><br></li></ul><strong>Overview<br><br></strong>During your tenure as a Consultant/ Senior Consultant in the AI &amp; Data team, you will demonstrate and develop your capabilities in the following areas:<br><br><strong>Technical Capabilities<br><br></strong><ul><li>Proficiency in programming languages such as SAS, Python, R, or Scala for data manipulation, analysis, and model development. </li><li>Extensive knowledge of statistical analysis and mathematical modeling techniques.</li><li>Hands-on experience with machine learning frameworks and libraries, such as TensorFlow, scikit-learn, or PyTorch.</li><li>Strong SQL skills for data querying and database management.</li><li>Understanding on NLP, NLG and GenAI techniques.</li><li>Familiarity with big data processing tools like Hadoop, Spark, or Apache Flink.</li><li>Ability to work with cloud platforms like AWS, Azure, or Google Cloud for data storage and processing.</li><li>Experience in using deployment techniques such as cron jobs, docker and Kubernetes.</li><li>Hands-on experience in advanced data analysis techniques to extract insights, identify trends, and solve complex business problems.</li><li>Develop and implement statistical models, machine learning algorithms, and data mining techniques to discover patterns and opportunities in large datasets.</li><li>Clean, preprocess, and manipulate raw data to ensure data integrity and accuracy.</li><li>Collaborate with cross-functional teams to understand business requirements and translate them into data-driven solutions.</li><li>Design and build predictive models for various business applications, such as customer segmentation, churn prediction, and demand forecasting.</li><li>Conduct exploratory data analysis and visualization to communicate findings and recommendations effectively.</li><li>Stay up-to-date with the latest advancements in data science and technology to continuously improve analytical methodologies and tools.<br><br></li></ul><strong>Functional Capabilities<br><br></strong><ul><li>Produce a high-quality work product and collaborate with others to deliver a superior client experience.</li><li>Understand how business functions operate and how sector trends impact a client’s business</li><li>Identifies opportunities to improve the efficiency and effectiveness of key processes within a business function.</li><li>Solid understanding of business processes and the ability to apply data science concepts to solve real-world challenges.</li><li>Experience with data visualization tools like Tableau, Power BI, or matplotlib to create intuitive and actionable visualizations.</li><li>Proficiency in data storytelling, presenting complex analysis results to non-technical stakeholders in a clear and understandable manner.</li><li>Knowledge of data governance and ethics, ensuring compliance with data protection and privacy regulations.</li><li>Strong domain knowledge in the relevant industry (e.g., banking, finance, e-commerce, retail etc) is a plus.<br><br></li></ul><strong>Leadership Capabilities<br><br></strong><ul><li>Identifies and embraces our purpose and values and puts these into practice in their professional life</li><li>Develops self by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador</li><li>Seeks opportunities to challenge self; teams with others across businesses and borders to deliver and takes accountability for own and team results</li><li>Builds relationships and communicates effectively in order to positively influence peers and other stakeholders</li><li>Understands objectives for clients and Deloitte, aligns own work to objectives and sets personal priorities</li><li>Excellent communication and people skills, with a strong emphasis on team working</li><li>Strong administrative and numeracy skills and ability to analyze complex data with good attention to details</li><li>Ability to lead and mentor junior data scientists, guiding them in their professional growth and development.</li><li>Demonstrated project management skills, including the ability to plan, prioritize, and execute projects within deadlines.</li><li>Excellent communication and interpersonal skills to foster effective collaboration with team members and stakeholders.</li><li>Proven problem-solving and critical-thinking abilities, with a focus on driving innovative solutions.</li><li>Strong business acumen, identifying opportunities where data science can drive business value and growth.<br><br></li></ul><strong>Required Qualifications<br><br></strong><ul><li>Bachelor's or Master's degree in Computer Science, Statistics, Mathematics, or a related field.</li><li>1-6 years of practical experience in data science or related roles.</li><li>Previous experience working on data-intensive projects and delivering data-driven insights to stakeholders.</li><li>Good command of written and spoken English.</li><li>Ability to handle multiple tasks and responsibilities in a deadline-oriented environment and flexible work hours.</li><li>Willingness to travel across GCC region (50-75% of time)<br><br></li></ul><strong>Additional Preferred Qualifications<br><br></strong><ul><li>Experience in Big Four or Global System Integrators is a plus.</li><li>Arabic language is a plus.</li><li>Professional Certification in any of the above-mentioned tools or platforms will be a plus.</li><li>Publications or articles on Data Science topics is a plus.</li><li>Patents on machine learning would be an added advantage.</li></ul>","AI &amp; Data |  AI Insights and engagement | Consultant / Senior Consultant
+
+Looking for a rewarding career? Take a closer look at Deloitte &amp; Touche. When you work for us, you commit to a career at one of the largest and most prestigious professional services firms in the world. We have received numerous awards over the last few years, including Best Employer in the Middle East, and Best Consulting Firm, and the Middle East Training &amp; Development Excellence Award.
+
+Our Purpose
+
+Deloitte makes an impact that matters. Every day we challenge ourselves to do what matters most—for clients, for our people, and for society. We serve clients distinctively, bringing innovative insights, solving complex challenges, and unlocking sustainable growth. We inspire our talented professionals to deliver outstanding value to clients, providing an exceptional career experience and an inclusive and collaborative culture. We contribute to society, building confidence and trust in the markets, upholding the integrity of organizations, and supporting our communities.
+
+Our shared values guide the way we behave to make a positive, enduring impact:
+
+
+
+-  Integrity
+-  Outstanding value to markets and clients
+-  Commitment to each other
+-  Strength from cultural diversity
+
+Overview
+
+During your tenure as a Consultant/ Senior Consultant in the AI &amp; Data team, you will demonstrate and develop your capabilities in the following areas:
+
+Technical Capabilities
+
+
+
+- Proficiency in programming languages such as SAS, Python, R, or Scala for data manipulation, analysis, and model development. 
+- Extensive knowledge of statistical analysis and mathematical modeling techniques.
+- Hands-on experience with machine learning frameworks and libraries, such as TensorFlow, scikit-learn, or PyTorch.
+- Strong SQL skills for data querying and database management.
+- Understanding on NLP, NLG and GenAI techniques.
+- Familiarity with big data processing tools like Hadoop, Spark, or Apache Flink.
+- Ability to work with cloud platforms like AWS, Azure, or Google Cloud for data storage and processing.
+- Experience in using deployment techniques such as cron jobs, docker and Kubernetes.
+- Hands-on experience in advanced data analysis techniques to extract insights, identify trends, and solve complex business problems.
+- Develop and implement statistical models, machine learning algorithms, and data mining techniques to discover patterns and opportunities in large datasets.
+- Clean, preprocess, and manipulate raw data to ensure data integrity and accuracy.
+- Collaborate with cross-functional teams to understand business requirements and translate them into data-driven solutions.
+- Design and build predictive models for various business applications, such as customer segmentation, churn prediction, and demand forecasting.
+- Conduct exploratory data analysis and visualization to communicate findings and recommendations effectively.
+- Stay up-to-date with the latest advancements in data science and technology to continuously improve analytical methodologies and tools.
+
+Functional Capabilities
+
+
+
+- Produce a high-quality work product and collaborate with others to deliver a superior client experience.
+- Understand how business functions operate and how sector trends impact a client’s business
+- Identifies opportunities to improve the efficiency and effectiveness of key processes within a business function.
+- Solid understanding of business processes and the ability to apply data science concepts to solve real-world challenges.
+- Experience with data visualization tools like Tableau, Power BI, or matplotlib to create intuitive and actionable visualizations.
+- Proficiency in data storytelling, presenting complex analysis results to non-technical stakeholders in a clear and understandable manner.
+- Knowledge of data governance and ethics, ensuring compliance with data protection and privacy regulations.
+- Strong domain knowledge in the relevant industry (e.g., banking, finance, e-commerce, retail etc) is a plus.
+
+Leadership Capabilities
+
+
+
+- Identifies and embraces our purpose and values and puts these into practice in their professional life
+- Develops self by actively seeking opportunities for growth, shares knowledge and experiences with others, and acts as a strong brand ambassador
+- Seeks opportunities to challenge self; teams with others across businesses and borders to deliver and takes accountability for own and team results
+- Builds relationships and communicates effectively in order to positively influence peers and other stakeholders
+- Understands objectives for clients and Deloitte, aligns own work to objectives and sets personal priorities
+- Excellent communication and people skills, with a strong emphasis on team working
+- Strong administrative and numeracy skills and ability to analyze complex data with good attention to details
+- Ability to lead and mentor junior data scientists, guiding them in their professional growth and development.
+- Demonstrated project management skills, including the ability to plan, prioritize, and execute projects within deadlines.
+- Excellent communication and interpersonal skills to foster effective collaboration with team members and stakeholders.
+- Proven problem-solving and critical-thinking abilities, with a focus on driving innovative solutions.
+- Strong business acumen, identifying opportunities where data science can drive business value and growth.
+
+Required Qualifications
+
+
+
+- Bachelor's or Master's degree in Computer Science, Statistics, Mathematics, or a related field.
+- 1-6 years of practical experience in data science or related roles.
+- Previous experience working on data-intensive projects and delivering data-driven insights to stakeholders.
+- Good command of written and spoken English.
+- Ability to handle multiple tasks and responsibilities in a deadline-oriented environment and flexible work hours.
+- Willingness to travel across GCC region (50-75% of time)
+
+Additional Preferred Qualifications
+
+
+
+- Experience in Big Four or Global System Integrators is a plus.
+- Arabic language is a plus.
+- Professional Certification in any of the above-mentioned tools or platforms will be a plus.
+- Publications or articles on Data Science topics is a plus.
+- Patents on machine learning would be an added advantage.","Full-time","4434287759","Business Consulting and Services","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Engineering and Information Technology",,,,,"https://jo.linkedin.com/jobs/view/consultant-senior-consultant-engineering-ai-data-ai-data-ai-insights-and-engagement-amman-jdc-at-deloitte-4434287759?position=8&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=pnF0r4G2teFxCI5tLsjJHw%3D%3D","Amman, Amman, Jordan","2026-07-19","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Consultant / Senior Consultant | Engineering AI & Data | AI & Data | AI Insights and engagement | Amman JDC","pnF0r4G2teFxCI5tLsjJHw=="
+"40","","https://www.linkedin.com/company/exequt-mena?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQH9ZFbfvz-4Sw/company-logo_100_100/company-logo_100_100/0/1738503508898/exequt_mena_logo?e=2147483647&v=beta&t=4AbDaJD2GA_hxiCIyRGGjEn7NYN_-BEHaoJsOQqdiMw","exequt MENA","<strong>About ExeQut<br><br></strong>ExeQut is an IT consulting, cybersecurity, and digital transformation firm headquartered in Lanham, MD, with delivery operations across the US and the MENA region. Since 2014, we have delivered 165+ projects across federal and public sector, healthcare, financial services, and enterprise clients. Our practice areas include AI and Machine Learning, Cloud (AWS), Cybersecurity (IAM, PAM, Zero Trust), Data and Analytics, Application Modernization, and Digital Transformation. Our tagline: <strong>Where Action Meets Impact.<br><br></strong><strong>﻿<br><br></strong>Position Summary<br><br>ExeQut is hiring a Senior Data Engineer (Microsoft Fabric &amp; Power BI) to build a new data warehouse end to end. The platform is Microsoft Fabric. The pattern is medallion (Bronze, Silver, Gold) with a Kimball-style dimensional model on top.<br><br>What You Will Do<br><br><strong>A Normal Week Looks Like This<br><br></strong><ul><li>Build pipelines from AS/400 (using Qlik Replicate or JT400) and from Azure Database for PostgreSQL (via Fabric Mirroring) into Bronze</li><li>Write transformations from Bronze into Silver. Clean, deduplicate, conform</li><li>Model the Gold layer. Star schemas, conformed dimensions, slowly changing dimensions where history matters</li><li>Build certified Power BI semantic models in Direct Lake mode. Write DAX measures. Set up row-level security</li><li>Reconcile the new outputs against legacy reports during parallel run</li><li>Eventually, help wire up Power BI Copilot and a first custom AI agent on the same semantic layer<br><br></li></ul><strong>Required Qualifications<br><br></strong>You have done this kind of work before and can point at things you have shipped. Specifically:<br><br><ul><li>At least one year of real production work in Microsoft Fabric</li><li>Strong Power BI. Semantic models, DAX, row-level security</li><li>Kimball dimensional modeling. Star schemas, conformed dimensions, the SCD types and when to use each</li><li>Advanced SQL</li><li>Python or PySpark for the transformation work</li><li>Comfortable in Azure as the underlying platform</li><li>CI/CD for data work. Fabric Deployment Pipelines, Azure DevOps, or GitLab<br><br></li></ul><strong>Preferred Qualifications<br><br></strong><ul><li>Any AS/400 or DB2 for i background</li><li>Hands-on with Power BI Copilot, Azure AI Foundry, or any agent development</li><li>Microsoft Purview for governance and lineage<br><br></li></ul><strong>Soft Skills &amp; Work Expectations<br><br></strong><ul><li>Fluent English communication (written and verbal)</li><li>Availability during US East Coast core hours (9 AM 1 PM EST) from Monday to Friday<br><br></li></ul><strong>Role Type:</strong> Full-Time<br><br><strong>Location:</strong> Remote (aligned with USA time zones)<br><br><strong>Working Days: </strong>Monday - Friday<br><br><strong>Hiring Timeline:</strong> Immediate<br><br>If you're passionate about clean code, scalable systems, and leading impactful backend projects, we'd love to have you on board, let's build something great together!","About ExeQut
+
+ExeQut is an IT consulting, cybersecurity, and digital transformation firm headquartered in Lanham, MD, with delivery operations across the US and the MENA region. Since 2014, we have delivered 165+ projects across federal and public sector, healthcare, financial services, and enterprise clients. Our practice areas include AI and Machine Learning, Cloud (AWS), Cybersecurity (IAM, PAM, Zero Trust), Data and Analytics, Application Modernization, and Digital Transformation. Our tagline: Where Action Meets Impact.
+
+﻿
+
+Position Summary
+
+ExeQut is hiring a Senior Data Engineer (Microsoft Fabric &amp; Power BI) to build a new data warehouse end to end. The platform is Microsoft Fabric. The pattern is medallion (Bronze, Silver, Gold) with a Kimball-style dimensional model on top.
+
+What You Will Do
+
+A Normal Week Looks Like This
+
+
+
+- Build pipelines from AS/400 (using Qlik Replicate or JT400) and from Azure Database for PostgreSQL (via Fabric Mirroring) into Bronze
+- Write transformations from Bronze into Silver. Clean, deduplicate, conform
+- Model the Gold layer. Star schemas, conformed dimensions, slowly changing dimensions where history matters
+- Build certified Power BI semantic models in Direct Lake mode. Write DAX measures. Set up row-level security
+- Reconcile the new outputs against legacy reports during parallel run
+- Eventually, help wire up Power BI Copilot and a first custom AI agent on the same semantic layer
+
+Required Qualifications
+
+You have done this kind of work before and can point at things you have shipped. Specifically:
+
+
+
+- At least one year of real production work in Microsoft Fabric
+- Strong Power BI. Semantic models, DAX, row-level security
+- Kimball dimensional modeling. Star schemas, conformed dimensions, the SCD types and when to use each
+- Advanced SQL
+- Python or PySpark for the transformation work
+- Comfortable in Azure as the underlying platform
+- CI/CD for data work. Fabric Deployment Pipelines, Azure DevOps, or GitLab
+
+Preferred Qualifications
+
+
+
+- Any AS/400 or DB2 for i background
+- Hands-on with Power BI Copilot, Azure AI Foundry, or any agent development
+- Microsoft Purview for governance and lineage
+
+Soft Skills &amp; Work Expectations
+
+
+
+- Fluent English communication (written and verbal)
+- Availability during US East Coast core hours (9 AM 1 PM EST) from Monday to Friday
+
+Role Type: Full-Time
+
+Location: Remote (aligned with USA time zones)
+
+Working Days: Monday - Friday
+
+Hiring Timeline: Immediate
+
+If you're passionate about clean code, scalable systems, and leading impactful backend projects, we'd love to have you on board, let's build something great together!","Full-time","4447141515","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/senior-data-engineer-microsoft-fabric-power-bi-at-exequt-mena-4447141515?position=4&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=Ur3BkVeygIiDEwoBgvQCvg%3D%3D","Amman, Amman, Jordan","2026-07-31","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Senior Data Engineer (Microsoft Fabric & Power BI)","Ur3BkVeygIiDEwoBgvQCvg=="
+"102","","https://sa.linkedin.com/company/almosafer?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQFVUyy5-x8XNQ/company-logo_100_100/B4DZ1CNv8hHwAQ-/0/1774932394428/almosafer_logo?e=2147483647&v=beta&t=PXuFg76btN3MkmI03kpPBxPMzX6Pz9GqBUgH-r0CFhE","Almosafer","<p><strong>About the Company:</strong></p><p>At Almosafer Travel &amp; Tourism Co, we’re not just part of the travel industry, we’re helping shape its future.</p><p>As Saudi Arabia’s leading travel company, we serve millions across every segment of the travel and tourism ecosystem.</p><p>Rooted in our name “Almosafer,” meaning the traveler, we strive to make every journey seamless, personal, and purposeful. Our diverse platforms and services are built to deliver enriching experiences that reflect the spirit of Saudi Arabia and the wider region.</p><p><br></p><p>We’re united by a bold vision:</p><p>To be the undisputed leader in travel services, fostering lasting connections and setting new benchmarks for excellence in the Kingdom and beyond.</p><p>Our team across Saudi Arabia and the wider region blends deep cultural understanding with forward-thinking innovation, shaping a new standard for travel in the region.</p><p><br></p><p><strong>About the Role:</strong></p><p>We are looking for a skilled Data Engineer to design, build, and maintain scalable data pipelines and platforms that enable data-driven decision-making across the organization.</p><p>The ideal candidate will have strong backend data engineering expertise and exposure to modern big data and AI-driven ecosystems.</p><p><br></p><p><strong>Responsibilities:</strong></p><ul><li>Design, develop, and optimize scalable data pipelines using Python or Java.</li><li>Build and maintain ETL/ELT frameworks using Apache Spark (Batch &amp; Streaming).</li><li>Write advanced SQL queries for data transformation, validation, and analytics.</li><li>Develop APIs to share data with other services.</li><li>Integrate data from multiple structured and unstructured sources.</li><li>Collaborate with Data Scientists, Analysts, and Product teams to support analytics and ML use cases.</li><li>Implement data validation, logging, and error-handling mechanisms.</li><li>Optimize pipeline performance and manage large-scale datasets.</li></ul><p><br></p><p><strong>Profile Requirements:</strong></p><ul><li>Bachelor's or Master's degree in Computer Science, Engineering, or related field.</li><li>3+ years of hands-on experience in Data Engineering or Big Data development.</li><li>Strong programming experience in Python and/or Java And Scala.</li><li>Hands-on expertise with Apache Spark (Batch &amp; Streaming).</li><li>Experience with scripting (Python, Bash, Shell).</li><li>API(Python, Java) Development skills.</li><li>Understanding of distributed systems and big data architectures.</li><li>Good knowledge in AWS services(S3, RDS, Redshift, Glue, EMR, Athena, Lambda, etc.).</li><li>Strong experience in data modeling and data warehousing.</li><li>Hands-on experience with batch and streaming data processing, and workflow orchestration tools such as Apache Airflow.</li><li>Experience in API and data integration, with exposure to GenAI integrations (LLMs, LangChain) considered a plus.</li><li>Strong problem-solving and analytical skills and ability to work in a fast paced environment.</li><li>Excellent communication and documentation skills.</li></ul><p><br></p><p><strong>Being you @ Almosafer:</strong></p><p>At Almosafer, our teams work with purpose, clarity, and a shared commitment to doing things the right way. Whether you're building platforms, supporting travelers, or shaping strategy, your work connects to something bigger. Across functions and locations, we value accountability, trust, and collaboration - and we create the structure and space for you to contribute meaningfully from day one.</p><p><br></p><p>Here, you will find:</p><p>A purpose-led workplace where your ideas can create real impact</p><p>Ongoing learning and development to help you grow with intention</p><p>Recognition that celebrates your wins, both big and small</p><p>A community built on trust, curiosity, and shared momentum</p><p><br></p><p>No matter where your journey started, at Almosafer, you will find space to grow, connect, and contribute meaningfully.</p>","
+About the Company:
+At Almosafer Travel &amp; Tourism Co, we’re not just part of the travel industry, we’re helping shape its future.
+As Saudi Arabia’s leading travel company, we serve millions across every segment of the travel and tourism ecosystem.
+Rooted in our name “Almosafer,” meaning the traveler, we strive to make every journey seamless, personal, and purposeful. Our diverse platforms and services are built to deliver enriching experiences that reflect the spirit of Saudi Arabia and the wider region.
+
+
+We’re united by a bold vision:
+To be the undisputed leader in travel services, fostering lasting connections and setting new benchmarks for excellence in the Kingdom and beyond.
+Our team across Saudi Arabia and the wider region blends deep cultural understanding with forward-thinking innovation, shaping a new standard for travel in the region.
+
+
+About the Role:
+We are looking for a skilled Data Engineer to design, build, and maintain scalable data pipelines and platforms that enable data-driven decision-making across the organization.
+The ideal candidate will have strong backend data engineering expertise and exposure to modern big data and AI-driven ecosystems.
+
+
+Responsibilities:
+
+- Design, develop, and optimize scalable data pipelines using Python or Java.
+- Build and maintain ETL/ELT frameworks using Apache Spark (Batch &amp; Streaming).
+- Write advanced SQL queries for data transformation, validation, and analytics.
+- Develop APIs to share data with other services.
+- Integrate data from multiple structured and unstructured sources.
+- Collaborate with Data Scientists, Analysts, and Product teams to support analytics and ML use cases.
+- Implement data validation, logging, and error-handling mechanisms.
+- Optimize pipeline performance and manage large-scale datasets.
+
+
+Profile Requirements:
+
+- Bachelor's or Master's degree in Computer Science, Engineering, or related field.
+- 3+ years of hands-on experience in Data Engineering or Big Data development.
+- Strong programming experience in Python and/or Java And Scala.
+- Hands-on expertise with Apache Spark (Batch &amp; Streaming).
+- Experience with scripting (Python, Bash, Shell).
+- API(Python, Java) Development skills.
+- Understanding of distributed systems and big data architectures.
+- Good knowledge in AWS services(S3, RDS, Redshift, Glue, EMR, Athena, Lambda, etc.).
+- Strong experience in data modeling and data warehousing.
+- Hands-on experience with batch and streaming data processing, and workflow orchestration tools such as Apache Airflow.
+- Experience in API and data integration, with exposure to GenAI integrations (LLMs, LangChain) considered a plus.
+- Strong problem-solving and analytical skills and ability to work in a fast paced environment.
+- Excellent communication and documentation skills.
+
+
+Being you @ Almosafer:
+At Almosafer, our teams work with purpose, clarity, and a shared commitment to doing things the right way. Whether you're building platforms, supporting travelers, or shaping strategy, your work connects to something bigger. Across functions and locations, we value accountability, trust, and collaboration - and we create the structure and space for you to contribute meaningfully from day one.
+
+
+Here, you will find:
+A purpose-led workplace where your ideas can create real impact
+Ongoing learning and development to help you grow with intention
+Recognition that celebrates your wins, both big and small
+A community built on trust, curiosity, and shared momentum
+
+
+No matter where your journey started, at Almosafer, you will find space to grow, connect, and contribute meaningfully.","Full-time","4442577607","Travel Arrangements","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Other","Munira Alothman, Assoc. CIPD 5","https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2","https://sa.linkedin.com/in/munira-alothman-assoc-cipd-5-14691716b","Talent Acquisition | Talent Partner | KPI Reporting | Recruitment Analytics | Technical & Corporate Recruitment | Regional Recruitment","https://jo.linkedin.com/jobs/view/specialist-data-services-and-infrastructure-at-almosafer-4442577607?position=3&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=WyYK3uekhl6l%2Bmafdnz9Lw%3D%3D","Amman, Amman, Jordan","2026-07-20","OAdP/1LBT6TglwGBOhe0Fg==","","Mid-Senior level","Specialist - Data Services and Infrastructure","WyYK3uekhl6l+mafdnz9Lw=="
+"200","","https://sa.linkedin.com/company/tamer?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/C4D0BAQG7KBumyU1jXA/company-logo_100_100/company-logo_100_100/0/1672572000315/tamer_logo?e=2147483647&v=beta&t=4PakG2zFHy0KsdHc4wxmms3oJ48kCnDfEHbHrOMmXAY","Tamer Group","<p><strong>Job Overview</strong></p><p><br></p><p>We are seeking a Data Engineer to design, build, and optimize scalable data solutions that support analytics, reporting, and business intelligence initiatives. The successful candidate will be responsible for developing data pipelines, integrating data from multiple sources, ensuring data quality and governance, and delivering reliable, analytics-ready datasets across modern cloud-based data platforms.</p><p><br></p><p><strong>Key Responsibilities</strong></p><p><br></p><ul><li>Design, develop, and maintain scalable ETL/ELT data pipelines and workflows.</li><li>Build and manage data ingestion solutions from ERP systems, APIs, databases, and external data sources.</li><li>Develop and support data warehouse and Lakehouse architectures to enable efficient analytics and reporting.</li><li>Implement batch and real-time data processing solutions using modern data engineering tools and frameworks.</li><li>Monitor, troubleshoot, and optimize data pipelines for performance, scalability, reliability, and cost efficiency.</li><li>Ensure data quality, governance, lineage, security, and compliance across data platforms.</li><li>Implement automation and CI/CD practices for data engineering workflows.</li><li>Collaborate with business stakeholders, analysts, BI teams, and IT teams to understand and deliver data requirements.</li><li>Support reporting, analytics, and business intelligence initiatives by providing clean, structured, and accessible data.</li><li>Maintain technical documentation for data pipelines, integrations, and data models.</li></ul><p><br></p><p><strong>Qualifications &amp; Experience</strong></p><p><br></p><ul><li>Bachelor’s degree in Computer Science, Information Technology, Data Science, or a related field.</li><li>3–7 years of experience in Data Engineering or a related field.</li><li>Strong proficiency in SQL and Python for data processing and transformation.</li><li>Experience designing, developing, and optimizing ETL/ELT processes and data pipelines.</li><li>Experience with Apache Spark (PySpark preferred).</li><li>Experience working with cloud-based data platforms such as Azure, AWS, Google Cloud, Databricks, Microsoft Fabric, or similar technologies.</li><li>Strong understanding of data warehousing, Lakehouse architecture, and data governance principles.</li><li>Experience integrating data from multiple sources, including ERP systems, APIs, and relational databases.</li><li>Experience implementing CI/CD pipelines and automated data workflows.</li><li>Familiarity with Microsoft Fabric, including Data Pipelines, Lakehouse, Data Warehouse, and OneLake, is highly preferred.</li><li>Relevant cloud or data engineering certifications are a plus.</li></ul>","
+Job Overview
+
+
+We are seeking a Data Engineer to design, build, and optimize scalable data solutions that support analytics, reporting, and business intelligence initiatives. The successful candidate will be responsible for developing data pipelines, integrating data from multiple sources, ensuring data quality and governance, and delivering reliable, analytics-ready datasets across modern cloud-based data platforms.
+
+
+Key Responsibilities
+
+
+
+- Design, develop, and maintain scalable ETL/ELT data pipelines and workflows.
+- Build and manage data ingestion solutions from ERP systems, APIs, databases, and external data sources.
+- Develop and support data warehouse and Lakehouse architectures to enable efficient analytics and reporting.
+- Implement batch and real-time data processing solutions using modern data engineering tools and frameworks.
+- Monitor, troubleshoot, and optimize data pipelines for performance, scalability, reliability, and cost efficiency.
+- Ensure data quality, governance, lineage, security, and compliance across data platforms.
+- Implement automation and CI/CD practices for data engineering workflows.
+- Collaborate with business stakeholders, analysts, BI teams, and IT teams to understand and deliver data requirements.
+- Support reporting, analytics, and business intelligence initiatives by providing clean, structured, and accessible data.
+- Maintain technical documentation for data pipelines, integrations, and data models.
+
+
+Qualifications &amp; Experience
+
+
+
+- Bachelor’s degree in Computer Science, Information Technology, Data Science, or a related field.
+- 3–7 years of experience in Data Engineering or a related field.
+- Strong proficiency in SQL and Python for data processing and transformation.
+- Experience designing, developing, and optimizing ETL/ELT processes and data pipelines.
+- Experience with Apache Spark (PySpark preferred).
+- Experience working with cloud-based data platforms such as Azure, AWS, Google Cloud, Databricks, Microsoft Fabric, or similar technologies.
+- Strong understanding of data warehousing, Lakehouse architecture, and data governance principles.
+- Experience integrating data from multiple sources, including ERP systems, APIs, and relational databases.
+- Experience implementing CI/CD pipelines and automated data workflows.
+- Familiarity with Microsoft Fabric, including Data Pipelines, Lakehouse, Data Warehouse, and OneLake, is highly preferred.
+- Relevant cloud or data engineering certifications are a plus.","Full-time","4437674249","Holding Companies, Pharmaceutical Manufacturing, and Warehousing and Storage","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology","Haneen Alzahrani","https://static.licdn.com/aero-v1/sc/h/9c8pery4andzj6ohjkjp54ma2","https://sa.linkedin.com/in/haneen-alzahrani-2602b922a","CIPD L5 | HR Specialist (Recruitment & OD) at TAMER Holding","https://jo.linkedin.com/jobs/view/data-engineer-at-tamer-group-4437674249?position=1&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=ncG1SBt2F%2BXq8bn3qNKRMg%3D%3D","Amman, Jordan","2026-07-14","OAdP/1LBT6TglwGBOhe0Fg==","","Associate","Data Engineer","ncG1SBt2F+Xq8bn3qNKRMg=="
+"135","","https://eg.linkedin.com/company/nexttec-technology-outsourcing?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHicA33wChqzA/company-logo_100_100/company-logo_100_100/0/1685010248877?e=2147483647&v=beta&t=Fd1G0_TG4boSO3jkt11UcDagCUN1P2HLFxrnx6c0GXk","Nexttec Technology Outsourcing","permanent position<br><br>Position: Data Engineer<br><br>Nexttec Technology is a leading outsourcing company that provides innovative and cutting-edge solutions to businesses worldwide. We are currently seeking a highly skilled and experienced Data Engineer to join our dynamic team on a full-time, permanent basis.<br><br>As a Data Engineer, you will be responsible for designing, building, and maintaining our data infrastructure and systems. You will work closely with our data scientists and analysts to ensure the accuracy, reliability, and efficiency of our data processes.<br><br>Key Responsibilities:<br><br><strong>1. Develop and Maintain Data Pipelines<br><br></strong><ul><li>Design, build, and maintain scalable ETL/ELT pipelines for data ingestion, transformation, and storage.</li><li>Optimize data workflows for efficient processing and integration across multiple data sources.</li><li>Work with both structured and unstructured data to ensure smooth data processing.</li><li>Implement data ingestion with real-time streaming and batch ETL/ELT processes.</li><li>Develop pipelines using Microsoft Fabric components including Data Pipelines, Lakehouse, Data Warehouse<br><br><br></li></ul><strong>2. Data Integration and Management:<br><br></strong><ul><li>Integrate data from various internal and external sources, ensuring consistency and accuracy.</li><li>Automate data ingestion and processing workflows to improve efficiency.</li><li>Maintain and monitor data pipelines, resolving any failures or inefficiencies.</li><li>Implement automated CI/CD pipelines for data workflows.</li><li>Design and implement data ingestion pipelines from ERP systems (Oracle EBS / Fusion/ NetSuite), REST APIs and external data sources.</li><li>Handle API pagination and rate limits, schema changes and evolving data structures.</li><li>Implement incremental data loading strategies using timestamps, change tracking, CDC (where applicable)</li><li>Work with existing platforms such as Google BigQuery during transition phase.<br><br><br></li></ul><strong>3. Lakehouse Architecture &amp; Data Structuring<br><br></strong><ul><li>Design and maintain Bronze / Silver / Gold layers.</li><li>Ensure data is clean, standardized, analytics ready.</li><li>Structure data to support downstream semantic models and reporting.<br><br><br></li></ul><strong>4. Data Security and Compliance<br><br></strong><ul><li>Implement best practices for data security, ensuring compliance with regulations such as GDPR, HIPAA, and company policies.</li><li>Work with cybersecurity teams to safeguard sensitive data from unauthorized access.</li><li>Ensure proper data backup and disaster recovery strategies are in place.<br><br><br></li></ul><strong>5. Collaboration with Business and IT Teams<br><br></strong><ul><li>Work closely with data analysts, analytics engineers, IT teams and business stakeholders to understand data requirements.</li><li>Provide technical expertise and recommendations for data processing and storage solutions.<br><br><br></li></ul><strong>6. Data Performance and Optimization<br><br></strong><ul><li>Continuously optimize data pipelines for performance, scalability, and cost efficiency.</li><li>Troubleshoot and resolve data-related performance issues in databases and processing workflows.</li><li>Optimize query performance for data retrieval and reporting needs.<br><br><br></li></ul><strong>7. Data Governance and Quality<br><br></strong><ul><li>Ensure high data quality by implementing validation and cleansing techniques.</li><li>Develop data monitoring processes to track data accuracy and completeness.</li><li>Work with data architects to align data engineering solutions with governance policies.<br><br><br></li></ul><strong>8. Documentation and Reporting<br><br></strong><ul><li>Document data pipeline structures, workflows, and integrations for future reference.</li><li>Provide reports and insights on data pipeline performance and efficiency.<br><br><br></li></ul><strong>9. Stay Updated on Technology Trends<br><br></strong><ul><li>Stay current with advancements in data engineering, AI, cloud computing, and big data technologies.</li><li>Evaluate and integrate new tools and techniques to improve data processing.<br><br><br></li></ul><strong>10. Support Data Analytics and Business Intelligence<br><br></strong><ul><li>Provide clean, structured, and accessible data for analysts and data scientists.</li><li>Work with BI teams to ensure that data warehouses and reporting tools function efficiently.<br><br><br></li></ul>Qualifications:<br><br><strong>Education Required:<br><br></strong><ul><li>Bachelor's degree in Computer Science, Information Technology, Data Science, or a related field.</li><li>Master's degree and/or cloud certifications (Azure Solutions Architect, Azure Data Engineer, Azure AI Engineer, Databricks) are a plus.<br><br><br></li></ul><strong>Field of Experience:<br><br></strong><ul><li>Data Engineering: Hands-on experience in building and managing data pipelines and workflows.</li><li>Database Management: Experience working with relational and NoSQL databases.</li><li>Data Integration: Proficiency in integrating multiple data sources and managing data transformations. Experience implementing CI/CD pipelines (Azure DevOps)</li><li>Cloud Computing: Experience with cloud platforms such as AWS, Azure, or Google Cloud.</li><li>Big Data Processing: Understanding of distributed data processing frameworks and tools.<br><br><br></li></ul><strong>Years of Experience:<br><br></strong><ul><li>Typically, 3 to 7 years of experience in data engineering or a related IT field.</li><li>At least 3 years of hands-on experience in data pipeline development, ETL processes, and working with cloud-based data solutions.<br><br><br></li></ul><strong>Technical Skills:<br><br></strong><ul><li>Strong hands-on experience with Microsoft Fabric on Azure</li><li>Strong understanding of Microsoft Fabric architecture including OneLake</li><li>Strong proficiency in SQL and Python for data processing</li><li>Proficiency in Apache Spark (PySpark preferred)</li><li>Strong understanding of medallion architecture (Bronze, Silver, Gold layers)</li><li>Proven experience in building metadata-driven data pipelines</li><li>Experience with ETL/ELT design and optimization</li><li>Knowledge of Azure ecosystem and integration patterns</li><li>Strong understanding of data governance, lineage, and compliance<br></li></ul>","permanent position
+
+Position: Data Engineer
+
+Nexttec Technology is a leading outsourcing company that provides innovative and cutting-edge solutions to businesses worldwide. We are currently seeking a highly skilled and experienced Data Engineer to join our dynamic team on a full-time, permanent basis.
+
+As a Data Engineer, you will be responsible for designing, building, and maintaining our data infrastructure and systems. You will work closely with our data scientists and analysts to ensure the accuracy, reliability, and efficiency of our data processes.
+
+Key Responsibilities:
+
+1. Develop and Maintain Data Pipelines
+
+
+
+- Design, build, and maintain scalable ETL/ELT pipelines for data ingestion, transformation, and storage.
+- Optimize data workflows for efficient processing and integration across multiple data sources.
+- Work with both structured and unstructured data to ensure smooth data processing.
+- Implement data ingestion with real-time streaming and batch ETL/ELT processes.
+- Develop pipelines using Microsoft Fabric components including Data Pipelines, Lakehouse, Data Warehouse
+
+
+2. Data Integration and Management:
+
+
+
+- Integrate data from various internal and external sources, ensuring consistency and accuracy.
+- Automate data ingestion and processing workflows to improve efficiency.
+- Maintain and monitor data pipelines, resolving any failures or inefficiencies.
+- Implement automated CI/CD pipelines for data workflows.
+- Design and implement data ingestion pipelines from ERP systems (Oracle EBS / Fusion/ NetSuite), REST APIs and external data sources.
+- Handle API pagination and rate limits, schema changes and evolving data structures.
+- Implement incremental data loading strategies using timestamps, change tracking, CDC (where applicable)
+- Work with existing platforms such as Google BigQuery during transition phase.
+
+
+3. Lakehouse Architecture &amp; Data Structuring
+
+
+
+- Design and maintain Bronze / Silver / Gold layers.
+- Ensure data is clean, standardized, analytics ready.
+- Structure data to support downstream semantic models and reporting.
+
+
+4. Data Security and Compliance
+
+
+
+- Implement best practices for data security, ensuring compliance with regulations such as GDPR, HIPAA, and company policies.
+- Work with cybersecurity teams to safeguard sensitive data from unauthorized access.
+- Ensure proper data backup and disaster recovery strategies are in place.
+
+
+5. Collaboration with Business and IT Teams
+
+
+
+- Work closely with data analysts, analytics engineers, IT teams and business stakeholders to understand data requirements.
+- Provide technical expertise and recommendations for data processing and storage solutions.
+
+
+6. Data Performance and Optimization
+
+
+
+- Continuously optimize data pipelines for performance, scalability, and cost efficiency.
+- Troubleshoot and resolve data-related performance issues in databases and processing workflows.
+- Optimize query performance for data retrieval and reporting needs.
+
+
+7. Data Governance and Quality
+
+
+
+- Ensure high data quality by implementing validation and cleansing techniques.
+- Develop data monitoring processes to track data accuracy and completeness.
+- Work with data architects to align data engineering solutions with governance policies.
+
+
+8. Documentation and Reporting
+
+
+
+- Document data pipeline structures, workflows, and integrations for future reference.
+- Provide reports and insights on data pipeline performance and efficiency.
+
+
+9. Stay Updated on Technology Trends
+
+
+
+- Stay current with advancements in data engineering, AI, cloud computing, and big data technologies.
+- Evaluate and integrate new tools and techniques to improve data processing.
+
+
+10. Support Data Analytics and Business Intelligence
+
+
+
+- Provide clean, structured, and accessible data for analysts and data scientists.
+- Work with BI teams to ensure that data warehouses and reporting tools function efficiently.
+
+
+Qualifications:
+
+Education Required:
+
+
+
+- Bachelor's degree in Computer Science, Information Technology, Data Science, or a related field.
+- Master's degree and/or cloud certifications (Azure Solutions Architect, Azure Data Engineer, Azure AI Engineer, Databricks) are a plus.
+
+
+Field of Experience:
+
+
+
+- Data Engineering: Hands-on experience in building and managing data pipelines and workflows.
+- Database Management: Experience working with relational and NoSQL databases.
+- Data Integration: Proficiency in integrating multiple data sources and managing data transformations. Experience implementing CI/CD pipelines (Azure DevOps)
+- Cloud Computing: Experience with cloud platforms such as AWS, Azure, or Google Cloud.
+- Big Data Processing: Understanding of distributed data processing frameworks and tools.
+
+
+Years of Experience:
+
+
+
+- Typically, 3 to 7 years of experience in data engineering or a related IT field.
+- At least 3 years of hands-on experience in data pipeline development, ETL processes, and working with cloud-based data solutions.
+
+
+Technical Skills:
+
+
+
+- Strong hands-on experience with Microsoft Fabric on Azure
+- Strong understanding of Microsoft Fabric architecture including OneLake
+- Strong proficiency in SQL and Python for data processing
+- Proficiency in Apache Spark (PySpark preferred)
+- Strong understanding of medallion architecture (Bronze, Silver, Gold layers)
+- Proven experience in building metadata-driven data pipelines
+- Experience with ETL/ELT design and optimization
+- Knowledge of Azure ecosystem and integration patterns
+- Strong understanding of data governance, lineage, and compliance
+","Full-time","4439869517","Technology, Information and Internet","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/data-engineer-at-nexttec-technology-outsourcing-4439869517?position=2&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=SfQlCL8jqP4PHVLOVY2%2BYw%3D%3D","Amman, Amman, Jordan","2026-07-14","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Data Engineer","SfQlCL8jqP4PHVLOVY2+Yw=="
+"200","","https://ch.linkedin.com/company/sita?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4E0BAQEct2bplOS3Uw/company-logo_100_100/company-logo_100_100/0/1713242143215/sita_logo?e=2147483647&v=beta&t=-LX3bXxbUr6yY93vt-_FgHfTZvIJ4FCWggo6WjTR1Yg","SITA","<strong>Overview<br><br></strong>WELCOME TO SITA<br><br>At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.<br><br>You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a <strong>Great Place to Work</strong>® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.<br><br>Are you ready to love your job?<br><br>The adventure begins right here, with you, at SITA.<br><br><strong>Experience<br><br></strong><ul><li>1–2 years of experience in data analysis, data quality, quality assurance, service improvement, IT service management, knowledge management.</li><li>Experience developing reports, dashboards, and management insights using Power BI, Excel, or similar tools.</li><li>Practical knowledge of ITIL practices and ITSM processes.<br><br></li></ul><strong>Key Responsibilities<br><br></strong><ul><li>Analyse ITSM, quality, customer, and operational data.</li><li>Develop Power BI and Excel reports and dashboards.</li><li>Use Python and R to identify trends, risks, and anomalies.</li><li>Monitor and improve data accuracy and consistency.</li><li>Define KPIs, data sources, and reporting requirements.</li><li>Conduct ITSM audits and data-quality reviews.</li><li>Identify gaps and recommend improvement actions.</li><li>Track audit findings and corrective actions to closure.<br><br></li></ul><strong>Education And Qualifications<br><br></strong><ul><li>University degree or diploma in Data Science, Data Analytics, Computer Science, Information Technology, Engineering, Business Analytics, Statistics, or a related discipline.</li><li>Certification or training in Microsoft Power BI, Excel, Python, R, SQL, data analytics, or data visualisation is an advantage.</li><li>ITIL certification</li><li>Lean Six Sigma, Quality Management, or Service Management certification is an advantage.<br><br></li></ul><strong>Knowledge And Technical Skills<br><br></strong><ul><li>Proficiency in Excel and Power BI for data analysis, reporting, and dashboard development.</li><li>Working knowledge of Python and R for data cleaning, analysis, visualisation, and automation.</li><li>Basic knowledge of HTML and Microsoft 365 tools, including SharePoint and Teams.</li><li>Understanding of data analysis, data quality, statistical methods, and trend identification.</li><li>Ability to identify inaccurate, incomplete, duplicated, or inconsistent data.</li><li>Understanding of ITIL practices, ITSM operations, and continuous service improvement.</li><li>Knowledge of AI, automation, networks, and application support is an advantage.<br><br></li></ul><strong>Functional Skills<br><br></strong><ul><li>Reporting and data analysis</li><li>Data quality and assurance</li><li>Audit and compliance management</li><li>KPI and performance measurement</li><li>Process and service improvement</li><li>Root-cause and trend analysis</li><li>Problem-solving and critical thinking</li><li>Project and action management</li><li>Stakeholder management</li><li>Communication and presentation</li><li>Teamwork, adaptability, and attention to detail<br><br></li></ul><strong>Qualifications<br><br></strong>WHAT WE OFFER<br><br>We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.<br><br>🏡 <strong>Flex Week:</strong> Work from home up to 2 days/week (depending on your team's needs)<br><br>⏰ <strong>Flex Day:</strong> Make your workday suit your life and plans.<br><br>🌎 <strong>Flex-Location:</strong> Take up to 30 days a year to work from any location in the world.<br><br>🌿 <strong>Employee Wellbeing:</strong> We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.<br><br>🚀 <strong>Professional Development:</strong> At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From <strong> LinkedIn Learning, Microsoft's Enterprise Skills Initiative, </strong> and <strong>Airport Council International </strong> -available to all employees-to specialized solutions like <strong> Pluralsight </strong> for technology upskilling, <strong> Harvard Business Publishing </strong>for people leadership, <strong> Stanford </strong> for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.<br><br>🙌 <strong>Competitive Benefits:</strong> Competitive benefits that make sense with both your local market and employment status.<br><br><em>SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.</em>","Overview
+
+WELCOME TO SITA
+
+At SITA, we keep airports moving, airlines flying smoothly, and borders open. Our technology and communication innovations power the success of the global air travel industry.
+
+You'll find us in 95% of international airports, working closely with over 2,500 transportation and government clients. Each partnership brings unique challenges, and we thrive on delivering fresh solutions and cutting-edge tech to keep operations running like clockwork. We don't just move the world forward-we're proud to be recognized as a Great Place to Work® by 79% of our employees and certified in most of our growing locations. Here, we feel empowered, supported, and inspired to grow.
+
+Are you ready to love your job?
+
+The adventure begins right here, with you, at SITA.
+
+Experience
+
+
+
+- 1–2 years of experience in data analysis, data quality, quality assurance, service improvement, IT service management, knowledge management.
+- Experience developing reports, dashboards, and management insights using Power BI, Excel, or similar tools.
+- Practical knowledge of ITIL practices and ITSM processes.
+
+Key Responsibilities
+
+
+
+- Analyse ITSM, quality, customer, and operational data.
+- Develop Power BI and Excel reports and dashboards.
+- Use Python and R to identify trends, risks, and anomalies.
+- Monitor and improve data accuracy and consistency.
+- Define KPIs, data sources, and reporting requirements.
+- Conduct ITSM audits and data-quality reviews.
+- Identify gaps and recommend improvement actions.
+- Track audit findings and corrective actions to closure.
+
+Education And Qualifications
+
+
+
+- University degree or diploma in Data Science, Data Analytics, Computer Science, Information Technology, Engineering, Business Analytics, Statistics, or a related discipline.
+- Certification or training in Microsoft Power BI, Excel, Python, R, SQL, data analytics, or data visualisation is an advantage.
+- ITIL certification
+- Lean Six Sigma, Quality Management, or Service Management certification is an advantage.
+
+Knowledge And Technical Skills
+
+
+
+- Proficiency in Excel and Power BI for data analysis, reporting, and dashboard development.
+- Working knowledge of Python and R for data cleaning, analysis, visualisation, and automation.
+- Basic knowledge of HTML and Microsoft 365 tools, including SharePoint and Teams.
+- Understanding of data analysis, data quality, statistical methods, and trend identification.
+- Ability to identify inaccurate, incomplete, duplicated, or inconsistent data.
+- Understanding of ITIL practices, ITSM operations, and continuous service improvement.
+- Knowledge of AI, automation, networks, and application support is an advantage.
+
+Functional Skills
+
+
+
+- Reporting and data analysis
+- Data quality and assurance
+- Audit and compliance management
+- KPI and performance measurement
+- Process and service improvement
+- Root-cause and trend analysis
+- Problem-solving and critical thinking
+- Project and action management
+- Stakeholder management
+- Communication and presentation
+- Teamwork, adaptability, and attention to detail
+
+Qualifications
+
+WHAT WE OFFER
+
+We're all about diversity. We operate in 200 countries and speak 60 different languages and cultures. We're really proud of our inclusive environment. Our offices are comfortable and fun places to work, and we make sure you get to work from home too. Find out what it's like to join our team and take a step closer to your best life ever.
+
+🏡 Flex Week: Work from home up to 2 days/week (depending on your team's needs)
+
+⏰ Flex Day: Make your workday suit your life and plans.
+
+🌎 Flex-Location: Take up to 30 days a year to work from any location in the world.
+
+🌿 Employee Wellbeing: We have got you covered with our Employee Assistance Program (EAP), for you and your dependents 24/7, 365 days/year. We also offer Champion Health - a personalized platform that supports a range of wellbeing needs.
+
+🚀 Professional Development: At SITA, we believe growth fuels innovation. Our learning ecosystem offers access to world-class platforms and programs designed to help you thrive. From  LinkedIn Learning, Microsoft's Enterprise Skills Initiative,  and Airport Council International  -available to all employees-to specialized solutions like  Pluralsight  for technology upskilling,  Harvard Business Publishing for people leadership,  Stanford  for strategic development and many others, we align learning opportunities with your Development Plan and our business priorities. Your development journey is supported every step of the way.
+
+🙌 Competitive Benefits: Competitive benefits that make sense with both your local market and employment status.
+
+SITA is an Equal Opportunity Employer. We value a diverse workforce. In support of our Employment Equity Program, we encourage women, aboriginal people, members of visible minorities, and/or persons with disabilities to apply and self-identify in the application process.","Full-time","4445027056","IT Services and IT Consulting","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/data-analytics-quality-specialist-at-sita-4445027056?position=15&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=9zcJyDyqqQmMbTxPtqpx%2FA%3D%3D","Amman, Amman, Jordan","2026-07-30","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Data Analytics & Quality Specialist","9zcJyDyqqQmMbTxPtqpx/A=="
+"200","","https://eg.linkedin.com/company/nexttec-technology-outsourcing?trk=public_jobs_jserp-result_job-search-card-subtitle","https://media.licdn.com/dms/image/v2/D4D0BAQHicA33wChqzA/company-logo_100_100/company-logo_100_100/0/1685010248877?e=2147483647&v=beta&t=Fd1G0_TG4boSO3jkt11UcDagCUN1P2HLFxrnx6c0GXk","Nexttec Technology Outsourcing","permanent position<br><br>Position: Data Analytics Engineer<br><br>Nexttec Technology is a leading outsourcing company that provides innovative and cutting-edge solutions to businesses worldwide. We are currently seeking a highly skilled and experienced Data Analytics Engineer to join our dynamic team on a full-time, permanent basis.<br><br>As a Data Analytics Engineer, you will be responsible for designing, developing, and implementing data-driven solutions to help our clients make informed business decisions. You will work closely with our data scientists and business analysts to identify and understand business needs and translate them into technical requirements.<br><br>Key Responsibilities:<br><br><strong>1. Power BI Semantic Layer Architect<br><br></strong><ul><li>Design, build, and maintain high-performance Power BI semantic models.</li><li>Develop complex DAX measures and calculated tables to fulfill business logic requirements.</li><li>Implement advanced semantic modeling techniques (e.g., calculation groups, composite models) where appropriate.</li><li>Optimize semantic models within the Microsoft Fabric ecosystem.<br><br><br></li></ul><strong>2. Data Modeling &amp; Business Logic Curation<br><br></strong><ul><li>Define and implement the business logic required to transform ""Gold"" layer data into high-performance semantic models.</li><li>Collaborate with Data Engineers to ensure the Gold layer tables are structured optimally for Power BI consumption.</li><li>Act as the primary gatekeeper for data definitions, ensuring that all metrics (e.g., Finance, Supply Chain, Sales) are standardized across the organization.</li><li>Perform data validation and unit testing on DAX calculations to ensure the reliability of analytical outputs.</li><li>Design and maintain certified, reusable semantic datasets to enforce a single source of truth across all reports.<br><br><br></li></ul><strong>3. AI-Enabled Modeling &amp; Productivity<br><br></strong><ul><li>Leverage AI-powered capabilities within Microsoft Fabric and Power BI (e.g., Copilot) to accelerate DAX authoring and model documentation.</li><li>Optimize semantic models for Natural Language Querying (NLQ) by refining linguistic schemas, synonyms, and Q&amp;A features.</li><li>Utilize AI tools to generate initial analysis hypotheses and identify anomalies within the data models before reporting.</li><li>Validate and refine AI-generated DAX or SQL logic to ensure strict alignment with approved business rules.<br><br><br></li></ul><strong>4. Performance Optimization &amp; Governance<br><br></strong><ul><li>Monitor and troubleshoot performance bottlenecks specifically within the Power BI semantic layer and DAX queries.</li><li>Implement and enforce Data Governance standards, including Row-Level Security (RLS) and Object-Level Security (OLS) within all models.</li><li>Maintain comprehensive documentation of data models, measure definitions, and transformation logic.</li><li>Support Data Analysts in adopting self-service BI by promoting the use of certified, standardized datasets.<br><br><br></li></ul><strong>5. Collaboration with Business and IT Teams<br><br></strong><ul><li>Collaborate with Data Engineers to refine upstream data pipelines for downstream analytical consumption.</li><li>Collaborate with BI teams to ensure data models align with reporting requirements and performance goals.</li><li>Work with business stakeholders to understand their data needs and analytical requirements.</li><li>Provide recommendations to optimize business processes based on analytical findings.<br><br><br></li></ul><strong>6. Reporting and Visualization<br><br></strong><ul><li>Support and guide Data Analysts in dashboard development; build dashboards when required for complex use cases to support business decision-making across domains (Finance, Procurement, Supply Chain, Sales etc.).<br><br><br></li></ul><strong>7. Data Quality and Validation<br><br></strong><ul><li>Monitor data quality and consistency, identifying and resolving discrepancies.</li><li>Implement validation checks to ensure the reliability of analytical outputs.</li><li>Support data governance initiatives by adhering to established standards and policies.<br><br><br></li></ul><strong>8. Documentation and Knowledge Sharing<br><br></strong><ul><li>Document analytical methodologies, data sources, and semantic model specifications for reference.</li><li>Share insights and best practices with team members to foster a data-driven culture.</li><li>Maintain a repository of analytical assets for future use.</li><li>Support business users in self-service BI, promote usage of standardized datasets.<br><br><br></li></ul><strong>9. Stay Updated on Analytical Trends<br><br></strong><ul><li>Keep abreast of advancements in data analytics, visualization tools, and industry best practices.</li><li>Explore and recommend new tools or techniques to enhance analytical capabilities.<br><br><br></li></ul><strong>10. Support Business Intelligence Initiatives<br><br></strong><ul><li>Assist BI teams in leveraging data for strategic decision-making.</li><li>Provide analytical support for ad-hoc requests and long-term business intelligence projects.<br><br><br></li></ul><strong>Education Required:<br><br></strong><ul><li>Bachelor's degree in Computer Science, Information Technology, Data Science, or a related field.</li><li>A Master's degree in a relevant field is an advantage but not mandatory.</li><li>Certifications such as Microsoft Certified: Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Power BI Data Analyst Associate (PL-300) preferred<br><br><br></li></ul><strong>Field of Experience:<br><br></strong><ul><li>Data Modeling: Proven experience in building scalable, complex relational data models in Power BI.</li><li>Advanced DAX: Expert-level proficiency in writing and optimizing DAX for large-scale datasets.</li><li>Fabric Environment: Strong experience with Microsoft Fabric components.</li><li>Data Processing: Basic understanding of ETL processes and data preparation techniques.</li><li>Data Analysis: Proven experience in analyzing datasets and generating actionable insights.</li><li>Data Visualization: Hands-on experience creating dashboards/visual representations of data.</li><li>Database Querying: Hands-on experience in working with relational databases and querying tools.</li><li>Stakeholder Collaboration: Proficiency translating business needs into analytical solutions.</li><li>AI &amp; Advanced Analytics: Exposure to AI-assisted analytics or automation tools in reporting and data analysis<br><br><br></li></ul><strong>Years of Experience:<br><br></strong><ul><li>5+ years of experience in data modeling, business intelligence, or analytics engineering.</li><li>At least 3 years of hands-on experience focused specifically on Power BI development and DAX optimization.<br><br><br></li></ul><strong>Technical Skills:<br><br></strong><ul><li>Programming Languages: Proficiency in SQL for querying databases; advanced DAX and Power Query (M), familiarity with Python or R for data analysis and modeling is a plus.</li><li>Data Visualization Tools: Advanced proficiency in Power BI. Tableau, Looker is a plus.</li><li>Database Knowledge: Experience with relational databases (e.g. Oracle)</li><li>Power BI: Advanced proficiency in Power BI, including dataflows, datasets, measures, and report development.</li><li>Microsoft Fabric: Familiarity with Microsoft Fabric components (Data Warehouse, Lakehouse, OneLake, Data Pipelines) and their integration with Power BI.</li><li>Architectures: Strong understanding of Star Schema design and the Medallion architecture (specifically the Gold layer)</li><li>AI &amp; Advanced Analytics: Familiarity with AI-assisted analytics tools such as Power BI Copilot, Natural language query features. Ability to use AI tools to enhance productivity while maintaining analytical accuracy.<br></li></ul>","permanent position
+
+Position: Data Analytics Engineer
+
+Nexttec Technology is a leading outsourcing company that provides innovative and cutting-edge solutions to businesses worldwide. We are currently seeking a highly skilled and experienced Data Analytics Engineer to join our dynamic team on a full-time, permanent basis.
+
+As a Data Analytics Engineer, you will be responsible for designing, developing, and implementing data-driven solutions to help our clients make informed business decisions. You will work closely with our data scientists and business analysts to identify and understand business needs and translate them into technical requirements.
+
+Key Responsibilities:
+
+1. Power BI Semantic Layer Architect
+
+
+
+- Design, build, and maintain high-performance Power BI semantic models.
+- Develop complex DAX measures and calculated tables to fulfill business logic requirements.
+- Implement advanced semantic modeling techniques (e.g., calculation groups, composite models) where appropriate.
+- Optimize semantic models within the Microsoft Fabric ecosystem.
+
+
+2. Data Modeling &amp; Business Logic Curation
+
+
+
+- Define and implement the business logic required to transform ""Gold"" layer data into high-performance semantic models.
+- Collaborate with Data Engineers to ensure the Gold layer tables are structured optimally for Power BI consumption.
+- Act as the primary gatekeeper for data definitions, ensuring that all metrics (e.g., Finance, Supply Chain, Sales) are standardized across the organization.
+- Perform data validation and unit testing on DAX calculations to ensure the reliability of analytical outputs.
+- Design and maintain certified, reusable semantic datasets to enforce a single source of truth across all reports.
+
+
+3. AI-Enabled Modeling &amp; Productivity
+
+
+
+- Leverage AI-powered capabilities within Microsoft Fabric and Power BI (e.g., Copilot) to accelerate DAX authoring and model documentation.
+- Optimize semantic models for Natural Language Querying (NLQ) by refining linguistic schemas, synonyms, and Q&amp;A features.
+- Utilize AI tools to generate initial analysis hypotheses and identify anomalies within the data models before reporting.
+- Validate and refine AI-generated DAX or SQL logic to ensure strict alignment with approved business rules.
+
+
+4. Performance Optimization &amp; Governance
+
+
+
+- Monitor and troubleshoot performance bottlenecks specifically within the Power BI semantic layer and DAX queries.
+- Implement and enforce Data Governance standards, including Row-Level Security (RLS) and Object-Level Security (OLS) within all models.
+- Maintain comprehensive documentation of data models, measure definitions, and transformation logic.
+- Support Data Analysts in adopting self-service BI by promoting the use of certified, standardized datasets.
+
+
+5. Collaboration with Business and IT Teams
+
+
+
+- Collaborate with Data Engineers to refine upstream data pipelines for downstream analytical consumption.
+- Collaborate with BI teams to ensure data models align with reporting requirements and performance goals.
+- Work with business stakeholders to understand their data needs and analytical requirements.
+- Provide recommendations to optimize business processes based on analytical findings.
+
+
+6. Reporting and Visualization
+
+
+
+- Support and guide Data Analysts in dashboard development; build dashboards when required for complex use cases to support business decision-making across domains (Finance, Procurement, Supply Chain, Sales etc.).
+
+
+7. Data Quality and Validation
+
+
+
+- Monitor data quality and consistency, identifying and resolving discrepancies.
+- Implement validation checks to ensure the reliability of analytical outputs.
+- Support data governance initiatives by adhering to established standards and policies.
+
+
+8. Documentation and Knowledge Sharing
+
+
+
+- Document analytical methodologies, data sources, and semantic model specifications for reference.
+- Share insights and best practices with team members to foster a data-driven culture.
+- Maintain a repository of analytical assets for future use.
+- Support business users in self-service BI, promote usage of standardized datasets.
+
+
+9. Stay Updated on Analytical Trends
+
+
+
+- Keep abreast of advancements in data analytics, visualization tools, and industry best practices.
+- Explore and recommend new tools or techniques to enhance analytical capabilities.
+
+
+10. Support Business Intelligence Initiatives
+
+
+
+- Assist BI teams in leveraging data for strategic decision-making.
+- Provide analytical support for ad-hoc requests and long-term business intelligence projects.
+
+
+Education Required:
+
+
+
+- Bachelor's degree in Computer Science, Information Technology, Data Science, or a related field.
+- A Master's degree in a relevant field is an advantage but not mandatory.
+- Certifications such as Microsoft Certified: Microsoft Certified: Fabric Analytics Engineer Associate (DP-600), Microsoft Certified: Power BI Data Analyst Associate (PL-300) preferred
+
+
+Field of Experience:
+
+
+
+- Data Modeling: Proven experience in building scalable, complex relational data models in Power BI.
+- Advanced DAX: Expert-level proficiency in writing and optimizing DAX for large-scale datasets.
+- Fabric Environment: Strong experience with Microsoft Fabric components.
+- Data Processing: Basic understanding of ETL processes and data preparation techniques.
+- Data Analysis: Proven experience in analyzing datasets and generating actionable insights.
+- Data Visualization: Hands-on experience creating dashboards/visual representations of data.
+- Database Querying: Hands-on experience in working with relational databases and querying tools.
+- Stakeholder Collaboration: Proficiency translating business needs into analytical solutions.
+- AI &amp; Advanced Analytics: Exposure to AI-assisted analytics or automation tools in reporting and data analysis
+
+
+Years of Experience:
+
+
+
+- 5+ years of experience in data modeling, business intelligence, or analytics engineering.
+- At least 3 years of hands-on experience focused specifically on Power BI development and DAX optimization.
+
+
+Technical Skills:
+
+
+
+- Programming Languages: Proficiency in SQL for querying databases; advanced DAX and Power Query (M), familiarity with Python or R for data analysis and modeling is a plus.
+- Data Visualization Tools: Advanced proficiency in Power BI. Tableau, Looker is a plus.
+- Database Knowledge: Experience with relational databases (e.g. Oracle)
+- Power BI: Advanced proficiency in Power BI, including dataflows, datasets, measures, and report development.
+- Microsoft Fabric: Familiarity with Microsoft Fabric components (Data Warehouse, Lakehouse, OneLake, Data Pipelines) and their integration with Power BI.
+- Architectures: Strong understanding of Star Schema design and the Medallion architecture (specifically the Gold layer)
+- AI &amp; Advanced Analytics: Familiarity with AI-assisted analytics tools such as Power BI Copilot, Natural language query features. Ability to use AI tools to enhance productivity while maintaining analytical accuracy.
+","Full-time","4439423266","Technology, Information and Internet","https://www.linkedin.com/jobs/search/?position=1&pageNum=0&keywords=Data+Engineer&location=Amman%2C+Jordan&f_TPR=r2592000","Information Technology",,,,,"https://jo.linkedin.com/jobs/view/data-analytics-engineer-at-nexttec-technology-outsourcing-4439423266?position=6&pageNum=0&refId=OAdP%2F1LBT6TglwGBOhe0Fg%3D%3D&trackingId=06ivOLnMZ7VArKYJ5lUsRw%3D%3D","Amman, Amman, Jordan","2026-07-13","OAdP/1LBT6TglwGBOhe0Fg==","","Not Applicable","Data Analytics Engineer","06ivOLnMZ7VArKYJ5lUsRw=="
